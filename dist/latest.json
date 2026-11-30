@@ -1,208 +1,459 @@
 {
-  "generated_at": "2026-11-29T07:50:59+00:00",
+  "generated_at": "2026-11-30T08:53:10+00:00",
   "article_count": 80,
   "source_count": 8,
   "errors": [],
   "articles": [
     {
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+      "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+      "summary": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+      "source": "NPR World",
+      "region": "World",
+      "published": "2026-11-30 08:40",
+      "published_iso": "2026-11-30T08:40:34+00:00",
+      "score": 100,
+      "keywords": [
+        "china"
+      ]
+    },
+    {
+      "title": "Chancellor to write to households advising them to fix energy bill tariffs",
+      "link": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+      "summary": "Millions of people face jump in costs when price cap in Great Britain rises by 26% in January Energy bills jump: how to switch providers and is it worth it? Stick or switch? Billpayers weigh up how to beat January jump The chancellor is to write to millions o...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 08:30",
+      "published_iso": "2026-11-30T08:30:02+00:00",
+      "score": 100,
+      "keywords": [
+        "energy"
+      ]
+    },
+    {
+      "title": "Duterte victims who run Philippine cafe hope for justice",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/duterte-victims-who-run-philippine-cafe-hope-for-justice?traffic_source=rss",
+      "summary": "Duterte victims who run Philippine cafe hope for justice",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 08:07",
+      "published_iso": "2026-11-30T08:07:58+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Brazil legend Neymar passes 500 career goals",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
       "source": "BBC World",
       "region": "World",
-      "published": "2026-11-29 07:19",
-      "published_iso": "2026-11-29T07:19:21+00:00",
+      "published": "2026-11-30 08:07",
+      "published_iso": "2026-11-30T08:07:46+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Train delays and cancellations expected as heavy rain warnings issued across UK",
+      "link": "https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
+      "summary": "Disruption expected in parts of England and Scotland, with up to 150mm of rain possible on higher ground Travellers will face train delays and cancellations on Monday as weather warnings for “persistent and heavy rain” come into force across parts of the UK....",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 08:06",
+      "published_iso": "2026-11-30T08:06:24+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+      "link": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+      "summary": "Actors sign open letter seeking ‘personality rights’ to protect an individual’s voice and likeness Cate Blanchett, Kate Winslet and Ian McKellen are among actors urging the government to bring in “personality rights” to stop unauthorised AI deepfakes. Equity,...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 08:00",
+      "published_iso": "2026-11-30T08:00:33+00:00",
+      "score": 100,
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "title": "How an alleged Gold Coast Schoolies attack by 13 teens on one boy became a political flashpoint",
+      "link": "https://www.theguardian.com/australia-news/2026/nov/30/alleged-schoolies-group-attack-teenage-boy-critical-ntwnfb",
+      "summary": "Queensland boy suffered broken jaw, fractured skull and bleeding on the brain in alleged attack, police say The plight of a 15-year-old boy lying in critical condition in a Gold Coast hospital after he was allegedly attacked by more than a dozen teenagers dur...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 07:58",
+      "published_iso": "2026-11-30T07:58:14+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-11-30 07:52",
+      "published_iso": "2026-11-30T07:52:13+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
+      "link": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
+      "summary": "Muhammad Zeeshan Ali was the first foreigner on China's space station in landmark moment for Pakistan's space ambitions.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 07:51",
+      "published_iso": "2026-11-30T07:51:28+00:00",
+      "score": 100,
+      "keywords": [
+        "china"
+      ]
+    },
+    {
+      "title": "Spanish general election 2026: full results",
+      "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+      "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez Elections were held on Sunday for both houses of parliament: the senate and the congress of deputies. Congress, the lower house, is t...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 07:44",
+      "published_iso": "2026-11-30T07:44:45+00:00",
       "score": 100,
       "keywords": [
         "election"
       ]
     },
     {
-      "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
-      "link": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
-      "summary": "Mohamed Yusuf, 51, had been in a coma since the November 14 attack.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 07:13",
-      "published_iso": "2026-11-29T07:13:32+00:00",
+      "title": "Rugby: France beat South Africa to win inaugural Nations Championship",
+      "link": "https://www.france24.com/en/tv-shows/sports/20261130-rugby-france-beat-south-africa-win-inaugural-nations-championship",
+      "summary": "France beat South Africa in the Nations Championship final (40-34) in a dramatic encounter on Sunday. Down to 13 men against 14, they scored the winning try in the very last move of the match, in the 84th minute.",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-11-30 07:35",
+      "published_iso": "2026-11-30T07:35:39+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "Real Madrid defeated by Alaves 2–1 as Jude Bellingham is sent off in La Liga",
-      "link": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
-      "summary": "Real Madrid drop to third on 33 points, one behind Atletico Madrid and three adrift of La Liga leaders Barcelona.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 07:13",
-      "published_iso": "2026-11-29T07:13:27+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Is there still hope for democracy in the Middle East?",
-      "link": "https://www.aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east?traffic_source=rss",
-      "summary": "Democratic indicators may be abysmally low in the MENA region, but Arab democracy is not dead.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 07:11",
-      "published_iso": "2026-11-29T07:11:21+00:00",
+      "title": "Chris Minns urges spending cuts as Labor reckons with Victoria election fallout",
+      "link": "https://www.theguardian.com/australia-news/2026/nov/30/chris-minns-urges-albanese-government-to-cut-spending-amid-victoria-election-fallout",
+      "summary": "NSW premier says period of high inflation and high interest rates must be ‘as short as possible’, urging federal colleagues to stop obstructing business Get our daily political email , free app or daily news podcast The New South Wales Labor premier, Chris Mi...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 07:31",
+      "published_iso": "2026-11-30T07:31:31+00:00",
       "score": 100,
       "keywords": [
-        "middle east"
+        "election",
+        "inflation"
       ]
     },
     {
-      "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
-      "link": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
-      "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme. Ministers will meet in Rome on...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-29 07:00",
-      "published_iso": "2026-11-29T07:00:03+00:00",
+      "title": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
+      "link": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss",
+      "summary": "Musetti won his opening singles before partnering with Vavassori to take down Alcaraz and Granollers.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 07:25",
+      "published_iso": "2026-11-30T07:25:09+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
+      "link": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
+      "summary": "The president's accusations come as his government faces criticism over handling of economy and massive wildfires.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 07:19",
+      "published_iso": "2026-11-30T07:19:10+00:00",
       "score": 100,
       "keywords": [
-        "europe",
+        "wildfire"
+      ]
+    },
+    {
+      "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
+      "link": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
+      "summary": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a year Thousands of patients in England with “mystery” cancers could be offered a genetic blood test that identifies which primary cancer they have, unde...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 07:00",
+      "published_iso": "2026-11-30T07:00:32+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Aviation body launches investigation after ex-boss had relationship with employee and bought Scottish island with her",
+      "link": "https://www.theguardian.com/business/2026/nov/30/global-aviation-body-iata-investigation-willie-walsh",
+      "summary": "Exclusive: Iata confirms it asked law firm to conduct investigation into concerns relating to workplace conduct and potential conflicts of interest The global aviation body has launched an investigation after concerns were raised about its former boss being i...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 07:00",
+      "published_iso": "2026-11-30T07:00:31+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "North Korean Leader Kim Jong Un to Visit China",
+      "link": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+      "summary": "The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-11-30 06:50",
+      "published_iso": "2026-11-30T06:50:48+00:00",
+      "score": 100,
+      "keywords": [
+        "china"
+      ]
+    },
+    {
+      "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
+      "link": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+      "summary": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Jess...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 06:40",
+      "published_iso": "2026-11-30T06:40:57+00:00",
+      "score": 100,
+      "keywords": [
+        "election"
+      ]
+    },
+    {
+      "title": "Kim Jong Un to visit China, says state media",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-11-30 06:37",
+      "published_iso": "2026-11-30T06:37:43+00:00",
+      "score": 100,
+      "keywords": [
+        "china"
+      ]
+    },
+    {
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-11-30 06:29",
+      "published_iso": "2026-11-30T06:29:34+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
+      "summary": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-11-30 06:28",
+      "published_iso": "2026-11-30T06:28:29+00:00",
+      "score": 100,
+      "keywords": [
         "us"
       ]
     },
     {
-      "title": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos",
-      "link": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata",
-      "summary": "£233m contract awarded to Tata IT firm was supposed to fix years of failures under previous administrator Capita Last month, without warning, Maria Spyrou stopped receiving her pension. The retired teacher was informed by Teachers’ Pensions that her payments...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-29 07:00",
-      "published_iso": "2026-11-29T07:00:02+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
-      "link": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
-      "summary": "Longtime Beach Boys frontman Mike Love died on Saturday at the age of 85, his publicist said in a statement. No cause of death has yet been given.",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-11-29 06:55",
-      "published_iso": "2026-11-29T06:55:54+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Journalism is quietly stifled across Latin America",
-      "link": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
-      "summary": "Journalists face not just brutal violence but also growing political and economic pressure that silences them.",
+      "title": "Bangladesh must not let political violence take over",
+      "link": "https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss",
+      "summary": "As Sheikh Hasina talks of her return, violence is spiking. The Bangladeshi authorities must maintain control.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-11-29 06:41",
-      "published_iso": "2026-11-29T06:41:06+00:00",
+      "published": "2026-11-30 06:21",
+      "published_iso": "2026-11-30T06:21:23+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’ – as it happened",
-      "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s...",
+      "title": "Kim Jong-un heading to China for state visit hosted by Xi Jinping",
+      "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "summary": "North Korean leader may head to China by train as soon as Monday, amid speculation about whether a Kim-Trump meeting is back on the cards North Korean leader Kim Jong-un will travel to China at Xi Jinping’s invitation, state media in both countries reported,...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-11-29 06:39",
-      "published_iso": "2026-11-29T06:39:26+00:00",
+      "published": "2026-11-30 06:14",
+      "published_iso": "2026-11-30T06:14:53+00:00",
       "score": 100,
       "keywords": [
-        "election"
+        "china"
       ]
     },
     {
-      "title": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
-      "summary": "Candidates and campaigners ask whether party did all it could to secure expected number of lower house seats given surge in statewide primary vote Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast Victorian...",
-      "source": "The Guardian World",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "source": "BBC World",
       "region": "World",
-      "published": "2026-11-29 06:15",
-      "published_iso": "2026-11-29T06:15:54+00:00",
-      "score": 100,
-      "keywords": [
-        "election"
-      ]
-    },
-    {
-      "title": "Spain votes in election that could see far-right Vox enter government",
-      "link": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
-      "summary": "Spaniards are voting Sunday in a closely watched election that looks likely to bring a coalition of conservatives and the country's rising far right to power. But Socialist Prime Minister Pedro Sanchez has said his party's internal polling still gives it a cl...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-11-29 06:14",
-      "published_iso": "2026-11-29T06:14:36+00:00",
-      "score": 100,
-      "keywords": [
-        "election"
-      ]
-    },
-    {
-      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
-      "summary": "Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-11-29 06:06",
-      "published_iso": "2026-11-29T06:06:16+00:00",
+      "published": "2026-11-30 06:03",
+      "published_iso": "2026-11-30T06:03:19+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "Help Neets into work or education to limit impact of shrinking population, experts say",
-      "link": "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
-      "summary": "Message follows Alan Milburn’s ambitious report designed to help young people enter the workforce Alan Milburn’s plans to tackle the Neet crisis could help mitigate concerns over shrinking populations, according to experts. In many countries there has been a...",
-      "source": "The Guardian World",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "source": "BBC World",
       "region": "World",
-      "published": "2026-11-29 06:00",
-      "published_iso": "2026-11-29T06:00:00+00:00",
+      "published": "2026-11-30 06:02",
+      "published_iso": "2026-11-30T06:02:15+00:00",
       "score": 100,
-      "keywords": []
+      "keywords": [
+        "ai",
+        "us"
+      ]
     },
     {
-      "title": "Swiss vote on easing arms export rules amid debate over neutrality",
-      "link": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
-      "summary": "Opponents say amendments to existing law could increase risk of Swiss-made weapons being used in conflicts.",
+      "title": "Hear the eerily human AI bots cold calling Australians about their super",
+      "link": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+      "summary": "Alex sounds like a helpful call centre worker – but is in fact AI encouraging people to make ‘significant decisions about their retirement savings’ Get our breaking news email , free app or daily news podcast Alex sounds like a friendly Australian call centre...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 06:00",
+      "published_iso": "2026-11-30T06:00:30+00:00",
+      "score": 100,
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Spain election exposes deep divisions over Sanchez’s legacy",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
+      "summary": "Al Jazeera’s Virginia Pietromarchi reports from Madrid, where Spaniards reacted to the election results.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-11-29 05:44",
-      "published_iso": "2026-11-29T05:44:12+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Afrikaners Cry Foul Over White Supremacy Accusations",
-      "link": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
-      "summary": "Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-11-29 05:01",
-      "published_iso": "2026-11-29T05:01:14+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
-      "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
-      "summary": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-11-29 05:01",
-      "published_iso": "2026-11-29T05:01:05+00:00",
+      "published": "2026-11-30 05:47",
+      "published_iso": "2026-11-30T05:47:11+00:00",
       "score": 100,
       "keywords": [
         "election"
       ]
     },
     {
-      "title": "Eight European countries call on Palestinian Authority to hold elections",
-      "link": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
-      "summary": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+      "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-11-30 05:46",
+      "published_iso": "2026-11-30T05:46:03+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Saudi Warplanes and Cardamom Tea",
+      "link": "https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html",
+      "summary": "We talk to a Times reporter covering the war in Yemen about life on the front, the resilient port city of Aden and the conflict’s global consequences.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-11-30 05:45",
+      "published_iso": "2026-11-30T05:45:32+00:00",
+      "score": 100,
+      "keywords": [
+        "war"
+      ]
+    },
+    {
+      "title": "One Nation, a Greens-Labor bloc and a socialist: what the Victorian election results could mean for the upper house",
+      "link": "https://www.theguardian.com/australia-news/2026/nov/30/what-victorian-election-results-mean-for-upper-house-legislative-council-one-nation-ntwnfb",
+      "summary": "Pauline Hanson’s party falls short of wielding the balance of power, while Animal Justice, Legalise Cannabis and the Libertarians look set to depart Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app o...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 05:41",
+      "published_iso": "2026-11-30T05:41:31+00:00",
+      "score": 100,
+      "keywords": [
+        "election"
+      ]
+    },
+    {
+      "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+      "link": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+      "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-11-30 05:19",
+      "published_iso": "2026-11-30T05:19:34+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Vox Party Gains as Spain Swings Right, Testing European Politics",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+      "summary": "The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-11-30 05:01",
+      "published_iso": "2026-11-30T05:01:07+00:00",
+      "score": 100,
+      "keywords": [
+        "europe"
+      ]
+    },
+    {
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campai...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 05:00",
+      "published_iso": "2026-11-30T05:00:30+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
+      "link": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
+      "summary": "James Marape also ties the move to Bougainville’s push for independence, ahead of a parliamentary vote on Wednesday.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-11-29 04:40",
-      "published_iso": "2026-11-29T04:40:10+00:00",
+      "published": "2026-11-30 04:47",
+      "published_iso": "2026-11-30T04:47:46+00:00",
+      "score": 100,
+      "keywords": [
+        "china"
+      ]
+    },
+    {
+      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
+      "link": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
+      "summary": "Roofing panels, sheets and wiring stolen from sacred sites as laws tightened to stamp out theft Not even places of worship are immune from a wave of copper thefts in Japan that some have attributed to demand from the booming renewable energy and electric vehi...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 04:11",
+      "published_iso": "2026-11-30T04:11:36+00:00",
+      "score": 100,
+      "keywords": [
+        "energy"
+      ]
+    },
+    {
+      "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+      "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+      "summary": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 03:57",
+      "published_iso": "2026-11-30T03:57:40+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
+      "link": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
+      "summary": "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU Spain’s rightwing parties win majority, ending Sánchez era Rightwing leaders across Europe have leapt on t...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 03:17",
+      "published_iso": "2026-11-30T03:17:40+00:00",
       "score": 100,
       "keywords": [
         "election",
@@ -210,319 +461,285 @@
       ]
     },
     {
-      "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
-      "link": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
-      "summary": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
+      "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
+      "summary": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-11-30 03:06",
+      "published_iso": "2026-11-30T03:06:39+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-11-30 02:00",
+      "published_iso": "2026-11-30T02:00:50+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+      "link": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+      "summary": "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region Shortly after the Macau police took him from his home last summer, Au Kam San called his daughter to remind her to t...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 01:47",
+      "published_iso": "2026-11-30T01:47:56+00:00",
+      "score": 100,
+      "keywords": [
+        "security",
+        "us"
+      ]
+    },
+    {
+      "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss",
+      "summary": "Spain’s conservative People’s Party leader Alberto Nunez Feijoo declared victory.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-11-29 04:14",
-      "published_iso": "2026-11-29T04:14:06+00:00",
+      "published": "2026-11-30 01:39",
+      "published_iso": "2026-11-30T01:39:59+00:00",
+      "score": 100,
+      "keywords": [
+        "election"
+      ]
+    },
+    {
+      "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
+      "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+      "summary": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-11-30 00:35",
+      "published_iso": "2026-11-30T00:35:26+00:00",
+      "score": 100,
+      "keywords": [
+        "election"
+      ]
+    },
+    {
+      "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
+      "summary": "Far-right Vox leader Santiago Abascal hailed Pedro Sanchez’s election defeat shortly after the prime minister conceded.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 00:14",
+      "published_iso": "2026-11-30T00:14:34+00:00",
+      "score": 100,
+      "keywords": [
+        "election"
+      ]
+    },
+    {
+      "title": "Spain's Sanchez finally runs out of political lives as latest gamble fails to pay off",
+      "link": "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off",
+      "summary": "After eight years at the helm of minority governments, Spain's great political survivor finally conceded defeat in a general election on Sunday after failing to hold off a challenge from the right and far right. Pedro Sanchez's defeat strips the European left...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-11-30 00:02",
+      "published_iso": "2026-11-30T00:02:36+00:00",
+      "score": 100,
+      "keywords": [
+        "election",
+        "europe"
+      ]
+    },
+    {
+      "title": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
+      "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+      "summary": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 00:02",
+      "published_iso": "2026-11-30T00:02:34+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Triumph of the right in Spain will send shockwaves across Europe",
+      "link": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
+      "summary": "The defeat of Pedro Sánchez’s Socialist party will embolden conservatives in elections in other EU member states Spain’s rightwing parties win majority, ending Sánchez era People across Spain turned up in record numbers to vote on Sunday, setting the stage fo...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-30 00:00",
+      "published_iso": "2026-11-30T00:00:22+00:00",
+      "score": 100,
+      "keywords": [
+        "election",
+        "europe"
+      ]
+    },
+    {
+      "title": "Pedro Sanchez concedes defeat in Spanish election",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+      "summary": "Spanish Prime Minister Pedro Sanchez has conceded defeat.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-29 23:57",
+      "published_iso": "2026-11-29T23:57:36+00:00",
+      "score": 100,
+      "keywords": [
+        "election"
+      ]
+    },
+    {
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-11-29 23:53",
+      "published_iso": "2026-11-29T23:53:23+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-11-29 23:19",
+      "published_iso": "2026-11-29T23:19:35+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Spain’s conservative People’s Party celebrates election victory",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+      "summary": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-29 23:19",
+      "published_iso": "2026-11-29T23:19:13+00:00",
+      "score": 100,
+      "keywords": [
+        "election"
+      ]
+    },
+    {
+      "title": "Turnout reaches levels rarely seen in 50 years.",
+      "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
+      "summary": "Prime Minister Pedro Sánchez had hoped high turnout would benefit his campaign. However, with the opposition framing the election as a referendum on his tenure, the turnout appeared to work against him.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-11-29 22:29",
+      "published_iso": "2026-11-29T22:29:19+00:00",
+      "score": 100,
+      "keywords": [
+        "election"
+      ]
+    },
+    {
+      "title": "Spain’s rightwing parties win majority, ending Sánchez era",
+      "link": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+      "summary": "Conservative PP and far-right Vox secure enough seats to form government, paving way for most rightwing administration since Franco Triumph of the right in Spain will send shockwaves across Europe – analysis The far right looks set to enter a Spanish governme...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-29 21:49",
+      "published_iso": "2026-11-29T21:49:11+00:00",
+      "score": 100,
+      "keywords": [
+        "europe"
+      ]
+    },
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-11-29 21:25",
+      "published_iso": "2026-11-29T21:25:49+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+      "link": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+      "summary": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinational force was part of the 2025 ceasefire deal the United States brokered to end t...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-11-29 21:15",
+      "published_iso": "2026-11-29T21:15:54+00:00",
+      "score": 100,
+      "keywords": [
+        "ceasefire",
+        "us"
+      ]
+    },
+    {
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-11-29 21:00",
+      "published_iso": "2026-11-29T21:00:57+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+      "link": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+      "summary": "US treasury division that regulates banks says it was in ‘unsafe or unsound condition to transact business’ Federal regulators seized and shut down United Fidelity Bank, a small regional lender with branches in four states and the US Virgin Islands, making it...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-29 20:53",
+      "published_iso": "2026-11-29T20:53:16+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+      "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+      "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-11-29 17:48",
+      "published_iso": "2026-11-29T17:48:30+00:00",
       "score": 100,
       "keywords": [
         "china",
-        "election"
-      ]
-    },
-    {
-      "title": "Labor insiders say Victorian election result shows party ‘consumed by its own hubris’",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/29/labor-reckoning-victorian-election-result-party-insiders-hubris",
-      "summary": "Factional system, culture and candidate selection come under fire as Labor’s current primary vote at lowest since federation Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory Get our breaking new...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-29 04:01",
-      "published_iso": "2026-11-29T04:01:11+00:00",
-      "score": 100,
-      "keywords": [
-        "election"
-      ]
-    },
-    {
-      "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-      "link": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
-      "summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), wi...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-29 04:00",
-      "published_iso": "2026-11-29T04:00:04+00:00",
-      "score": 100,
-      "keywords": [
-        "war"
-      ]
-    },
-    {
-      "title": "Coffee, office and photos with the police commissioner: Jess Wilson ‘straight to work’ after Victorian election win",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/29/coffee-office-and-photos-with-the-police-commissioner-jess-wilson-straight-to-work-after-victorian-election-win",
-      "summary": "Incoming Coalition government aims to boost police numbers, introduce harsher sentencing laws and repair potholes Get our breaking news email , free app or daily news podcast Live votes tracker, map and seat counts Victorian election 2026 live results: Libera...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-29 03:50",
-      "published_iso": "2026-11-29T03:50:22+00:00",
-      "score": 100,
-      "keywords": [
-        "election"
-      ]
-    },
-    {
-      "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
-      "summary": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 03:03",
-      "published_iso": "2026-11-29T03:03:48+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "ukraine",
-        "us",
-        "war"
-      ]
-    },
-    {
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-11-29 02:28",
-      "published_iso": "2026-11-29T02:28:05+00:00",
-      "score": 100,
-      "keywords": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Greens could become Victoria’s official opposition, leader says, as party doubles its numbers",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
-      "summary": "Combined statewide vote of Greens and Victorian Socialists currently slightly higher than Labor and just below One Nation Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory The leader of the Victo...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-29 02:22",
-      "published_iso": "2026-11-29T02:22:50+00:00",
-      "score": 100,
-      "keywords": [
-        "election"
-      ]
-    },
-    {
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-11-29 02:17",
-      "published_iso": "2026-11-29T02:17:31+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
-      "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
-      "summary": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 01:53",
-      "published_iso": "2026-11-29T01:53:50+00:00",
-      "score": 100,
-      "keywords": [
-        "election"
-      ]
-    },
-    {
-      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-      "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-      "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in an outcome expected...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-29 01:41",
-      "published_iso": "2026-11-29T01:41:18+00:00",
-      "score": 100,
-      "keywords": [
-        "election"
-      ]
-    },
-    {
-      "title": "Can the US regain influence in the Sahel?",
-      "link": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
-      "summary": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 00:49",
-      "published_iso": "2026-11-29T00:49:29+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
         "us"
       ]
     },
     {
-      "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-      "summary": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 00:25",
-      "published_iso": "2026-11-29T00:25:48+00:00",
-      "score": 100,
-      "keywords": [
-        "earthquake"
-      ]
-    },
-    {
-      "title": "Watch: Flight aborts landing at LAX due to earthquake",
-      "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
       "source": "BBC World",
       "region": "World",
-      "published": "2026-11-29 00:15",
-      "published_iso": "2026-11-29T00:15:37+00:00",
-      "score": 100,
-      "keywords": [
-        "earthquake"
-      ]
-    },
-    {
-      "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-      "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-      "summary": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage A magnitude 5 earthquake hit the area of Manhattan Beach, California , on Saturday morning, according to the United States Geological Survey (USGS),...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-29 00:12",
-      "published_iso": "2026-11-29T00:12:00+00:00",
-      "score": 100,
-      "keywords": [
-        "earthquake",
-        "us"
-      ]
-    },
-    {
-      "title": "LIVE: Iran says US drone struck boat; fighting rages in Yemen",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-      "summary": "Iran's army says a US drone struck on a fishing boat with three people on board off the coast of Sirik.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 00:00",
-      "published_iso": "2026-11-29T00:00:47+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-11-28 23:14",
-      "published_iso": "2026-11-28T23:14:55+00:00",
+      "published": "2026-11-29 14:09",
+      "published_iso": "2026-11-29T14:09:46+00:00",
       "score": 100,
       "keywords": [
         "war"
       ]
     },
     {
-      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-      "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-      "summary": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-28 22:52",
-      "published_iso": "2026-11-28T22:52:21+00:00",
-      "score": 100,
-      "keywords": [
-        "flood"
-      ]
-    },
-    {
-      "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
-      "summary": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing ‘Grand Theft Auto: West Bank Edition’.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-28 22:01",
-      "published_iso": "2026-11-28T22:01:23+00:00",
-      "score": 100,
-      "keywords": [
-        "security"
-      ]
-    },
-    {
-      "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-      "link": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-      "summary": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Saturday, witnesses said, as the death toll from bombings mounted in the week afte...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 21:40",
-      "published_iso": "2026-11-28T21:40:35+00:00",
-      "score": 100,
-      "keywords": [
-        "market",
-        "war"
-      ]
-    },
-    {
-      "title": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
-      "link": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
-      "summary": "Dozens of Brazilians were sent to the front lines with little training, and the high salaries they were promised, they say, turned out to be illusory.",
+      "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
+      "link": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
+      "summary": "Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.",
       "source": "NYTimes World",
       "region": "World",
-      "published": "2026-11-28 21:06",
-      "published_iso": "2026-11-28T21:06:13+00:00",
-      "score": 100,
-      "keywords": [
-        "russia"
-      ]
-    },
-    {
-      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-      "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-11-28 20:57",
-      "published_iso": "2026-11-28T20:57:51+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-      "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-      "summary": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-11-28 20:20",
-      "published_iso": "2026-11-28T20:20:42+00:00",
+      "published": "2026-11-29 13:00",
+      "published_iso": "2026-11-29T13:00:55+00:00",
       "score": 100,
       "keywords": [
         "russia",
         "ukraine",
         "war"
       ]
-    },
-    {
-      "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-      "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
-      "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken offline...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 20:00",
-      "published_iso": "2026-11-28T20:00:47+00:00",
-      "score": 100,
-      "keywords": [
-        "cyber"
-      ]
-    },
-    {
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-11-28 19:54",
-      "published_iso": "2026-11-28T19:54:16+00:00",
-      "score": 100,
-      "keywords": []
     },
     {
       "title": "Why Russia Is Erasing Stalin’s Crimes",
@@ -535,35 +752,6 @@
       "score": 100,
       "keywords": [
         "russia",
-        "ukraine",
-        "us",
-        "war"
-      ]
-    },
-    {
-      "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-      "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-      "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 16:00",
-      "published_iso": "2026-11-28T16:00:44+00:00",
-      "score": 100,
-      "keywords": [
-        "climate",
-        "us"
-      ]
-    },
-    {
-      "title": "More children reunited with their families amid war in Ukraine",
-      "link": "https://www.france24.com/en/more-children-reunited-with-their-families-amid-war-in-ukraine",
-      "summary": "Nine ​additional ​children have been reunited with ​their ‌families ⁠amid ‌the war ⁠in Ukraine, bringing the ​total to ‌43 amid an ‌effort ​led by US first lady Melania ​Trump, ​the ​White House ​said on Wednesday.",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-11-28 10:53",
-      "published_iso": "2026-11-28T10:53:48+00:00",
-      "score": 100,
-      "keywords": [
         "ukraine",
         "us",
         "war"
@@ -586,422 +774,232 @@
       ]
     },
     {
-      "title": "Why Spain's upcoming election matters to the world",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
-      "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
+      "title": "Spain's conservative party wins, but will need far-right to govern",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+      "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
       "source": "NPR World",
       "region": "World",
-      "published": "2026-11-28 22:31",
-      "published_iso": "2026-11-28T22:31:17+00:00",
+      "published": "2026-11-29 22:23",
+      "published_iso": "2026-11-29T22:23:49+00:00",
       "score": 99,
       "keywords": [
         "election"
       ]
     },
     {
-      "title": "Taiwan's local elections could have big impact on geopolitics across the region",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
-      "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
+      "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
+      "summary": "A man is back in Minneapolis after fighting for ISIS and is now helping the US, and trying to start a new life.",
       "source": "NPR World",
       "region": "World",
-      "published": "2026-11-28 22:24",
-      "published_iso": "2026-11-28T22:24:42+00:00",
+      "published": "2026-11-29 22:20",
+      "published_iso": "2026-11-29T22:20:43+00:00",
       "score": 99,
       "keywords": [
-        "election"
+        "us"
       ]
     },
     {
-      "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
-      "link": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
-      "summary": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-11-28 15:39",
-      "published_iso": "2026-11-28T15:39:19+00:00",
-      "score": 99,
-      "keywords": [
-        "china",
-        "election"
-      ]
-    },
-    {
-      "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-      "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-      "summary": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless stor...",
+      "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
+      "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+      "summary": "PP and Vox clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead o...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-11-28 21:47",
-      "published_iso": "2026-11-28T21:47:53+00:00",
+      "published": "2026-11-29 23:47",
+      "published_iso": "2026-11-29T23:47:35+00:00",
       "score": 98,
       "keywords": []
     },
     {
-      "title": "Somali American Uber driver attacked in alleged hate crime has died, says Cair",
-      "link": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair",
-      "summary": "Mohamed Yusuf passes away in hospital after passenger assaulted him in suburban Minnesota city The Somali American Uber driver who was the victim of a brutal attack earlier this month in what his family called a “hate crime” died on Saturday morning at Hennep...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 21:47",
-      "published_iso": "2026-11-28T21:47:15+00:00",
-      "score": 98,
-      "keywords": []
-    },
-    {
-      "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-      "link": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-      "summary": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan province of Kunar on Saturday killed 10 people and wounded another 110, most o...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 20:40",
-      "published_iso": "2026-11-28T20:40:49+00:00",
-      "score": 98,
-      "keywords": []
-    },
-    {
-      "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-      "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-      "summary": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival The Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjamin Netanyahu to immediate talks after the caretaker prime minister, who is figh...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 20:04",
-      "published_iso": "2026-11-28T20:04:23+00:00",
-      "score": 98,
-      "keywords": []
-    },
-    {
-      "title": "France and seven other countries call for Palestinian elections in early 2027",
-      "link": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
-      "summary": "France and seven other countries including the UK and Canada on Saturday urged the Palestinian Authority to hold its delayed parliamentary and presidential votes by the end of March 2027. They criticised Mahmoud Abbas's move to push both back to September and...",
+      "title": "Estonia to shut border with Russia over alleged sabotage plot",
+      "link": "https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
+      "summary": "Estonia allowed the last travellers to cross into Russia on Monday before closing its border for at least six months after a foiled arson attempt at a drone factory near Tallinn that it blamed on Moscow. Road and pedestrian crossings, including in Narva, were...",
       "source": "France 24",
       "region": "Europe",
-      "published": "2026-11-28 20:04",
-      "published_iso": "2026-11-28T20:04:16+00:00",
+      "published": "2026-11-30 03:36",
+      "published_iso": "2026-11-30T03:36:43+00:00",
+      "score": 97,
+      "keywords": [
+        "russia"
+      ]
+    },
+    {
+      "title": "Ex-Philippines president Duterte faces blockbuster ICC trial for crimes against humanity",
+      "link": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity",
+      "summary": "Former Philippines president Rodrigo Duterte will stand trial for crimes against humanity at the International Criminal Court on Monday. Duterte faces three counts of co-conspiring to commit murders as part of his brutal war on drugs, which prosecutors allege...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-11-30 03:09",
+      "published_iso": "2026-11-30T03:09:22+00:00",
+      "score": 97,
+      "keywords": [
+        "war"
+      ]
+    },
+    {
+      "title": "Paris court to rule on Sarkozy’s appeal in Libyan campaign funding case",
+      "link": "https://www.france24.com/en/france/20261130-paris-court-nicolas-sarkozy-appeal-libyan-campaign-funding-case",
+      "summary": "A Paris court will rule Monday on former French president Nicolas Sarkozy’s appeal in a case over alleged Libyan financing for his 2007 presidential election campaign. Sarkozy, who denies wrongdoing, spent 20 days in jail last year before being released pendi...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-11-30 02:38",
+      "published_iso": "2026-11-30T02:38:26+00:00",
       "score": 97,
       "keywords": [
         "election"
       ]
     },
     {
-      "title": "Spain votes as far right eyes first government role in half a century",
-      "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
-      "summary": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 04:50",
-      "published_iso": "2026-11-29T04:50:30+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Domestic abuse survivors find strength through boxing",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
-      "summary": "Domestic abuse survivors turn to boxing to help them heal after trauma and rebuild the confidence they lost.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 03:29",
-      "published_iso": "2026-11-29T03:29:43+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Netanyahu proposes rotational govt as he fights for survival",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
-      "summary": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 03:07",
-      "published_iso": "2026-11-29T03:07:13+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Police officer set on fire during Albania protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
-      "summary": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 01:47",
-      "published_iso": "2026-11-29T01:47:57+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Electric scooter interrupts Polish football match",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
-      "summary": "A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 01:32",
-      "published_iso": "2026-11-29T01:32:06+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Men in Vienna rally against violence towards women",
-      "link": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
-      "summary": "Organisers say 2,500 people joined the rally, Austria's second male-led protest against gender-based violence this year.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-29 01:08",
-      "published_iso": "2026-11-29T01:08:17+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-      "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-      "summary": "Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-28 23:57",
-      "published_iso": "2026-11-28T23:57:47+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Miraculous rescue of boy from borehole in Indonesia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
-      "summary": "A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-28 23:53",
-      "published_iso": "2026-11-28T23:53:41+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Neo-Nazi organisation marches through Sweden’s capital",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
-      "summary": "Active Club, operating under the name of White Boys Stockholm, marched through Stockholm’s inner city.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-28 23:37",
-      "published_iso": "2026-11-28T23:37:11+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
-      "summary": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-28 22:00",
-      "published_iso": "2026-11-28T22:00:22+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
-      "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
-      "summary": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-11-28 21:34",
-      "published_iso": "2026-11-28T21:34:07+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-11-27 18:42",
-      "published_iso": "2026-11-27T18:42:50+00:00",
-      "score": 96,
+      "title": "North Korea’s Kim Jong Un to meet Xi Jinping on state visit to China",
+      "link": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+      "summary": "North Korean leader Kim Jong Un will visit China at President Xi Jinping’s invitation, state media in both countries said on Monday, without giving a date. The trip, Kim’s seventh since taking office in 2011, is expected to focus on expanding cooperation and...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-11-30 02:28",
+      "published_iso": "2026-11-30T02:28:04+00:00",
+      "score": 97,
       "keywords": [
-        "ukraine",
-        "war"
+        "china"
       ]
     },
     {
-      "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
-      "link": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-11-27 06:09",
-      "published_iso": "2026-11-27T06:09:31+00:00",
-      "score": 96,
-      "keywords": [
-        "election",
-        "europe"
-      ]
-    },
-    {
-      "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-      "summary": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-11-28 23:27",
-      "published_iso": "2026-11-28T23:27:14+00:00",
-      "score": 95,
-      "keywords": []
-    },
-    {
-      "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
-      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
-      "summary": "Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-11-28 22:56",
-      "published_iso": "2026-11-28T22:56:52+00:00",
-      "score": 95,
-      "keywords": []
-    },
-    {
-      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
-      "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
-      "summary": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-11-28 20:59",
-      "published_iso": "2026-11-28T20:59:35+00:00",
-      "score": 95,
-      "keywords": []
-    },
-    {
-      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-      "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-      "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of t...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 18:44",
-      "published_iso": "2026-11-28T18:44:41+00:00",
-      "score": 95,
-      "keywords": [
-        "security"
-      ]
-    },
-    {
-      "title": "Counter-terrorism police watching far-right group who pose as security guards",
-      "link": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk",
-      "summary": "Exclusive: Members of British Security UK being monitored after 12 people were arrested over ‘potential serious threat’ to Muslim event Counter-terrorism police are monitoring a far-right group whose members pose as security guards and which has threatened to...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 17:13",
-      "published_iso": "2026-11-28T17:13:13+00:00",
-      "score": 95,
-      "keywords": [
-        "security"
-      ]
-    },
-    {
-      "title": "Google told to cease building Belgian datacentre over lack of planning permit",
-      "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-      "summary": "Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 17:09",
-      "published_iso": "2026-11-28T17:09:41+00:00",
-      "score": 95,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
-      "link": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
-      "summary": "US army detonated lead azide earlier this week to prevent uncontrolled explosion of toxic bomb-making material There are no indications of elevated lead levels in Iowa ’s drinking water following the detonation of the nation’s entire stockpile of lead azide,...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 16:42",
-      "published_iso": "2026-11-28T16:42:51+00:00",
-      "score": 95,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
-      "link": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
-      "summary": "New York tradition kicked off two days late as east coast still recovering from power outages and travel disruptions The rescheduled Macy’s Thanksgiving Day parade kicked off on Saturday in New York City after severe storms brought heavy rain, winds and flood...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 15:20",
-      "published_iso": "2026-11-28T15:20:13+00:00",
-      "score": 95,
-      "keywords": [
-        "flood"
-      ]
-    },
-    {
-      "title": "US regulators eye kratom as overdose deaths mount",
-      "link": "https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators",
-      "summary": "Kratom advocates say a ‘critical distinction’ should be made between natural and chemically enhanced versions of drug The US government is paying more attention to kratom after the apparent overdose deaths of young people, but advocates say the synthetic drug...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 14:00",
-      "published_iso": "2026-11-28T14:00:41+00:00",
-      "score": 95,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-      "link": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
-      "summary": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff members, the organisation has said. MSF s...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 12:14",
-      "published_iso": "2026-11-28T12:14:49+00:00",
-      "score": 95,
-      "keywords": [
-        "security"
-      ]
-    },
-    {
-      "title": "Spain to vote in election that could put far right in power for first time since Franco",
-      "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-      "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards head to the polls on Sunday to vote in a high-stakes snap general election that could put a far-right party in government for the first ti...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-11-28 11:00",
-      "published_iso": "2026-11-28T11:00:39+00:00",
-      "score": 95,
+      "title": "Spain’s right hails ‘sweeping change’ as Sanchez’s eight-year rule ends",
+      "link": "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez",
+      "summary": "Spain’s conservative leader Alberto Nunez Feijoo hailed “sweeping change” on Sunday after his Popular Party and the far right won a clear parliamentary majority in a snap election, ending Socialist Prime Minister Pedro Sanchez’s eight-year rule. Anger over th...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-11-30 02:13",
+      "published_iso": "2026-11-30T02:13:04+00:00",
+      "score": 97,
       "keywords": [
         "election"
       ]
     },
     {
-      "title": "Ukraine restricts reporting on impact of Russian strikes",
-      "link": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
-      "summary": "Ukraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, as Moscow steps up its bombardments ahead of winter. \"The idea is to maximize the difficulty that the Russians wil...",
+      "title": "Pakistani astronaut returns to Earth after landmark mission to China’s space station",
+      "link": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
+      "summary": "Two Chinese astronauts and a Pakistani astronaut returned to Earth on Monday after the first mission to China’s space station to include a foreign national. The Shenzhou 23 capsule landed in China’s Inner Mongolia region, and all three crew members were in go...",
       "source": "France 24",
       "region": "Europe",
-      "published": "2026-11-28 18:18",
-      "published_iso": "2026-11-28T18:18:41+00:00",
-      "score": 94,
+      "published": "2026-11-30 00:46",
+      "published_iso": "2026-11-30T00:46:32+00:00",
+      "score": 97,
       "keywords": [
-        "russia",
-        "ukraine"
+        "china"
       ]
     },
     {
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-11-28 18:01",
-      "published_iso": "2026-11-28T18:01:05+00:00",
-      "score": 94,
+      "title": "Who is Alberto Nuñez Feijoo, the 'predictable' conservative set to be Spain's next PM?",
+      "link": "https://www.france24.com/en/europe/20261130-who-is-alberto-nunez-feijoo-the-reserved-conservative-likely-to-be-spain-s-new-pm",
+      "summary": "Spanish conservative Alberto Nuñez Feijoo led his Popular Party (PP) to victory in Sunday's election, defeating socialist Prime Minister Pedro Sanchez. A native of Galicia in Spain's rural northwest, the reserved the 65-year-old has banked on his image as a c...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-11-30 00:19",
+      "published_iso": "2026-11-30T00:19:17+00:00",
+      "score": 97,
+      "keywords": [
+        "election"
+      ]
+    },
+    {
+      "title": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
+      "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+      "summary": "",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-11-29 21:34",
+      "published_iso": "2026-11-29T21:34:33+00:00",
+      "score": 97,
+      "keywords": [
+        "election"
+      ]
+    },
+    {
+      "title": "Running out of road: The rise and fall of Spain’s Pedro Sanchez",
+      "link": "https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss",
+      "summary": "Socialist PM turned repeated setbacks into comebacks throughout his political career - but not this time.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 05:42",
+      "published_iso": "2026-11-30T05:42:53+00:00",
+      "score": 96,
       "keywords": []
     },
     {
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-11-28 16:53",
-      "published_iso": "2026-11-28T16:53:20+00:00",
-      "score": 94,
+      "title": "Yemen president to continue military operations ‘until Houthis defeated’",
+      "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
+      "summary": "Yemeni President Rashad al-Alimi gives updates on ongoing military operations across Marib, Taiz, Saada and Hodeidah.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 05:41",
+      "published_iso": "2026-11-30T05:41:56+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Spain swings to the right, handing Vox kingmaker role",
+      "link": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
+      "summary": "The far-right party could enter national government for the first time since Spain returned to democracy in 1975.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 04:34",
+      "published_iso": "2026-11-30T04:34:32+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Indonesians demand justice after teen dies in alleged bullying attack",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
+      "summary": "Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 03:56",
+      "published_iso": "2026-11-30T03:56:57+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Robot dogs join the fight against Haitian gangs",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss",
+      "summary": "A robot dog was seen taking part in a raid by El Salvador’s forces in Haiti.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 03:42",
+      "published_iso": "2026-11-30T03:42:48+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Israel to seek death penalty for Palestinian in first case under new law",
+      "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+      "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 02:04",
+      "published_iso": "2026-11-30T02:04:11+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "ICE agent drags man out of shop, sprays people trying to intervene",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss",
+      "summary": "A federal immigration agent was filmed violently dragging a man out of a grocery store in Lamont, California.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 01:55",
+      "published_iso": "2026-11-30T01:55:24+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+      "link": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+      "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-11-30 00:47",
+      "published_iso": "2026-11-30T00:47:55+00:00",
+      "score": 96,
       "keywords": []
     }
   ]
