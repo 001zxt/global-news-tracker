@@ -1,411 +1,227 @@
 {
-  "generated_at": "2026-12-04T01:21:54+00:00",
+  "generated_at": "2026-12-05T08:15:22+00:00",
   "article_count": 80,
   "source_count": 8,
   "errors": [],
   "articles": [
     {
-      "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-      "summary": "This live blog is now closed. Jensen Huang accused of having ‘sold out’ US during tense Senate hearing Sign up for the Breaking News US email The Senate banking hearing, where Jensen Huang is facing lawmakers for the first time publicly since he was reinstate...",
+      "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
+      "link": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
+      "summary": "Exclusive: Kemi Badenoch looking into plan for CCHQ to impose shortlists after failed effort to bring in outside talent Conservative activists say the party’s now-paused parliamentary selection system is in chaos, with only 18 candidates of 635 currently in p...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-04 01:01",
-      "published_iso": "2026-12-04T01:01:08+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "More than 260 animals die at ranch in southern California amid flood waters",
-      "link": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
-      "summary": "Grand Topham Ranch in Camarillo, which housed pigs, horses, geese and chickens, got 5in of rain in one day More than 260 animals died at a ranch in southern California this week when parts of the region were deluged by a winter storm, Ventura county officials...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-04 00:52",
-      "published_iso": "2026-12-04T00:52:57+00:00",
-      "score": 100,
-      "keywords": [
-        "flood"
-      ]
-    },
-    {
-      "title": "Can Ghana turn its raw commodities into industrial wealth?",
-      "link": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss",
-      "summary": "Ghana wants to process more of its cocoa, rubber and cashew at home, but who stands to benefit?",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-04 00:48",
-      "published_iso": "2026-12-04T00:48:55+00:00",
+      "published": "2026-12-05 08:00",
+      "published_iso": "2026-12-05T08:00:21+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-      "link": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-      "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email , free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on co...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-04 00:38",
-      "published_iso": "2026-12-04T00:38:12+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "source": "TechCrunch AI",
-      "region": "Technology",
-      "published": "2026-12-04 00:35",
-      "published_iso": "2026-12-04T00:35:52+00:00",
-      "score": 100,
-      "keywords": [
-        "china"
-      ]
-    },
-    {
-      "title": "Clashes in Beirut as Hezbollah protests enter third day",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
-      "summary": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-04 00:35",
-      "published_iso": "2026-12-04T00:35:06+00:00",
-      "score": 100,
-      "keywords": [
-        "security"
-      ]
-    },
-    {
-      "title": "Christmas fears grow amid record flu hospitalisations in England for time of year",
-      "link": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine",
-      "summary": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptake Flu has left a record number of people in hospital in England for this time of year, prompting fears that Christmas socialising could overwhelm the NHS. Hospitals have mor...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-04 00:00",
-      "published_iso": "2026-12-04T00:00:03+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-      "summary": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-04 00:00",
-      "published_iso": "2026-12-04T00:00:00+00:00",
-      "score": 100,
-      "keywords": [
-        "war"
-      ]
-    },
-    {
-      "title": "Trump signs permitting bill for development despite environment concerns",
-      "link": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
-      "summary": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-03 23:54",
-      "published_iso": "2026-12-03T23:54:34+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
-      "link": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
-      "summary": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-03 23:53",
-      "published_iso": "2026-12-03T23:53:49+00:00",
-      "score": 100,
-      "keywords": [
-        "europe",
-        "russia",
-        "ukraine",
-        "us"
-      ]
-    },
-    {
-      "title": "One Nation’s controversial general manager Kelvin Morton resigns, ‘effective immediately’",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/03/one-nation-general-manager-kelvin-morton-resigns-effective-immediately-ntwnfb",
-      "summary": "Morton was tasked with improving party’s internal processes but tenure was marred by series of leaks and disputes Get our daily political email , free app or daily news podcast One Nation’s general manager and national treasurer, Kelvin Morton , has resigned...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-03 23:53",
-      "published_iso": "2026-12-03T23:53:47+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Washington judge orders pause on enforcement of sex-verification law for girls’ sports",
-      "link": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
-      "summary": "Critics say anti-trans Initiative 638 may be unconstitutional and does not clarify how doctors must examine athletes A county judge in Seattle has ordered a pause on the enforcement of Initiative 638 , a statewide ban on transgender girls’ participation in gi...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-03 23:43",
-      "published_iso": "2026-12-03T23:43:50+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "UN chief condemns drone strike on humanitarian site in Sudan",
-      "link": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
-      "summary": "Antonio Guterres urges accountability for attacks on aid workers in Sudan, as UN workers in country face fatal attacks.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-03 23:38",
-      "published_iso": "2026-12-03T23:38:42+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
-      "link": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
-      "summary": "A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-03 23:31",
-      "published_iso": "2026-12-03T23:31:14+00:00",
-      "score": 100,
-      "keywords": [
-        "russia"
-      ]
-    },
-    {
-      "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
-      "link": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
-      "summary": "Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax A new household levy to fund the BBC is back on the table, after a mounting political and grassroots backlash against a plan to...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-03 23:15",
-      "published_iso": "2026-12-03T23:15:43+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
-      "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-      "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 23:15",
-      "published_iso": "2026-12-03T23:15:32+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "US Muslim groups report bomb threat against mosques in North Carolina",
-      "link": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss",
-      "summary": "So far, authorities have not verified the authenticity of the threat, which prompted the closure of facilities.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-03 23:10",
-      "published_iso": "2026-12-03T23:10:25+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "UNESCO approval of Algeria’s zellige mosaic art reignites Morocco row",
-      "link": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
-      "summary": "UNESCO's decision is a symbolic victory for Algeria in its long-running cultural tug-of-war with regional rival Morocco.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-03 23:06",
-      "published_iso": "2026-12-03T23:06:42+00:00",
-      "score": 100,
-      "keywords": [
-        "war"
-      ]
-    },
-    {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 23:02",
-      "published_iso": "2026-12-03T23:02:31+00:00",
-      "score": 100,
-      "keywords": [
-        "ai",
-        "china",
-        "security",
-        "us"
-      ]
-    },
-    {
-      "title": "Russell Brand to appeal against conviction for rape and sexual assault",
-      "link": "https://www.theguardian.com/news/2026/dec/03/russell-brand-lodges-appeal-against-conviction-for-and-sexual-assault",
-      "summary": "Disgraced comedian also lodges notice to appeal against his 10-and-a-half-year prison sentence, Metropolitan police say Russell Brand has lodged notice of an appeal against his conviction and prison sentence for rape and sexual assault. Brand, 51, was jailed...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-03 23:00",
-      "published_iso": "2026-12-03T23:00:11+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
-      "link": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
-      "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 22:59",
-      "published_iso": "2026-12-03T22:59:13+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
-      "link": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats",
-      "summary": "Republicans and Democrats alike pledge more scrutiny of Nvidia CEO after grilling of tech billionaire US politics – follow live Top Democrats warned that Thursday’s high-profile grilling of Jensen Huang was “just the start” for the Nvidia CEO as they prepare...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-03 22:58",
-      "published_iso": "2026-12-03T22:58:59+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
-      "link": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss",
-      "summary": "Gonzalez ran for president against Nicolas Maduro in 2024 and was widely believed to be the legitimate winner.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-03 22:45",
-      "published_iso": "2026-12-03T22:45:20+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Houthi rebels strike central Riyadh for first time in years-long war",
-      "link": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
-      "summary": "Saudi Arabia said Thursday that Houthi rebels targeted Riyadh with a missile, with falling debris striking an office tower in the city centre and injuring four people. The incident marks the first reported strike to hit central Riyadh in the years-long confli...",
+      "title": "🔴 US fighter jet downed over the Strait of Hormuz, uncertainty around cause",
+      "link": "http://france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
+      "summary": "",
       "source": "France 24",
       "region": "Europe",
-      "published": "2026-12-03 22:39",
-      "published_iso": "2026-12-03T22:39:23+00:00",
+      "published": "2026-12-05 07:38",
+      "published_iso": "2026-12-05T07:38:10+00:00",
       "score": 100,
       "keywords": [
-        "war"
+        "us"
       ]
     },
     {
-      "title": "Only Fools and Horses actor David Jason denies online claims of sexual misconduct",
-      "link": "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
-      "summary": "Jason, 86, says he is ‘not a sexual predator’ and that ‘gossip’ has left his career in tatters The Only Fools and Horses actor David Jason has responded to online claims against him, saying: “I am not a sexual predator and I’ve never been a danger to women. B...",
+      "title": "Live: US fighter jet downed over the Strait of Hormuz",
+      "link": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz",
+      "summary": "Iran's Mehr news agency reported that Iranian air defences had shot down a US F-16 near the Strait of Hormuz on Friday. US President Donald Trump confirmed the pilot was rescued near Oman and remains in good condition. Follow our Liveblog for the latest updat...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-05 07:34",
+      "published_iso": "2026-12-05T07:34:54+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Massive fire engulfs St. Louis warehouse in US",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
+      "summary": "Massive fire engulfs St. Louis warehouse in US",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 07:31",
+      "published_iso": "2026-12-05T07:31:48+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+      "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+      "summary": "Cause of crash unknown, with pilot rescued by US drone boat after flying near the waterway and ejecting near the coast of Oman A US F-16 fighter jet pilot has been rescued after ejecting from the craft near the strait of Hormuz on Friday. US Central Command (...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-03 22:35",
-      "published_iso": "2026-12-03T22:35:21+00:00",
+      "published": "2026-12-05 07:24",
+      "published_iso": "2026-12-05T07:24:13+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "FT journalists escalate row over order to return to office four days a week",
+      "link": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
+      "summary": "Exclusive: Union members vote to take dispute to Acas with NUJ saying management have not ‘presented a business case’ for move Journalists at the Financial Times have escalated a row over management plans to order staff back to the office four days a week. Me...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-05 07:00",
+      "published_iso": "2026-12-05T07:00:20+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "Rafter whose ill-fated LA storm trip prompted huge rescue detained by ICE",
-      "link": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
-      "summary": "Records show Jacob Hillhouse, Canadian content creator who took raft into fast-moving LA river, taken into custody Jacob Hillhouse, a Canadian content creator who took an ill-conceived rafting trip down the Los Angeles river during Tuesday’s powerful storm, h...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-03 22:27",
-      "published_iso": "2026-12-03T22:27:45+00:00",
+      "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+      "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+      "summary": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 06:59",
+      "published_iso": "2026-12-05T06:59:57+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "source": "TechCrunch AI",
-      "region": "Technology",
-      "published": "2026-12-03 22:22",
-      "published_iso": "2026-12-03T22:22:38+00:00",
+      "title": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
+      "link": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
+      "summary": "French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 06:59",
+      "published_iso": "2026-12-05T06:59:50+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Trump picks Mike Waltz as next White House press secretary",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+      "summary": "The US ambassador to the UN ‘has been outstanding at every level’, says Donald Trump in announcing new role Michael Waltz, the ⁠US ambassador ⁠to ​the ‌United Nations, ‌will be the next White House press secretary, starting ‌on 1 January, Donald Trump said in...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-05 06:57",
+      "published_iso": "2026-12-05T06:57:50+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-05 06:57",
+      "published_iso": "2026-12-05T06:57:02+00:00",
       "score": 100,
       "keywords": [
         "ai"
       ]
     },
     {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "title": "Meet the face behind a viral AI chatbot",
+      "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
       "source": "BBC World",
       "region": "World",
-      "published": "2026-12-03 22:21",
-      "published_iso": "2026-12-03T22:21:29+00:00",
+      "published": "2026-12-05 06:56",
+      "published_iso": "2026-12-05T06:56:25+00:00",
       "score": 100,
       "keywords": [
-        "russia"
+        "ai"
       ]
     },
     {
-      "title": "John Bolton sentencing: Could Trump’s former adviser go to prison?",
-      "link": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss",
-      "summary": "Trump’s former national security adviser faces up to five years in prison under a plea agreement.",
+      "title": "Gambians to vote with marbles as Barrow seeks third term",
+      "link": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term",
+      "summary": "Incumbent President Adama Barrow is favoured to win another term as Gambians cast ballots on Saturday using the country’s distinctive marble-and-drum system. With final results expected on Sunday, frustrations over unemployment, migration and unfinished democ...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-05 06:34",
+      "published_iso": "2026-12-05T06:34:09+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+      "link": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+      "summary": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airport A Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist g...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-05 06:33",
+      "published_iso": "2026-12-05T06:33:58+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "The peril of affordability politics",
+      "link": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
+      "summary": "Lowering living costs and fighting climate change should go hand in hand, not come at each other’s expense.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-12-03 22:19",
-      "published_iso": "2026-12-03T22:19:21+00:00",
-      "score": 100,
-      "keywords": [
-        "security"
-      ]
-    },
-    {
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 22:01",
-      "published_iso": "2026-12-03T22:01:10+00:00",
+      "published": "2026-12-05 06:16",
+      "published_iso": "2026-12-05T06:16:32+00:00",
       "score": 100,
       "keywords": [
         "climate"
       ]
     },
     {
-      "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-      "link": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
-      "summary": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention.",
+      "title": "At least 30 hostages taken at Canadian-run Reko Diq copper-gold mine in Pakistan",
+      "link": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+      "summary": "Around 30 workers including at least two Australians have been taken hostage, authorities said Saturday in what has been described as a militant attack on a Canadian-run copper and gold project, as security fears threaten Islamabad’s drive to attract foreign...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-05 06:12",
+      "published_iso": "2026-12-05T06:12:11+00:00",
+      "score": 100,
+      "keywords": [
+        "security"
+      ]
+    },
+    {
+      "title": "Why Europe is struggling to contain the rise of the far right",
+      "link": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
+      "summary": "Spain’s election exposes the dangers of mainstream parties accommodating the far right and adopting its positions.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-12-03 20:45",
-      "published_iso": "2026-12-03T20:45:35+00:00",
+      "published": "2026-12-05 06:08",
+      "published_iso": "2026-12-05T06:08:25+00:00",
       "score": 100,
       "keywords": [
-        "us"
+        "election",
+        "europe"
       ]
     },
     {
-      "title": "Russian embassy demands ‘immediate release’ of journalist in ICE custody",
-      "link": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
-      "summary": "DHS says agents arrested Mikhail Akinchenko, a journalist for Russian state broadcaster Channel One, in Virginia The Russian embassy in Washington has demanded the “immediate release” of a correspondent for one of its state television broadcasters, who it sai...",
-      "source": "The Guardian World",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "source": "BBC World",
       "region": "World",
-      "published": "2026-12-03 20:12",
-      "published_iso": "2026-12-03T20:12:48+00:00",
+      "published": "2026-12-05 06:05",
+      "published_iso": "2026-12-05T06:05:38+00:00",
       "score": 100,
       "keywords": [
-        "russia"
+        "china"
       ]
     },
     {
-      "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
-      "link": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
-      "summary": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vagu...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-03 20:06",
-      "published_iso": "2026-12-03T20:06:58+00:00",
+      "title": "Trump appoints UN Ambassador Mike Waltz as White House press secretary",
+      "link": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary",
+      "summary": "US President Donald Trump has named UN Ambassador Mike Waltz as his next press secretary, returning the former national security adviser to the administration’s inner circle despite the security scandal that forced him from the role. Waltz, will take office o...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-05 06:00",
+      "published_iso": "2026-12-05T06:00:46+00:00",
       "score": 100,
       "keywords": [
         "security",
@@ -413,188 +229,90 @@
       ]
     },
     {
-      "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
-      "link": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
-      "summary": "The Kremlin’s embrace of the bizarre ‘conversation’ seems to bolster its strategy of portraying France and the UK as hostile powers Russia’s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call i...",
+      "title": "Shabana Mahmood meets LGBTQ+ MPs and activists after comments on police at pride marches",
+      "link": "https://www.theguardian.com/politics/2026/dec/05/shabana-mahmood-meets-lgbt-mps-activists-police-pride-marches",
+      "summary": "Exclusive: home secretary tries to reassure critics after row over comments on officers marching in uniform Shabana Mahmood has held a series of peacekeeping meetings with LGBTQ+ MPs and activists after causing anger with her recent comments about police offi...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-03 20:00",
-      "published_iso": "2026-12-03T20:00:46+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "ukraine",
-        "war"
-      ]
-    },
-    {
-      "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
-      "link": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-      "summary": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital Russia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the Ukrainian capital and elsewhere in attacks th...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-03 19:15",
-      "published_iso": "2026-12-03T19:15:52+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "ukraine"
-      ]
-    },
-    {
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 19:10",
-      "published_iso": "2026-12-03T19:10:57+00:00",
+      "published": "2026-12-05 06:00",
+      "published_iso": "2026-12-05T06:00:19+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "China seeks to regulate relationships between humans and robots",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 18:53",
-      "published_iso": "2026-12-03T18:53:03+00:00",
-      "score": 100,
-      "keywords": [
-        "china"
-      ]
-    },
-    {
-      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 18:50",
-      "published_iso": "2026-12-03T18:50:25+00:00",
-      "score": 100,
-      "keywords": [
-        "election"
-      ]
-    },
-    {
-      "title": "Millions in US skip essentials to afford healthcare, survey finds",
-      "link": "https://www.aljazeera.com/news/2026/12/3/millions-in-us-skip-essentials-to-afford-healthcare-survey-finds?traffic_source=rss",
-      "summary": "The financial burden of household healthcare is a routine source of stress for a majority of Americans, poll finds.",
+      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+      "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+      "summary": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-12-03 18:48",
-      "published_iso": "2026-12-03T18:48:24+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 18:48",
-      "published_iso": "2026-12-03T18:48:17+00:00",
+      "published": "2026-12-05 05:28",
+      "published_iso": "2026-12-05T05:28:55+00:00",
       "score": 100,
       "keywords": [
         "russia"
       ]
     },
     {
-      "title": "Nvidia CEO Huang's public hearing reveals new details on timeline discrepancies",
-      "link": "https://www.france24.com/en/nvidia-ceo-huang-s-public-hearing-reveals-new-details-on-timeline-discrepancies",
-      "summary": "Nvidia CEO Jensen Huang’s testimony at a US Senate committee hearing Thursday revealed new details about his ties to Megaspeed and its former executive Alice Huang, showing that the relationship was much closer than the AI boss previously indicated. FRANCE 24...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-03 17:52",
-      "published_iso": "2026-12-03T17:52:01+00:00",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-05 05:25",
+      "published_iso": "2026-12-05T05:25:10+00:00",
       "score": 100,
       "keywords": [
-        "ai",
+        "security",
         "us"
       ]
     },
     {
-      "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-      "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-      "summary": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
+      "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+      "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+      "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
       "source": "NYTimes World",
       "region": "World",
-      "published": "2026-12-03 17:34",
-      "published_iso": "2026-12-03T17:34:19+00:00",
+      "published": "2026-12-05 05:24",
+      "published_iso": "2026-12-05T05:24:34+00:00",
       "score": 100,
       "keywords": [
-        "russia"
-      ]
-    },
-    {
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 17:17",
-      "published_iso": "2026-12-03T17:17:29+00:00",
-      "score": 100,
-      "keywords": [
-        "china",
-        "us"
-      ]
-    },
-    {
-      "title": "'Crude forgery': Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
-      "link": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
-      "summary": "Moscow summoned the British and French ambassadors on Thursday over a supposed phone conversation between Andy Burnham and Emmanuel Macron. The Kremlin says the transcript shows both countries want to drag out the war in Ukraine and are preparing for a nuclea...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-03 17:13",
-      "published_iso": "2026-12-03T17:13:53+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "ukraine",
-        "war"
-      ]
-    },
-    {
-      "title": "Nvidia scandal: CEO Jensen Huang questioned at Senate hearing",
-      "link": "https://www.france24.com/en/video/20261203-nvidia-scandal-ceo-jensen-huang-questioned-at-senate-hearing",
-      "summary": "Nvidia CEO Jensen Huang arrived on Capitol Hill Thursday, December 3, for his first public congressional hearing where lawmakers will probe his ties to a woman accused ​of being a Chinese spy and look into exports of the company's advanced AI chips ‌to ⁠China.",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-03 17:10",
-      "published_iso": "2026-12-03T17:10:39+00:00",
-      "score": 100,
-      "keywords": [
-        "ai",
         "china"
       ]
     },
     {
-      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
-      "link": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-      "summary": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
+      "title": "Trump mocks California county, renames forest after John Wayne",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+      "summary": "US President Donald Trump signed executive orders to rename California landmarks after John Wayne.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 05:03",
+      "published_iso": "2026-12-05T05:03:35+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
+      "link": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+      "summary": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
       "source": "NYTimes World",
       "region": "World",
-      "published": "2026-12-03 17:09",
-      "published_iso": "2026-12-03T17:09:12+00:00",
+      "published": "2026-12-05 05:01",
+      "published_iso": "2026-12-05T05:01:18+00:00",
       "score": 100,
       "keywords": [
         "war"
       ]
     },
     {
-      "title": "REPLAY: Nvidia CEO Jensen Huang testifies before US Congress",
-      "link": "https://www.france24.com/en/video/20261203-replay-nvidia-ceo-jensen-huang-testifies-before-us-congress",
-      "summary": "Nvidia chief executive Jensen Huang faced his first public questioning on Thursday over his affair with a suspected Chinese spy and alleged chip smuggling to China, with the Republican chairman of the US Senate Banking Committee warning him not to take part i...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-03 17:07",
-      "published_iso": "2026-12-03T17:07:25+00:00",
+      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+      "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "summary": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-05 05:01",
+      "published_iso": "2026-12-05T05:01:08+00:00",
       "score": 100,
       "keywords": [
         "china",
@@ -602,27 +320,276 @@
       ]
     },
     {
-      "title": "'Explosive session': Nvidia CEO Jensen Huang grilled on national security issues",
-      "link": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues",
-      "summary": "Reinstated Nvidia CEO Jensen Huang conceded the likelihood Thursday that his company's chips have been improperly smuggled to China. Huang's public testimony before the Senate Banking Committee followed an earlier marathon closed-door interview that frustrate...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-03 17:05",
-      "published_iso": "2026-12-03T17:05:38+00:00",
+      "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+      "link": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+      "summary": "Truck catches fire in Fujian province, and flames spread to other vehicles, according to state media.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 04:42",
+      "published_iso": "2026-12-05T04:42:38+00:00",
       "score": 100,
       "keywords": [
-        "china",
+        "china"
+      ]
+    },
+    {
+      "title": "Man in hospital after being shot by ICE officer in Texas",
+      "link": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
+      "summary": "Incident in San Antonio is latest in string of shootings across US as agents carry out Trump's mass deportation drive.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 04:33",
+      "published_iso": "2026-12-05T04:33:57+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
+      "summary": "US president says he invited as many as 15 world leaders from ‘very important countries’ Get our daily political email , free app or daily news podcast Anthony Albanese will visit Mar-a-Lago this month for the first time after Donald Trump relocated the upcom...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-05 04:23",
+      "published_iso": "2026-12-05T04:23:36+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+      "summary": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 04:16",
+      "published_iso": "2026-12-05T04:16:28+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-05 03:57",
+      "published_iso": "2026-12-05T03:57:42+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-05 03:48",
+      "published_iso": "2026-12-05T03:48:08+00:00",
+      "score": 100,
+      "keywords": [
         "security"
       ]
     },
     {
-      "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
-      "link": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-      "summary": "Ed Miliband holds press conference with German counterpart Johann Wadephul following recent damage to their diplomatic buildings in Kyiv Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new governme...",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-05 03:44",
+      "published_iso": "2026-12-05T03:44:06+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Trump says US ambassador to UN, Mike Waltz, will take on new role – as it happened",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+      "summary": "This blog is now closed. Huang Senate hearing exposes Republicans’ growing rift with Trump Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’ Sign up for the Breaking News US email John Bolton, Trump’s former national...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-03 16:57",
-      "published_iso": "2026-12-03T16:57:33+00:00",
+      "published": "2026-12-05 03:01",
+      "published_iso": "2026-12-05T03:01:07+00:00",
+      "score": 100,
+      "keywords": [
+        "election",
+        "us"
+      ]
+    },
+    {
+      "title": "Trump strongly defends war with Iran even after midterms drubbing",
+      "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+      "summary": "President doubles down on decision to go to war despite voter anger that cost Republicans and spurred blue wave Donald Trump vigorously defend the war with Iran during remarks at the Reagan National Defense Forum on Friday, even as his party’s midterm drubbin...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-05 02:37",
+      "published_iso": "2026-12-05T02:37:29+00:00",
+      "score": 100,
+      "keywords": [
+        "war"
+      ]
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-05 02:34",
+      "published_iso": "2026-12-05T02:34:15+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-05 02:08",
+      "published_iso": "2026-12-05T02:08:26+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-05 02:00",
+      "published_iso": "2026-12-05T02:00:24+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-05 01:42",
+      "published_iso": "2026-12-05T01:42:21+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-05 01:32",
+      "published_iso": "2026-12-05T01:32:28+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-05 01:32",
+      "published_iso": "2026-12-05T01:32:05+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+      "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+      "summary": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 01:21",
+      "published_iso": "2026-12-05T01:21:19+00:00",
+      "score": 100,
+      "keywords": [
+        "europe"
+      ]
+    },
+    {
+      "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+      "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "summary": "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-05 00:28",
+      "published_iso": "2026-12-05T00:28:51+00:00",
+      "score": 100,
+      "keywords": [
+        "security"
+      ]
+    },
+    {
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-05 00:11",
+      "published_iso": "2026-12-05T00:11:33+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Iran war live: Tehran claims another F-16 shot down US F-16 jet near Hormuz",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+      "summary": "Iran's military command says data from its air defence systems shows another F-16 shot down US F-16 jet near Hormuz.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 00:00",
+      "published_iso": "2026-12-05T00:00:00+00:00",
+      "score": 100,
+      "keywords": [
+        "us",
+        "war"
+      ]
+    },
+    {
+      "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+      "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+      "summary": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-04 23:47",
+      "published_iso": "2026-12-04T23:47:16+00:00",
+      "score": 100,
+      "keywords": [
+        "war"
+      ]
+    },
+    {
+      "title": "Why are Cubans scavenging for goods on a beach?",
+      "link": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-04 23:00",
+      "published_iso": "2026-12-04T23:00:13+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Return of the Mac(ron)? Handling the Kremlin, A new reign in Spain, & Beijing’s ‘Dictator Diplomacy’",
+      "link": "https://www.france24.com/en/tv-shows/the-world-this-week/20261204-return-of-the-mac-ron-handling-the-kremlin-a-new-reign-in-spain-beijing-s-dictator-diplomacy",
+      "summary": "Welcome to the World This Week with Gavin Lee. In a week where another European border closes with Russia and Moscow summons the French and British ambasadors; President Macron assesses his presidency and his one regret; Spain’s new leader in waiting outlines...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-04 22:36",
+      "published_iso": "2026-12-04T22:36:44+00:00",
       "score": 100,
       "keywords": [
         "europe",
@@ -630,227 +597,131 @@
       ]
     },
     {
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
       "source": "BBC World",
       "region": "World",
-      "published": "2026-12-03 16:46",
-      "published_iso": "2026-12-03T16:46:35+00:00",
-      "score": 100,
-      "keywords": [
-        "europe"
-      ]
-    },
-    {
-      "title": "Train travel on track amid AI revolution",
-      "link": "https://www.france24.com/en/tv-shows/people-profit/20261203-train-travel-on-track-amid-ai-revolution",
-      "summary": "High energy prices, environmental concerns and artificial intelligence are transforming the global travel market, with the rail industry poised to benefit. Governments are investing millions in rail infrastructure, and the global rail market could be worth mo...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-03 16:28",
-      "published_iso": "2026-12-03T16:28:47+00:00",
-      "score": 100,
-      "keywords": [
-        "ai",
-        "energy",
-        "market"
-      ]
-    },
-    {
-      "title": "What we know about the Senegal migrant boat tragedy",
-      "link": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 16:26",
-      "published_iso": "2026-12-03T16:26:47+00:00",
+      "published": "2026-12-04 21:55",
+      "published_iso": "2026-12-04T21:55:57+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "Heavy rain floods tents, schools, hospitals in war-battered Gaza",
-      "link": "https://www.france24.com/en/video/20261203-heavy-rain-floods-tents-schools-hospitals-in-war-battered-gaza",
-      "summary": "Displaced ⁠Palestinians in devastated Gaza ​spent Tuesday night reinforcing worn-out tents with sandbags, but heavy rain still flooded thousands of them and swamped some hospital wards with muddy water, witnesses ​and officials said. The Hamas-run Gaza govern...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-03 16:19",
-      "published_iso": "2026-12-03T16:19:41+00:00",
+      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+      "summary": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-04 21:35",
+      "published_iso": "2026-12-04T21:35:44+00:00",
       "score": 100,
       "keywords": [
-        "flood",
-        "war"
+        "security"
       ]
     },
     {
-      "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
-      "link": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
-      "summary": "A third straight day of daytime Russian aerial attacks on Ukraine killed four people in a direct hit on a Kyiv shopping mall on Thursday, authorities said, after strikes the previous day killed 24 civilians. Russia has stepped up its drone and missile attacks...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-03 16:17",
-      "published_iso": "2026-12-03T16:17:33+00:00",
+      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+      "summary": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-04 21:30",
+      "published_iso": "2026-12-04T21:30:18+00:00",
       "score": 100,
       "keywords": [
+        "flood"
+      ]
+    },
+    {
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-04 20:54",
+      "published_iso": "2026-12-04T20:54:46+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-04 18:34",
+      "published_iso": "2026-12-04T18:34:47+00:00",
+      "score": 100,
+      "keywords": [
+        "russia"
+      ]
+    },
+    {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-04 18:19",
+      "published_iso": "2026-12-04T18:19:52+00:00",
+      "score": 100,
+      "keywords": [
+        "russia"
+      ]
+    },
+    {
+      "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+      "summary": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-04 16:33",
+      "published_iso": "2026-12-04T16:33:03+00:00",
+      "score": 100,
+      "keywords": [
+        "europe",
         "russia",
         "ukraine"
       ]
     },
     {
-      "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-      "link": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-      "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruptio...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-03 16:13",
-      "published_iso": "2026-12-03T16:13:15+00:00",
+      "title": "Russia says hard to imagine negotiating with Europe as 'transcript' dispute escalates",
+      "link": "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
+      "summary": "Russia said on Friday it was hard to imagine negotiating with Europe over a Ukraine peace deal in light of an alleged phone call between the French and British leaders about the need to keep the war going — a conversation that London and Paris denied had take...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-04 16:25",
+      "published_iso": "2026-12-04T16:25:01+00:00",
       "score": 100,
       "keywords": [
-        "election"
+        "europe",
+        "russia",
+        "ukraine",
+        "war"
       ]
     },
     {
-      "title": "China proposes ‘emotions kill switch’ for robot companions",
-      "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
-      "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines,...",
-      "source": "The Guardian World",
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+      "source": "BBC World",
       "region": "World",
-      "published": "2026-12-03 15:37",
-      "published_iso": "2026-12-03T15:37:09+00:00",
+      "published": "2026-12-04 14:19",
+      "published_iso": "2026-12-04T14:19:25+00:00",
       "score": 100,
       "keywords": [
-        "china"
+        "russia"
       ]
     },
     {
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 15:17",
-      "published_iso": "2026-12-03T15:17:53+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
-      "link": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
-      "summary": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-03 15:05",
-      "published_iso": "2026-12-03T15:05:50+00:00",
-      "score": 100,
-      "keywords": [
-        "security"
-      ]
-    },
-    {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 14:55",
-      "published_iso": "2026-12-03T14:55:41+00:00",
-      "score": 100,
-      "keywords": [
-        "ai",
-        "security",
-        "us"
-      ]
-    },
-    {
-      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-      "link": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
-      "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 14:52",
-      "published_iso": "2026-12-03T14:52:17+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-      "link": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
-      "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 14:20",
-      "published_iso": "2026-12-03T14:20:47+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
-      "summary": "Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email , free app or daily news podcast The Coalition has declared big AI “hasn’t made a convincing case” to change Australian...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-03 14:00",
-      "published_iso": "2026-12-03T14:00:18+00:00",
-      "score": 100,
-      "keywords": [
-        "ai",
-        "security"
-      ]
-    },
-    {
-      "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
-      "link": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
-      "summary": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 13:58",
-      "published_iso": "2026-12-03T13:58:20+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 13:56",
-      "published_iso": "2026-12-03T13:56:25+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Race to form new Israeli governing coalition hit by ultimatum",
-      "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-03 13:51",
-      "published_iso": "2026-12-03T13:51:18+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-      "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-      "summary": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-03 13:48",
-      "published_iso": "2026-12-03T13:48:13+00:00",
-      "score": 100,
-      "keywords": [
-        "ukraine"
-      ]
-    },
-    {
-      "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
-      "link": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
-      "summary": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
+      "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+      "summary": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
       "source": "NPR World",
       "region": "World",
-      "published": "2026-12-03 11:44",
-      "published_iso": "2026-12-03T11:44:42+00:00",
+      "published": "2026-12-04 10:00",
+      "published_iso": "2026-12-04T10:00:00+00:00",
       "score": 100,
       "keywords": [
         "russia",
@@ -859,81 +730,96 @@
       ]
     },
     {
-      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-      "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-      "source": "BBC World",
+      "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+      "summary": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
+      "source": "NYTimes World",
       "region": "World",
-      "published": "2026-12-03 11:04",
-      "published_iso": "2026-12-03T11:04:20+00:00",
-      "score": 100,
+      "published": "2026-12-04 11:19",
+      "published_iso": "2026-12-04T11:19:33+00:00",
+      "score": 99,
       "keywords": [
-        "us"
+        "russia",
+        "ukraine"
       ]
     },
     {
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
-      "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-      "source": "BBC World",
+      "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
+      "link": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
+      "summary": "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart In January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – “you don’t take heaven by consensus, yo...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-03 09:49",
-      "published_iso": "2026-12-03T09:49:12+00:00",
-      "score": 100,
-      "keywords": [
-        "climate"
-      ]
+      "published": "2026-12-05 05:00",
+      "published_iso": "2026-12-05T05:00:16+00:00",
+      "score": 98,
+      "keywords": []
     },
     {
-      "title": "Nepal confirms thousands more deaths from August floods",
-      "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
-      "source": "BBC World",
+      "title": "At least two Australians among miners taken hostage in Pakistan",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+      "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email , free app or daily news podcast At least two Australians are among 30 hostages reportedly tak...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-03 09:28",
-      "published_iso": "2026-12-03T09:28:18+00:00",
-      "score": 100,
-      "keywords": [
-        "flood"
-      ]
+      "published": "2026-12-05 04:46",
+      "published_iso": "2026-12-05T04:46:18+00:00",
+      "score": 98,
+      "keywords": []
     },
     {
-      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
-      "link": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
-      "source": "BBC World",
+      "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+      "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+      "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email , free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-03 07:15",
-      "published_iso": "2026-12-03T07:15:29+00:00",
-      "score": 100,
-      "keywords": [
-        "china"
-      ]
+      "published": "2026-12-05 02:32",
+      "published_iso": "2026-12-05T02:32:25+00:00",
+      "score": 98,
+      "keywords": []
     },
     {
-      "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-      "link": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
-      "summary": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
-      "source": "BBC World",
+      "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+      "link": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+      "summary": "Singer, who in 1947 pleaded guilty to drugs charges, among dozens of people president has pardoned this week Donald Trump issued a posthumous presidential pardon of Billie Holiday, the jazz luminary who sang of lynching’s horrors in her haunting record Strang...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-03 05:11",
-      "published_iso": "2026-12-03T05:11:47+00:00",
-      "score": 100,
-      "keywords": [
-        "russia"
-      ]
+      "published": "2026-12-05 02:04",
+      "published_iso": "2026-12-05T02:04:44+00:00",
+      "score": 98,
+      "keywords": []
     },
     {
-      "title": "Afghans face deportation from US despite fears for their safety",
-      "link": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
-      "source": "BBC World",
+      "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion",
+      "summary": "Hull and East Yorkshire mayor says working as an independent is best way to serve region amid ‘constant’ efforts to undermine party The mayor of Hull and East Yorkshire, Luke Campbell, has quit Reform UK due to “relentless press intrusion” and “constant attac...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-03 03:32",
-      "published_iso": "2026-12-03T03:32:31+00:00",
-      "score": 100,
+      "published": "2026-12-05 00:11",
+      "published_iso": "2026-12-05T00:11:21+00:00",
+      "score": 98,
+      "keywords": []
+    },
+    {
+      "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+      "link": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+      "summary": "Pensions will increase for more than 100,000 former miners, marking the end of a ‘historic injustice’ Thousands of former miners will receive higher pensions after the government agreed to release £1.2bn to their scheme, marking the end of a “historic injusti...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-04 23:38",
+      "published_iso": "2026-12-04T23:38:44+00:00",
+      "score": 98,
+      "keywords": []
+    },
+    {
+      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries",
+      "link": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
+      "summary": "John Bolton, Donald Trump's former national security adviser turned vocal critic, was sentenced on Friday to six months in federal prison for illegally keeping classified diary entries he used to write his memoir, with the judge saying he \"should have known b...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-04 20:27",
+      "published_iso": "2026-12-04T20:27:04+00:00",
+      "score": 97,
       "keywords": [
-        "us"
+        "security"
       ]
     },
     {
@@ -944,7 +830,7 @@
       "region": "World",
       "published": "2026-12-03 03:00",
       "published_iso": "2026-12-03T03:00:38+00:00",
-      "score": 100,
+      "score": 97,
       "keywords": [
         "ai",
         "china",
@@ -952,79 +838,160 @@
       ]
     },
     {
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "title": "In closed-door testimony, Nvidia’s Hung said ‘I don’t know’ 122 times",
+      "link": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+      "summary": "Transcript shows Jensen Huang had a 'wilful blindness', according to the chair of the House Foreign Affairs Committee.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 03:48",
+      "published_iso": "2026-12-05T03:48:59+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+      "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+      "summary": "The separatist Balochistan Liberation Front (BLF) claims responsibility for the attack.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 03:10",
+      "published_iso": "2026-12-05T03:10:28+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
+      "summary": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 03:04",
+      "published_iso": "2026-12-05T03:04:37+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "ICC hears testimony linking ex-Philippines president to death squads",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+      "summary": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 02:27",
+      "published_iso": "2026-12-05T02:27:54+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+      "summary": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-05 02:14",
+      "published_iso": "2026-12-05T02:14:48+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+      "summary": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-04 23:45",
+      "published_iso": "2026-12-04T23:45:38+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+      "link": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+      "summary": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-04 23:02",
+      "published_iso": "2026-12-04T23:02:12+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
+      "summary": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-04 21:50",
+      "published_iso": "2026-12-04T21:50:58+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Daughter of Uzbekistan’s president elected governing party leader",
+      "link": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
+      "summary": "Party says Saida Mirziyoyeva 'unanimously' elected by delegates but does not mention if there were other candidates.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-04 21:33",
+      "published_iso": "2026-12-04T21:33:05+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+      "link": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
+      "summary": "Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-04 21:31",
+      "published_iso": "2026-12-04T21:31:42+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
       "source": "BBC World",
       "region": "World",
-      "published": "2026-12-02 23:41",
-      "published_iso": "2026-12-02T23:41:16+00:00",
-      "score": 100,
+      "published": "2026-12-03 17:17",
+      "published_iso": "2026-12-03T17:17:29+00:00",
+      "score": 96,
       "keywords": [
-        "ukraine",
-        "us",
-        "war"
+        "china",
+        "us"
       ]
     },
     {
-      "title": "The Aftermath of a Strike in Central Kyiv",
-      "link": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-      "summary": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the city, an area long considered relatively safe. The attacks on Kyiv and its suburbs killed at least 10 and injured dozens, according to Ukrainian offic...",
+      "title": "Banished in a Genocide, With Food as One of the Last Links to Home",
+      "link": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
+      "summary": "For Rohingya living in refugee camps, displacement threatens their culinary traditions. But still they cook.",
       "source": "NYTimes World",
       "region": "World",
-      "published": "2026-12-03 10:31",
-      "published_iso": "2026-12-03T10:31:51+00:00",
-      "score": 99,
-      "keywords": [
-        "russia",
-        "ukraine"
-      ]
-    },
-    {
-      "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
-      "link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
-      "summary": "Isha Khan told staff of her departure after Nakba exhibition drew heavy criticism from Jewish Canadian groups The head of Canada’s human rights museum has resigned amid mounting controversy over an exhibition exploring the historical displacement of Palestini...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-03 20:07",
-      "published_iso": "2026-12-03T20:07:38+00:00",
-      "score": 98,
+      "published": "2026-12-05 05:01",
+      "published_iso": "2026-12-05T05:01:10+00:00",
+      "score": 95,
       "keywords": []
     },
     {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "source": "TechCrunch AI",
-      "region": "Technology",
-      "published": "2026-12-03 19:59",
-      "published_iso": "2026-12-03T19:59:55+00:00",
-      "score": 98,
-      "keywords": [
-        "ai",
-        "market"
-      ]
-    },
-    {
-      "title": "Home Office strips university of licence to sponsor international students",
-      "link": "https://www.theguardian.com/education/2026/dec/03/home-office-buckinghamshire-new-university-licence-international-students",
-      "summary": "Buckinghamshire New University calls decision ‘unjustified’ as hundreds of students face upheaval A public university in England has been stripped of its ability to accept international students, forcing hundreds – including nurses training to work for the NH...",
-      "source": "The Guardian World",
+      "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
+      "summary": "The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.",
+      "source": "NYTimes World",
       "region": "World",
-      "published": "2026-12-03 19:41",
-      "published_iso": "2026-12-03T19:41:10+00:00",
-      "score": 98,
+      "published": "2026-12-05 04:33",
+      "published_iso": "2026-12-05T04:33:16+00:00",
+      "score": 95,
       "keywords": []
     },
     {
-      "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
-      "link": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
-      "summary": "Seizure of explosives destined for militants has sparked country’s sharpest civil confrontation in almost 20 years In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The soldie...",
-      "source": "The Guardian World",
+      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+      "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+      "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+      "source": "NYTimes World",
       "region": "World",
-      "published": "2026-12-03 19:22",
-      "published_iso": "2026-12-03T19:22:03+00:00",
-      "score": 98,
+      "published": "2026-12-05 03:03",
+      "published_iso": "2026-12-05T03:03:13+00:00",
+      "score": 95,
       "keywords": []
     }
   ]
