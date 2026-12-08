@@ -1,699 +1,614 @@
 {
-  "generated_at": "2026-12-07T08:47:45+00:00",
+  "generated_at": "2026-12-08T11:09:11+00:00",
   "article_count": 80,
   "source_count": 8,
   "errors": [],
   "articles": [
     {
-      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
       "source": "BBC World",
       "region": "World",
-      "published": "2026-12-07 08:36",
-      "published_iso": "2026-12-07T08:36:25+00:00",
+      "published": "2026-12-08 11:06",
+      "published_iso": "2026-12-08T11:06:42+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "UK house prices rise but market remains subdued, says Lloyds",
-      "link": "https://www.theguardian.com/money/2026/dec/07/uk-housing-market-returns-to-growth-but-house-prices-remain-subdued-says-lloyds",
-      "summary": "First rise in prices since June belies fact prices are lower than a year ago with a sluggish market forecast into 2027 The UK housing market returned to growth in November, after four consecutive months of falling prices, but is expected to remain “subdued” i...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-07 08:10",
-      "published_iso": "2026-12-07T08:10:28+00:00",
-      "score": 100,
-      "keywords": [
-        "market"
-      ]
-    },
-    {
-      "title": "US military attacks LPG tanker in Gulf of Oman",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
-      "summary": "The US says it ‘disabled’ a ship in the Gulf of Oman.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 08:07",
-      "published_iso": "2026-12-07T08:07:35+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
-      "summary": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our daily political email , free app or daily news podcast The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-07 08:02",
-      "published_iso": "2026-12-07T08:02:43+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Deep cuts to home battery program could affect 430,000 Australian households, modelling shows",
-      "link": "https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget",
-      "summary": "Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warn Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese govern...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-07 08:01",
-      "published_iso": "2026-12-07T08:01:07+00:00",
-      "score": 100,
-      "keywords": [
-        "climate",
-        "energy"
-      ]
-    },
-    {
-      "title": "French media tycoon Bolloré stands trial for corruption related to Togo, Guinea elections",
-      "link": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections",
-      "summary": "Ultra-conservative French media tycoon Vincent Bolloré stands trial in Paris Monday on charges of corruption and breach of trust charges related to election campaigns in Togo and Guinea between 2009 and 2011. Bolloré and two other defendants are accused of su...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-07 07:55",
-      "published_iso": "2026-12-07T07:55:37+00:00",
-      "score": 100,
-      "keywords": [
-        "election"
-      ]
-    },
-    {
-      "title": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
-      "link": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss",
-      "summary": "Analysts say a new Eisenkot-led Israeli government offers a managed occupation, but little else for Palestinians.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 07:47",
-      "published_iso": "2026-12-07T07:47:59+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-07 07:41",
-      "published_iso": "2026-12-07T07:41:57+00:00",
-      "score": 100,
-      "keywords": [
-        "market",
-        "russia",
-        "ukraine"
-      ]
-    },
-    {
-      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
-      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-07 07:39",
-      "published_iso": "2026-12-07T07:39:15+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-      "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-07 07:27",
-      "published_iso": "2026-12-07T07:27:16+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss",
-      "summary": "Itamar Ben-Gvir has accused prime minister-designate Gadi Eisenkot of forming a government with ‘terror supporters’.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 07:26",
-      "published_iso": "2026-12-07T07:26:23+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Man charged with murdering partner, 23, in Brisbane CBD was subject to domestic violence order",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-      "summary": "Queensland police allege man, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-07 07:20",
-      "published_iso": "2026-12-07T07:20:56+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-      "link": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-07 07:11",
-      "published_iso": "2026-12-07T07:11:13+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
-      "summary": "Gambian President Adama Barrow has won a third term, nearly a decade after promising a short transitional presidency.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 07:09",
-      "published_iso": "2026-12-07T07:09:40+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Nipah virus alert issued in southern India amid new infections",
-      "link": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
-      "summary": "Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 07:06",
-      "published_iso": "2026-12-07T07:06:04+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "UN appeals for $37 billion aid for 2027 as Ebola, wars, climate change fuel needs",
-      "link": "https://www.france24.com/en/africa/20261207-un-appeals-for-37-billion-aid-for-2027-as-ebola-wars-climate-change-fuel-needs",
-      "summary": "UN humanitarian agency OCHA on Monday raised a 2027 humanitarian aid appeal for $37 billion to tackle numerous crises, including conflicts, Ebola and extreme weather disasters. The largest funding appeal for next year concerns aid in the occupied Palestinian...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-07 06:56",
-      "published_iso": "2026-12-07T06:56:25+00:00",
-      "score": 100,
-      "keywords": [
-        "climate"
-      ]
-    },
-    {
-      "title": "A monumental day: couples to get the chance to marry at Stonehenge",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/07/stonehenge-english-heritage-couples-marry-weddings",
-      "summary": "English Heritage to offer four couples opportunity to have their wedding within the circle from spring next year For thousands of years, people have gathered at Stonehenge to mark the longest and shortest days of the year and take part in great feasts. From s...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-07 06:53",
-      "published_iso": "2026-12-07T06:53:57+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Ligue 1: Marseille up to 2nd place after defeating Nice at home",
-      "link": "https://www.france24.com/en/tv-shows/sports/20261207-ligue-1-marseille-up-to-2nd-place-after-defeating-nice-at-home",
-      "summary": "OM beat Nice (1-0) and have moved into second place in the table for the first time this season. Pierre-Emile Højbjerg secured the win for OM in the very last second with a splendid strike (90+4’).",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-07 06:46",
-      "published_iso": "2026-12-07T06:46:11+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "The Democrats have a chance to rebuild US higher education",
-      "link": "https://www.aljazeera.com/opinions/2026/12/7/the-democrats-have-a-chance-to-rebuild-us-higher-education?traffic_source=rss",
-      "summary": "The Democratic Party laid the ground for Trump’s crackdown on universities. It now has a chance to redeem itself.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 06:38",
-      "published_iso": "2026-12-07T06:38:16+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "A force cannot peacekeep in Gaza without a peace to keep",
-      "link": "https://www.aljazeera.com/opinions/2026/12/7/a-force-cannot-peacekeep-in-gaza-without-a-peace-to-keep?traffic_source=rss",
-      "summary": "As UNIFIL’s experience shows, an international force cannot manufacture peace where there isn't any.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 06:36",
-      "published_iso": "2026-12-07T06:36:03+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Malaysia resumes search for missing flight MH370 in a bid to provide ‘closure’ to families",
-      "link": "https://www.france24.com/en/asia-pacific/20261207-malaysia-resumes-search-for-missing-flight-mh370-in-a-bid-to-provide-closure-to-families",
-      "summary": "Malaysia’s transport ministry on Monday said the search for flight MH370, which disappeared over the Southern Indian Ocean in March 2014, had resumed. The search is aimed at “providing closure to the families affected by this tragedy\", the ministry said.",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-07 06:27",
-      "published_iso": "2026-12-07T06:27:18+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Malaysia sends migrants back to war-torn Myanmar",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
-      "summary": "Malaysia has begun a second round of repatriations to war-torn Myanmar.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 06:18",
-      "published_iso": "2026-12-07T06:18:48+00:00",
-      "score": 100,
-      "keywords": [
-        "war"
-      ]
-    },
-    {
-      "title": "US admits F-16 shot down by ‘friendly fire’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
-      "summary": "The US military has confirmed that an American aircraft accidentally shot down a US F-16.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 06:14",
-      "published_iso": "2026-12-07T06:14:58+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Wilson government pledges law change after death of woman and unborn child in Melbourne car crash",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/07/jess-wilson-pledge-unborn-children-killed-melbourne-car-crash-pregnant-woman-ntwnfb",
-      "summary": "Coalition promises to recognise deaths of unborn children after fatal crash involving Sayera Zaki on Friday Booth-by-booth results map: where the election was won and lost Full Victorian election results: live votes tracker and seat counts Get our daily polit...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-07 06:05",
-      "published_iso": "2026-12-07T06:05:10+00:00",
-      "score": 100,
-      "keywords": [
-        "election"
-      ]
-    },
-    {
-      "title": "Row over Hillsborough law amendment breaks out as bill enters final stages",
-      "link": "https://www.theguardian.com/politics/2026/dec/07/row-hillsborough-law-amendment-lords-bill-final-stages",
-      "summary": "Barrister who helped draft bill criticises last-minute amendment tabled when legislation is ‘almost over the line’ Comment: Public servants who lie must feel the full weight of the law. Parliamentarians can’t exempt themselves A row over the Hillsborough law...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-07 06:00",
-      "published_iso": "2026-12-07T06:00:20+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Australia’s unemployment rate to creep only slightly higher, Myefo predicts – despite ‘pretty soft’ economy",
-      "link": "https://www.theguardian.com/business/2026/dec/07/jim-chalmers-mid-year-budget-australia-unemployment-rate-myefo-economy",
-      "summary": "Jim Chalmers flags ‘focus on savings’ to fight inflation in mid-year budget update, as Chris Minns says NSW is ‘open to taking a haircut’ Get our daily political email , free app or daily news podcast This week’s mid-year budget update will predict only sligh...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-07 06:00",
-      "published_iso": "2026-12-07T06:00:19+00:00",
-      "score": 100,
-      "keywords": [
-        "inflation"
-      ]
-    },
-    {
-      "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
-      "link": "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france",
-      "summary": "Worn during the pivotal battle of Marengo in 1800, it is only the second time the iconic blade will be auctioned The sabre with its curved and gold-encrusted blade was carried by Napoleon Bonaparte as he galvanised his veteran soldiers, later known as “ les g...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-07 06:00",
-      "published_iso": "2026-12-07T06:00:19+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Overseas prison officers in England and Wales facing anxious wait over right to work, union says",
-      "link": "https://www.theguardian.com/society/2026/dec/07/overseas-prison-officers-england-wales-sponsorship-right-to-work",
-      "summary": "Exclusive: Staff yet to receive necessary documents from Prison Service under new immigration rules voice ‘mental and emotional toll’ Hundreds of overseas prison officers have spent months anxiously waiting to hear if they will be able to work in jails across...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-07 06:00",
-      "published_iso": "2026-12-07T06:00:16+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Athletic Bilbao vs Real Madrid ends in draw as Atletico lose 6-5 to Betis",
-      "link": "https://www.aljazeera.com/sports/2026/12/7/athletic-bilbao-vs-real-madrid-ends-in-draw-as-atletico-lose-6-5-to-betis?traffic_source=rss",
-      "summary": "Atletico Madrid lost an 11-goal thriller to Real Betis at home on the night their rivals dropped points at Bilbao.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 06:00",
-      "published_iso": "2026-12-07T06:00:01+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "North Korea calls on its citizens to crowdfund warship construction",
-      "link": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-      "summary": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-07 05:58",
-      "published_iso": "2026-12-07T05:58:28+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Breaking Ukraine’s Will",
-      "link": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
-      "summary": "Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.",
+      "title": "Live Updates: Far-Right Party Falls Short in First Bid to Run Part of Germany",
+      "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+      "summary": "Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.",
       "source": "NYTimes World",
       "region": "World",
-      "published": "2026-12-07 05:46",
-      "published_iso": "2026-12-07T05:46:06+00:00",
+      "published": "2026-12-08 11:03",
+      "published_iso": "2026-12-08T11:03:24+00:00",
       "score": 100,
-      "keywords": [
-        "russia",
-        "ukraine"
-      ]
+      "keywords": []
     },
     {
-      "title": "Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.",
-      "link": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
-      "summary": "Locked out of pet ownership by low incomes and small homes, young people are paying for the chance to walk a stranger’s dog, cat-sit or even tend to a pony.",
+      "title": "The far right could soon take power in Saxony-Anhalt. This is its plan.",
+      "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/the-far-right-could-soon-take-power-in-saxony-anhalt-this-is-its-plan",
+      "summary": "Ulrich Siegmund of the far-right Alternative for Germany (AfD) party in Magdeburg, eastern Germany, on Tuesday.",
       "source": "NYTimes World",
       "region": "World",
-      "published": "2026-12-07 05:04",
-      "published_iso": "2026-12-07T05:04:36+00:00",
+      "published": "2026-12-08 10:59",
+      "published_iso": "2026-12-08T10:59:38+00:00",
       "score": 100,
-      "keywords": [
-        "china"
-      ]
+      "keywords": []
     },
     {
-      "title": "The Americans Who Believe They’ll Find a Better Life in Russia",
-      "link": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
-      "summary": "Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.",
+      "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+      "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+      "summary": "As Gadi Eisenkot works to become Israel’s next leader, has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.",
       "source": "NYTimes World",
       "region": "World",
-      "published": "2026-12-07 05:01",
-      "published_iso": "2026-12-07T05:01:16+00:00",
+      "published": "2026-12-08 10:58",
+      "published_iso": "2026-12-08T10:58:26+00:00",
       "score": 100,
-      "keywords": [
-        "russia"
-      ]
+      "keywords": []
     },
     {
-      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-      "source": "BBC World",
+      "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+      "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, hea...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-07 04:25",
-      "published_iso": "2026-12-07T04:25:00+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "American detained by Israel, US Embassy refused to help",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
-      "summary": "An American Catholic aid worker, Lex Pouliot, says Israeli officials held her for seven hours on her way to Bethlehem.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 02:42",
-      "published_iso": "2026-12-07T02:42:51+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
-      "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-      "summary": "Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-07 01:44",
-      "published_iso": "2026-12-07T01:44:22+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "US government seeks oversight of AI cryptography work, Altman says",
-      "link": "https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman",
-      "summary": "OpenAI CEO Sam Altman said the US government wants to oversee leading artificial intelligence companies’ work on cryptography, including how algorithms are verified and who gets access to them. His remarks in a podcast posted on Sunday follow media reports th...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-07 01:40",
-      "published_iso": "2026-12-07T01:40:14+00:00",
+      "published": "2026-12-08 10:43",
+      "published_iso": "2026-12-08T10:43:21+00:00",
       "score": 100,
       "keywords": [
         "ai",
+        "china",
+        "europe",
+        "security",
         "us"
       ]
     },
     {
-      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-      "link": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-07 01:20",
-      "published_iso": "2026-12-07T01:20:04+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-      "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "summary": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the...",
+      "title": "No decision in first round of voting in Saxony-Anhalt as Germany’s far-right AfD bids for state government – Europe live",
+      "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+      "summary": "Ulrich Siegmund narrowly misses required majority in first vote for new state premier but AfD confident for second vote Far-right AfD on verge of governing first German state as vote for premier looms Berlin correspondent As well as the protests taking place...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-07 01:05",
-      "published_iso": "2026-12-07T01:05:11+00:00",
-      "score": 100,
-      "keywords": [
-        "security"
-      ]
-    },
-    {
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-07 00:45",
-      "published_iso": "2026-12-07T00:45:21+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "US military launches another boat strike in Caribbean Sea, killing two",
-      "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-      "summary": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 00:40",
-      "published_iso": "2026-12-07T00:40:11+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-07 00:28",
-      "published_iso": "2026-12-07T00:28:13+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-      "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-07 00:05",
-      "published_iso": "2026-12-07T00:05:38+00:00",
-      "score": 100,
-      "keywords": [
-        "middle east"
-      ]
-    },
-    {
-      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
-      "link": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
-      "summary": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-06 23:24",
-      "published_iso": "2026-12-06T23:24:58+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
-      "link": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
-      "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Cent...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-06 23:12",
-      "published_iso": "2026-12-06T23:12:36+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
-      "link": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
-      "summary": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-06 23:09",
-      "published_iso": "2026-12-06T23:09:18+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "ukraine"
-      ]
-    },
-    {
-      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
-      "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-      "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement : “Earlier...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-06 23:04",
-      "published_iso": "2026-12-06T23:04:10+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-      "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-06 22:51",
-      "published_iso": "2026-12-06T22:51:59+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
-      "link": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
-      "summary": "Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal Kemi Badenoch risks undermining the Good Friday agreement with her plan to withdraw from the European convention on human rights (ECHR), the EU relation...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-06 22:00",
-      "published_iso": "2026-12-06T22:00:06+00:00",
+      "published": "2026-12-08 10:39",
+      "published_iso": "2026-12-08T10:39:08+00:00",
       "score": 100,
       "keywords": [
         "europe"
       ]
     },
     {
-      "title": "Twenty-five years of repression through the lens of exile",
-      "link": "https://www.france24.com/en/video/20261206-twenty-five-years-of-repression-through-the-lens-of-exile",
-      "summary": "Russia’s war in Ukraine since the full invasion in 2022 continues to be waged, as another anniversary looms. Coverage continues to be possible thanks to a network of correspondents, and from the news we receive from outside. But stories from within are more d...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-06 21:58",
-      "published_iso": "2026-12-06T21:58:58+00:00",
+      "title": "How Israel’s ultra-Orthodox parties hold spotlight in new government",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
+      "summary": "Israel’s ultra-Orthodox United Torah Judaism party is in talks with Gadi Eisenkot to join his government.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 10:35",
+      "published_iso": "2026-12-08T10:35:51+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
+      "link": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+      "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney has increased his control of Canada’s parliament after his Liberal party won two electoral districts in federal byelections, although a sur...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-08 10:24",
+      "published_iso": "2026-12-08T10:24:55+00:00",
       "score": 100,
       "keywords": [
-        "russia",
+        "climate"
+      ]
+    },
+    {
+      "title": "MPs to vote on spending £3bn as first step towards multi-billion Palace of Westminster repair project – UK politics live",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+      "summary": "Free vote on renewal project will take place later this evening A new tax on every household to fund the BBC is being considered, Lisa Nandy , the culture secretary, has confirmed. A blanket household levy to replace the licence fee is one of the options rema...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-08 10:22",
+      "published_iso": "2026-12-08T10:22:17+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-08 10:21",
+      "published_iso": "2026-12-08T10:21:37+00:00",
+      "score": 100,
+      "keywords": [
+        "europe",
         "ukraine",
+        "us"
+      ]
+    },
+    {
+      "title": "Nvidia agreed to 'non-public' deal with China, top lawyer tells Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-08 10:17",
+      "published_iso": "2026-12-08T10:17:17+00:00",
+      "score": 100,
+      "keywords": [
+        "china"
+      ]
+    },
+    {
+      "title": "In Indonesia, Criticizing the Government Is Getting Dangerous",
+      "link": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+      "summary": "In the world’s third-largest democracy, the consequences of criticizing the government of President Prabowo Subianto are becoming increasingly severe.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-08 10:02",
+      "published_iso": "2026-12-08T10:02:32+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+      "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+      "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-08 10:00",
+      "published_iso": "2026-12-08T10:00:36+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
+      "summary": "",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-08 09:50",
+      "published_iso": "2026-12-08T09:50:57+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
+      "summary": "A new report finds the United Arab Emirates armed and trained Colombian mercenaries to fight with Sudan's RSF militia, putting its bid for the UN's top job back under scrutiny.",
+      "source": "NPR World",
+      "region": "World",
+      "published": "2026-12-08 09:43",
+      "published_iso": "2026-12-08T09:43:55+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
+      "link": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
+      "summary": "The 30-year pact lapses this week, even as the neighbours have failed to talk about the future amid rising tensions.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 09:43",
+      "published_iso": "2026-12-08T09:43:52+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Girl injured in Southport attack while protecting others awarded George Cross",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/08/girl-injured-southport-attack-george-cross-bravery",
+      "summary": "Child A, one of three children recognised for outstanding bravery, is thought to be youngest ever to receive award A girl who sustained life-threatening injuries in the Southport attack while protecting others has been awarded the George Cross, the UK’s highe...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-08 09:36",
+      "published_iso": "2026-12-08T09:36:17+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+      "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email , free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with g...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-08 09:26",
+      "published_iso": "2026-12-08T09:26:48+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Could AI unlock your digital secrets? What’s at stake",
+      "link": "https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss",
+      "summary": "Recent AI-assisted discoveries have raised questions about how secure your data could be in the future.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 09:23",
+      "published_iso": "2026-12-08T09:23:03+00:00",
+      "score": 100,
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "title": "France’s divided left risks propelling far-right Le Pen to presidency",
+      "link": "https://www.france24.com/en/france/20261208-france-divided-left-risks-propelling-far-right-le-pen-to-presidency",
+      "summary": "France's Socialist-backed presidential candidate Raphaël Glucksmann has urged voters to prevent a runoff between the far-right's Marine Le Pen and far-left leader Jean-Luc Mélenchon. But months before the 2027 presidential election, a divided left and weakene...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-08 09:21",
+      "published_iso": "2026-12-08T09:21:42+00:00",
+      "score": 100,
+      "keywords": [
+        "election"
+      ]
+    },
+    {
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-08 09:21",
+      "published_iso": "2026-12-08T09:21:13+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Wall Street extends trading hours in appeal to international investors",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
+      "summary": "Five US stock exchanges are moving towards 23-hour-a-day trading, five days a week.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 09:19",
+      "published_iso": "2026-12-08T09:19:49+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "UK canned cocktail sales leap as Christmas dinner cost up over 3%",
+      "link": "https://www.theguardian.com/business/2026/dec/08/uk-sales-canned-cocktails-cost-christmas-dinner-prices",
+      "summary": "Prices rising fastest for household items such as batteries but falling most for butter, cheese and chocolates Business live – latest updates Sales of pre-mixed ready-to-drink alcohol have jumped as the festive season ramps up, while the cost of a traditional...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-08 09:08",
+      "published_iso": "2026-12-08T09:08:05+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-08 09:05",
+      "published_iso": "2026-12-08T09:05:02+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Adults who have sex with under-16s face rape charge regardless of consent",
+      "link": "https://www.theguardian.com/society/2026/dec/08/adults-sex-children-under-16s-rape-charge-consent",
+      "summary": "Perpetrators face life imprisonment under new laws in England and Wales that follow child abuse audit recommendations Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduc...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-08 08:57",
+      "published_iso": "2026-12-08T08:57:24+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+      "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+      "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-08 08:53",
+      "published_iso": "2026-12-08T08:53:27+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
+      "link": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+      "summary": "Potential breach affecting Australia and New Zealand prompts Woolworths to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services after the seco...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-08 08:38",
+      "published_iso": "2026-12-08T08:38:37+00:00",
+      "score": 100,
+      "keywords": [
+        "cyber"
+      ]
+    },
+    {
+      "title": "The Gambia shows why Africa must change more than its presidents",
+      "link": "https://www.aljazeera.com/opinions/2026/12/8/the-gambia-shows-why-africa-must-change-more-than-its-presidents?traffic_source=rss",
+      "summary": "Barrow’s re-election exposes the dangers of democratic transitions that leave authoritarian power structures intact.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 08:37",
+      "published_iso": "2026-12-08T08:37:24+00:00",
+      "score": 100,
+      "keywords": [
+        "election"
+      ]
+    },
+    {
+      "title": "Australian Arrested on Suspicion of Collecting Information for China",
+      "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+      "summary": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-08 08:37",
+      "published_iso": "2026-12-08T08:37:19+00:00",
+      "score": 100,
+      "keywords": [
+        "china"
+      ]
+    },
+    {
+      "title": "Brazil proposes tax on Big Tech companies",
+      "link": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
+      "summary": "President Lula da Silva’s government aims to address fiscal concerns by generating revenue, cuts and savings.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 08:30",
+      "published_iso": "2026-12-08T08:30:43+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Who is Ulrich Siegmund?",
+      "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
+      "summary": "Ulrich Siegmund, 36, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-08 08:29",
+      "published_iso": "2026-12-08T08:29:38+00:00",
+      "score": 100,
+      "keywords": [
+        "election"
+      ]
+    },
+    {
+      "title": "'Eisenkot must be on his guard at all times: Master politician Netanyahu will fight to topple govt'",
+      "link": "https://www.france24.com/en/tv-shows/spotlight/20261208-eisenkot-must-be-on-his-guard-at-all-times-master-politician-netanyahu-will-fight-to-topple-govt",
+      "summary": "As Gadi Eisenkot seeks to consolidate a governing coalition and bring Benjamin Netanyahu's premiership to an end, Itamar Rabinovich, former Israeli ambassador to the United States, joins France 24's François Picard to assess the prospects for political renewa...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-08 08:10",
+      "published_iso": "2026-12-08T08:10:52+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+      "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-08 08:09",
+      "published_iso": "2026-12-08T08:09:19+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Gunmen storm hospital in bid to free suspected Brazilian crime boss",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss",
+      "summary": "Bolivian police repelled the raid by around 32 gunmen, in which two security guards were injured.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 07:50",
+      "published_iso": "2026-12-08T07:50:11+00:00",
+      "score": 100,
+      "keywords": [
+        "security"
+      ]
+    },
+    {
+      "title": "Visits to BoM website halve since contentious redesign that cost $96.5m",
+      "link": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
+      "summary": "Drop reflects people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Visits to the Bureau of Me...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-08 07:44",
+      "published_iso": "2026-12-08T07:44:51+00:00",
+      "score": 100,
+      "keywords": [
+        "ai",
+        "climate"
+      ]
+    },
+    {
+      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "link": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+      "summary": "The lawsuit against SpaceXSI seeks billions of dollars in damages and claims AI chatbot Grok ‘recites Times content verbatim’ The New York Times has sued SpaceXSI in San Francisco federal court, alleging Elon Musk’s ⁠company misused millions ⁠of the ​news org...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-08 06:53",
+      "published_iso": "2026-12-08T06:53:47+00:00",
+      "score": 100,
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Retail giant Woolworths websites down after new suspected cyber-attack",
+      "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The incident comes days after the Australian firm said a database with the information of 14m customers was breached.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-08 06:52",
+      "published_iso": "2026-12-08T06:52:29+00:00",
+      "score": 100,
+      "keywords": [
+        "cyber"
+      ]
+    },
+    {
+      "title": "Attacks on water systems are now a common feature of war",
+      "link": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
+      "summary": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 06:46",
+      "published_iso": "2026-12-08T06:46:53+00:00",
+      "score": 100,
+      "keywords": [
         "war"
       ]
     },
     {
-      "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
-      "link": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
-      "summary": "Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern US Nearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the so...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-06 21:51",
-      "published_iso": "2026-12-06T21:51:43+00:00",
+      "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+      "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+      "summary": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 06:38",
+      "published_iso": "2026-12-08T06:38:08+00:00",
+      "score": 100,
+      "keywords": [
+        "wildfire"
+      ]
+    },
+    {
+      "title": "Australian man arrested on suspicion of spying for China",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+      "summary": "Australian police have arrested a 40-year-old man accused of spying for China’s Ministry of State Security.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 06:37",
+      "published_iso": "2026-12-08T06:37:18+00:00",
+      "score": 100,
+      "keywords": [
+        "china",
+        "security"
+      ]
+    },
+    {
+      "title": "Failed UN leadership is failing UN staff",
+      "link": "https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss",
+      "summary": "The dismissal of 70 UNRWA staff is not meant to protect their colleagues. It is meant to appease the US and Israel.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 06:35",
+      "published_iso": "2026-12-08T06:35:48+00:00",
       "score": 100,
       "keywords": [
         "us"
       ]
     },
     {
-      "title": "Watch: Destruction as tornadoes hit southern US states",
-      "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-06 21:27",
-      "published_iso": "2026-12-06T21:27:27+00:00",
+      "title": "Trump demands ‘retribution’ over fatal subway attack",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
+      "summary": "US President Donald Trump called a 13-year-old murder suspect an ‘animal’ in the fatal beating of a Chinese chef in NYC.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 06:02",
+      "published_iso": "2026-12-08T06:02:31+00:00",
       "score": 100,
       "keywords": [
         "us"
       ]
     },
     {
-      "title": "Gambian president wins third term in tight election",
-      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
       "source": "BBC World",
       "region": "World",
-      "published": "2026-12-06 18:53",
-      "published_iso": "2026-12-06T18:53:33+00:00",
+      "published": "2026-12-08 05:53",
+      "published_iso": "2026-12-08T05:53:15+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency b...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-08 05:08",
+      "published_iso": "2026-12-08T05:08:56+00:00",
       "score": 100,
       "keywords": [
-        "election"
+        "china"
       ]
     },
     {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "title": "How A.I. Is Transforming Schools in China",
+      "link": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+      "summary": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-08 05:00",
+      "published_iso": "2026-12-08T05:00:00+00:00",
+      "score": 100,
+      "keywords": [
+        "china"
+      ]
+    },
+    {
+      "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+      "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+      "summary": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 04:32",
+      "published_iso": "2026-12-08T04:32:37+00:00",
+      "score": 100,
+      "keywords": [
+        "pandemic"
+      ]
+    },
+    {
+      "title": "Live: Trump threatens to pull troops, cut Ukraine aid if US government shuts down",
+      "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+      "summary": "President Donald Trump threatened to pull US troops from Asia and Europe and to further cut funding to Ukraine if Congress fails to avert a government shutdown. Ukrainian President Volodymyr Zelensky on Tuesday will host an international civil defence summit...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-08 04:23",
+      "published_iso": "2026-12-08T04:23:41+00:00",
+      "score": 100,
+      "keywords": [
+        "europe",
+        "ukraine",
+        "us"
+      ]
+    },
+    {
+      "title": "North Koreans told to use app to donate for warships",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
       "source": "BBC World",
       "region": "World",
-      "published": "2026-12-06 18:02",
-      "published_iso": "2026-12-06T18:02:44+00:00",
+      "published": "2026-12-08 04:19",
+      "published_iso": "2026-12-08T04:19:33+00:00",
       "score": 100,
-      "keywords": [
-        "election"
-      ]
+      "keywords": []
     },
     {
-      "title": "Australia lags behind Asian trading partners in electrification, report finds",
-      "link": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
-      "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that rely on fos...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-06 14:01",
-      "published_iso": "2026-12-06T14:01:00+00:00",
+      "title": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
+      "link": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
+      "summary": "Ukrainian President Volodymyr Zelensky urged Washington on Monday to pressure Moscow to end the war as US President Donald Trump threatened to cut aid to Kyiv. Zelensky is seeking European support after being excluded from next week’s G20 summit, amid concern...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-08 03:12",
+      "published_iso": "2026-12-08T03:12:40+00:00",
       "score": 100,
       "keywords": [
-        "climate",
-        "energy"
-      ]
-    },
-    {
-      "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-      "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
-      "summary": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, t...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-06 05:15",
-      "published_iso": "2026-12-06T05:15:15+00:00",
-      "score": 100,
-      "keywords": [
+        "europe",
         "russia",
         "ukraine",
         "us",
@@ -701,275 +616,368 @@
       ]
     },
     {
-      "title": "‘Hugely troubling’ decline in England’s health comes as no surprise",
-      "link": "https://www.theguardian.com/politics/2026/dec/07/decline-england-health-marmot-report-analysis",
-      "summary": "Years of evidence offer ample incentive to use Marmot review’s recommendations to inform national policy Growing health inequalities in England cost £100bn a year, Marmot review finds To many public health experts, the findings of Prof Michael Marmot’s latest...",
+      "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+      "summary": "This live blog is now closed. Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-07 05:00",
-      "published_iso": "2026-12-07T05:00:17+00:00",
-      "score": 98,
-      "keywords": []
-    },
-    {
-      "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
-      "link": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
-      "summary": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7 December • NAZA is in cinemas worldwide and will screen for free on the Guardi...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-06 22:00",
-      "published_iso": "2026-12-06T22:00:09+00:00",
-      "score": 98,
-      "keywords": []
-    },
-    {
-      "title": "Malaysia begins second round of migrant repatriations to war-torn Myanmar",
-      "link": "https://www.france24.com/en/asia-pacific/20261207-malaysia-begins-second-round-of-migrant-repatriations-to-war-torn-myanmar",
-      "summary": "Malaysia began a second round of repatriations to Myanmar on Monday, AFP reported, under a plan that rights groups fear could endanger migrants returned to the war-torn country. AFP counted at least 20 buses entering the Lumut naval base, where the migrants w...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-07 04:18",
-      "published_iso": "2026-12-07T04:18:43+00:00",
-      "score": 97,
+      "published": "2026-12-08 03:03",
+      "published_iso": "2026-12-08T03:03:06+00:00",
+      "score": 100,
       "keywords": [
-        "war"
+        "us"
       ]
     },
     {
-      "title": "Pro-reunification opposition tops Northern Cyprus parliamentary election",
-      "link": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election",
-      "summary": "Northern Cyprus’s pro-reunification opposition won Sunday’s parliamentary election, near-complete results showed, boosting prospects for renewed talks with Greek Cypriots. The centre-left Republican Turkish Party took 25 of 50 seats with 40.3% of the vote, fa...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-07 02:05",
-      "published_iso": "2026-12-07T02:05:38+00:00",
-      "score": 97,
+      "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
+      "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+      "summary": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-08 02:57",
+      "published_iso": "2026-12-08T02:57:18+00:00",
+      "score": 100,
       "keywords": [
-        "election"
+        "us"
       ]
     },
     {
-      "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-      "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-      "summary": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric...",
-      "source": "The Guardian World",
+      "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
+      "link": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss",
+      "summary": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
+      "source": "BBC World",
       "region": "World",
-      "published": "2026-12-05 11:00",
-      "published_iso": "2026-12-05T11:00:24+00:00",
-      "score": 97,
+      "published": "2026-12-08 02:51",
+      "published_iso": "2026-12-08T02:51:57+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Australian police arrest citizen accused of spying for China",
+      "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+      "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 02:29",
+      "published_iso": "2026-12-08T02:29:42+00:00",
+      "score": 100,
       "keywords": [
         "china",
-        "market",
+        "security"
+      ]
+    },
+    {
+      "title": "Indigenous deaths in custody jump to record level in Australia",
+      "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-08 02:28",
+      "published_iso": "2026-12-08T02:28:45+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+      "link": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+      "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-08 01:19",
+      "published_iso": "2026-12-08T01:19:54+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "link": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats t...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-07 23:36",
+      "published_iso": "2026-12-07T23:36:26+00:00",
+      "score": 100,
+      "keywords": [
+        "ai",
         "war"
       ]
     },
     {
-      "title": "Malaysia sends more Myanmar nationals home in second repatriation round",
-      "link": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
-      "summary": "The move comes only weeks after the UN's top court found Myanmar guilty of genocide.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 05:15",
-      "published_iso": "2026-12-07T05:15:53+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "German court to deliver verdict in ‘White Tiger’ online child abuse case",
-      "link": "https://www.aljazeera.com/news/2026/12/7/german-court-to-deliver-verdict-in-white-tiger-online-child-abuse-case?traffic_source=rss",
-      "summary": "German-Iranian man, 22, is accused of committing 204 criminal offences online, including one murder.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 05:04",
-      "published_iso": "2026-12-07T05:04:59+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
-      "link": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity?traffic_source=rss",
-      "summary": "Altman’s comments come after OpenAI and Anthropic disclosed weaknesses in some cryptography standards.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 04:47",
-      "published_iso": "2026-12-07T04:47:15+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
-      "link": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
-      "summary": "Ecuador’s interior minister says the retired Chilean police officer was wanted for murders committed 53 years ago.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 04:02",
-      "published_iso": "2026-12-07T04:02:28+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
-      "summary": "Hezbollah supporters began withdrawing from Beirut’s main airport road after the group called for it to be reopened.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 03:24",
-      "published_iso": "2026-12-07T03:24:48+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
-      "link": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
-      "summary": "Malaysia's Transport Ministry says the search will ⁠be conducted intermittently over a cumulative period of 60 days.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 03:15",
-      "published_iso": "2026-12-07T03:15:58+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Death toll in central Nigeria village attacks rises to 98",
-      "link": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
-      "summary": "Community leader says more bodies have been discovered in different locations following the attacks.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 03:04",
-      "published_iso": "2026-12-07T03:04:49+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Pakistan says huge car bomb used in mine attack, blames India",
-      "link": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
-      "summary": "Pakistani interior minister accuses India's intelligence agency of orchestrating the deadly assault.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 02:28",
-      "published_iso": "2026-12-07T02:28:46+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Eisenkot wants to be different from Netanyahu",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
-      "summary": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 01:24",
-      "published_iso": "2026-12-07T01:24:56+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Context as Eisenkot says he has formed a new government in Israel",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
-      "summary": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu's rule.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 01:22",
-      "published_iso": "2026-12-07T01:22:26+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Ex-general Eisenkot forms Israeli government. What’s next?",
-      "link": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
-      "summary": "The Knesset meets this week to vote on Eisenkot's government, which could mark the end of Netanyahu's rule.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 01:14",
-      "published_iso": "2026-12-07T01:14:39+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
-      "link": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
-      "summary": "Mobile courtrooms bring justice closer to Zimbabwe’s underserved communities.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-07 00:04",
-      "published_iso": "2026-12-07T00:04:59+00:00",
-      "score": 96,
-      "keywords": []
-    },
-    {
-      "title": "India’s Quota for Women in Parliament to Test History of Inequality",
-      "link": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
-      "summary": "A new law promises women a third of seats in Parliament, but longstanding gender discrimination and sexual violence are bigger challenges.",
+      "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
+      "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+      "summary": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.",
       "source": "NYTimes World",
       "region": "World",
-      "published": "2026-12-07 05:44",
-      "published_iso": "2026-12-07T05:44:18+00:00",
-      "score": 95,
+      "published": "2026-12-07 23:10",
+      "published_iso": "2026-12-07T23:10:10+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
+      "link": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
+      "summary": "Ukrainian President Volodymyr Zelensky said in London on Monday that Russia was \"now at its weakest on the battlefield in years\", as he urged the United States to put pressure on Moscow to end the war. UK Prime Minister Andy Burnham announced that a new deliv...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-07 21:44",
+      "published_iso": "2026-12-07T21:44:09+00:00",
+      "score": 100,
+      "keywords": [
+        "russia",
+        "us",
+        "war"
+      ]
+    },
+    {
+      "title": "WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse",
+      "summary": "Beloved 36-metre jarrah tree may need to be felled if experts deem structural damage from chainsaw attack too extensive Get our breaking news email , free app or daily news podcast The life of the vandalised 500-year-old King Jarrah remains hanging in the bal...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-08 08:05",
+      "published_iso": "2026-12-08T08:05:41+00:00",
+      "score": 98,
       "keywords": []
     },
     {
-      "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
-      "link": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
-      "summary": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.",
-      "source": "NYTimes World",
+      "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
+      "link": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
+      "summary": "A contentious bill to radically supersize parliament and redraw constituencies could have far-reaching consequences. Plus, a stolen Taj Mahal panel goes to auction • Don’t get This is India delivered to your inbox? Sign up here In his 12 years in power, prime...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-07 05:01",
-      "published_iso": "2026-12-07T05:01:07+00:00",
-      "score": 95,
+      "published": "2026-12-08 07:30",
+      "published_iso": "2026-12-08T07:30:53+00:00",
+      "score": 98,
       "keywords": []
     },
     {
-      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
-      "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
-      "source": "NYTimes World",
+      "title": "A presidential serenade in a sports arena: Trump appears at a Kennedy Center Honors like no other",
+      "link": "https://www.theguardian.com/culture/2026/dec/08/a-presidential-serenade-in-a-sports-arena-trump-appears-at-a-kennedy-center-honors-like-no-other",
+      "summary": "Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell receive their congratulations while the Kennedy Center itself lies empty and fenced off On his first tour of the John F Kennedy Center for the Performing Arts in Washington last year, Dona...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-06 23:34",
-      "published_iso": "2026-12-06T23:34:57+00:00",
-      "score": 95,
+      "published": "2026-12-08 06:51",
+      "published_iso": "2026-12-08T06:51:54+00:00",
+      "score": 98,
       "keywords": []
     },
     {
-      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-      "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
-      "source": "NYTimes World",
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought th...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-06 23:01",
-      "published_iso": "2026-12-06T23:01:32+00:00",
-      "score": 95,
+      "published": "2026-12-08 05:00",
+      "published_iso": "2026-12-08T05:00:51+00:00",
+      "score": 98,
       "keywords": []
     },
     {
-      "title": "Eisenkot still has work to do before he can become prime minister.",
-      "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
-      "summary": "Gadi Eisenkot has up to a week to formally swear in his government.",
-      "source": "NYTimes World",
+      "title": "More than half of EU residents now face curbs on speech and protest, report finds",
+      "link": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
+      "summary": "France, Italy and Germany among countries rated ‘obstructed’ by Civicus Monitor after year of crackdowns in bloc Fundamental democratic freedoms are being eroded across the EU, with more than half the bloc’s population living in countries where the right to p...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-06 21:53",
-      "published_iso": "2026-12-06T21:53:22+00:00",
-      "score": 95,
+      "published": "2026-12-08 05:00",
+      "published_iso": "2026-12-08T05:00:50+00:00",
+      "score": 98,
       "keywords": []
     },
     {
-      "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
-      "link": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
-      "summary": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
-      "source": "NYTimes World",
+      "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+      "link": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+      "summary": "Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold online South Korean bank branches have begun taping apologetic notices to their doors after running out of the free new-year calendars that many...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-06 21:15",
-      "published_iso": "2026-12-06T21:15:58+00:00",
-      "score": 95,
+      "published": "2026-12-08 04:47",
+      "published_iso": "2026-12-08T04:47:01+00:00",
+      "score": 98,
       "keywords": []
     },
     {
-      "title": "Here’s the latest.",
-      "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
-      "summary": "",
-      "source": "NYTimes World",
+      "title": "Texas district attorney to launch separate investigation into ICE agent’s shooting of man",
+      "link": "https://www.theguardian.com/us-news/2026/dec/07/separate-investigation-texas-ice-shooting",
+      "summary": "The Bexar county will work with San Antonio police to investigate whether the agent was justified in shooting José Marcos Izaguirre The district attorney for Bexar county in Texas said on Monday his office will launch a separate investigation to ⁠determine wh...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-06 21:06",
-      "published_iso": "2026-12-06T21:06:36+00:00",
-      "score": 95,
+      "published": "2026-12-08 03:01",
+      "published_iso": "2026-12-08T03:01:54+00:00",
+      "score": 98,
+      "keywords": []
+    },
+    {
+      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the R...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-08 02:59",
+      "published_iso": "2026-12-08T02:59:17+00:00",
+      "score": 98,
+      "keywords": []
+    },
+    {
+      "title": "Champions League: Paris Saint-Germain and Aston Villa set for rematch",
+      "link": "https://www.france24.com/en/tv-shows/sports/20261208-champions-league-paris-saint-germain-and-aston-villa-set-for-rematch",
+      "summary": "Paris Saint-Germain visit Aston Villa in Champions League matchday six. The two teams had met in August for the European Super Cup, with Paris winning (2-1).",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-08 07:01",
+      "published_iso": "2026-12-08T07:01:27+00:00",
+      "score": 97,
+      "keywords": [
+        "europe"
+      ]
+    },
+    {
+      "title": "Amnesty honours ‘extraordinary conscience’ of Israel's Gaza war critics",
+      "link": "https://www.france24.com/en/middle-east/20261208-amnesty-hands-rights-prize-to-critics-of-israel-s-gaza-war",
+      "summary": "The 2026 Amnesty International Ambassador of Conscience Award was awarded to Spanish actor Javier Bardem, UN Palestinian territories rapporteur Francesca Albanese and Palestinian rights group Al-Haq at a ceremony in Paris on Monday. They were honoured for \"ti...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-08 03:55",
+      "published_iso": "2026-12-08T03:55:23+00:00",
+      "score": 97,
+      "keywords": [
+        "war"
+      ]
+    },
+    {
+      "title": "Nvidia agreed to undisclosed Chinese conditions to secure key technology",
+      "link": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology",
+      "summary": "Nvidia agreed to undisclosed conditions with Chinese regulators to secure approval for a key deal, according to congressional testimony released on Monday. The disclosure comes days before CEO Jensen Huang faces further questioning over national security conc...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-08 01:52",
+      "published_iso": "2026-12-08T01:52:27+00:00",
+      "score": 97,
+      "keywords": [
+        "security"
+      ]
+    },
+    {
+      "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+      "summary": "A Pakistani air strike in Afghanistan’s Nimroz province on Monday has killed at least three soldiers, Kabul says.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 08:00",
+      "published_iso": "2026-12-08T08:00:47+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+      "link": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+      "summary": "More than 60 people were killed when student protests turned violent last week.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 07:51",
+      "published_iso": "2026-12-08T07:51:31+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
+      "link": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
+      "summary": "Gadi Eisenkot's move towards forming a government has raised more questions than answers about Israel's future.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 07:28",
+      "published_iso": "2026-12-08T07:28:35+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Messi to consider football future ‘year by year’ after difficult period",
+      "link": "https://www.aljazeera.com/sports/2026/12/8/lionel-messi-argentina-football-future-inter-miami-major-league-soccer-mls?traffic_source=rss",
+      "summary": "The star forward led Argentina to the World Cup final in July before losing his father, Jorge, the following month.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 06:23",
+      "published_iso": "2026-12-08T06:23:15+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "ICE officer kicked in head as their suspect escapes",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss",
+      "summary": "An ICE agent was kicked in the face by a bystander while pinning a man down during an arrest in Los Angeles.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 05:29",
+      "published_iso": "2026-12-08T05:29:57+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+      "link": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
+      "summary": "Four other soldiers were wounded in the attack, an Afghan government official tells Al Jazeera.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 04:43",
+      "published_iso": "2026-12-08T04:43:57+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "New York subway teens face murder over Chinese immigrant death",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+      "summary": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 04:08",
+      "published_iso": "2026-12-08T04:08:12+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Brazilian scientists discover world’s largest tropical marine forest",
+      "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
+      "summary": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 04:00",
+      "published_iso": "2026-12-08T04:00:16+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "UK to enforce under-16 social media ban from May 2027",
+      "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+      "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 03:26",
+      "published_iso": "2026-12-08T03:26:32+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "India’s Modi mocked over staged ‘act of devotion’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss",
+      "summary": "Indian PM Modi’s latest temple visit has sparked online jokes, with netizens mocking the elaborate camera arrangements.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 02:51",
+      "published_iso": "2026-12-08T02:51:36+00:00",
+      "score": 96,
+      "keywords": []
+    },
+    {
+      "title": "Reports of up to 100 killed in southern Somalia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+      "summary": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-08 02:14",
+      "published_iso": "2026-12-08T02:14:29+00:00",
+      "score": 96,
       "keywords": []
     }
   ]
