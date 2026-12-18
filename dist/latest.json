@@ -1,52 +1,736 @@
 {
-  "generated_at": "2026-12-17T06:24:24+00:00",
+  "generated_at": "2026-12-18T05:46:40+00:00",
   "article_count": 80,
   "source_count": 8,
   "errors": [],
   "articles": [
     {
-      "title": "Luis Enrique claims 14th PSG trophy: 'We have to perform at the highest level'",
-      "link": "https://www.france24.com/en/tv-shows/sports/20261217-luis-enrique-claims-14th-psg-trophy-we-have-to-perform-at-the-highest-level",
-      "summary": "PSG beat South-African club Mamelodi Sundowns to retain their Intercontinental Cup title. Overwhelmed by PSG's dominant performance, the \"Brazilians\" were forced to defend against their relentless attacks. Luis Enrique ended 2026 with a fifth title, his 14th...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-17 06:18",
-      "published_iso": "2026-12-17T06:18:44+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Trump vetoes Epstein files bill minutes before deadline",
-      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "source": "BBC World",
       "region": "World",
-      "published": "2026-12-17 06:10",
-      "published_iso": "2026-12-17T06:10:50+00:00",
+      "published": "2026-12-18 05:44",
+      "published_iso": "2026-12-18T05:44:39+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "Blair was advised to tell Sinn Féin he had ‘turned a blind eye’ to IRA activity, documents suggest",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/17/tony-blair-sinn-fein-blind-eye-ira-national-archives-gerry-adams-martin-mcguinness",
-      "summary": "In newly released 2004 note PM is urged to tell Gerry Adams and Martin McGuinness ‘the game is up’ for paramilitaries Tony Blair was advised to tell Irish republicans he had “turned a blind eye” to IRA activities for the good of the Northern Ireland peace pro...",
+      "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+      "link": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+      "summary": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Friday where dozens of workers are trapped...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-17 06:01",
-      "published_iso": "2026-12-17T06:01:05+00:00",
+      "published": "2026-12-18 05:33",
+      "published_iso": "2026-12-18T05:33:27+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "‘Mini-fracked’ gas could power Yorkshire datacentre despite fracking ban",
-      "link": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban",
-      "summary": "Permission granted for ‘proppant squeeze’ in West Newton despite local council voting unanimously against the plans Permission has been granted for “mini-fracking” of gas on the site of a potential bitcoin mining datacentre in a Yorkshire village, despite pub...",
+      "title": "Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
+      "summary": "Federal opposition criticises antisemitism and social cohesion report recommendations although he says some are ‘clearly sensible’ The federal opposition has criticised several aspects of the royal commission into antisemitism as “not good enough”, including...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-17 06:00",
-      "published_iso": "2026-12-17T06:00:06+00:00",
+      "published": "2026-12-18 05:31",
+      "published_iso": "2026-12-18T05:31:04+00:00",
       "score": 100,
       "keywords": []
+    },
+    {
+      "title": "Europe’s far-right movements are gaining power. Can they work together?",
+      "link": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
+      "summary": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-18 05:06",
+      "published_iso": "2026-12-18T05:06:11+00:00",
+      "score": 100,
+      "keywords": [
+        "europe",
+        "ukraine"
+      ]
+    },
+    {
+      "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+      "summary": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-18 05:01",
+      "published_iso": "2026-12-18T05:01:12+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+      "summary": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-18 05:00",
+      "published_iso": "2026-12-18T05:00:17+00:00",
+      "score": 100,
+      "keywords": [
+        "russia"
+      ]
+    },
+    {
+      "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
+      "link": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+      "summary": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-18 05:00",
+      "published_iso": "2026-12-18T05:00:03+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+      "summary": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-18 05:00",
+      "published_iso": "2026-12-18T05:00:03+00:00",
+      "score": 100,
+      "keywords": [
+        "russia",
+        "ukraine",
+        "us"
+      ]
+    },
+    {
+      "title": "Traffic on UK roads expected to peak on Friday as Christmas getaway begins",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/18/traffic-britain-motorways-peak-christmas",
+      "summary": "Long delays likely on motorways due to festive season and last big commute, with trains and airports also busy Drivers have been warned to prepare for heavy traffic on Friday, which is predicted to be the busiest day of the Christmas season on Britain’s roads...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-18 05:00",
+      "published_iso": "2026-12-18T05:00:01+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Victoria police investigating new Liberal MP over allegations he groomed a teenager",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
+      "summary": "Unnamed MP being investigated over report of historical sexual assault dating back almost two decades Get our breaking news email , free app or daily news podcast Victoria police are investigating allegations a newly elected Victorian Liberal MP groomed a tee...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-18 04:55",
+      "published_iso": "2026-12-18T04:55:49+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+      "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+      "summary": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-18 04:54",
+      "published_iso": "2026-12-18T04:54:09+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital",
+      "link": "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
+      "summary": "Tourist bitten by juvenile saltwater crocodile at Welcome Bay on Thursday, leaving tourism industry uneasy Get our breaking news email , free app or daily news podcast A woman is recovering in hospital after being bitten by a crocodile at Fitzroy Island, in w...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-18 04:22",
+      "published_iso": "2026-12-18T04:22:24+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Australia inquiry finds no intelligence failure before Bondi attack",
+      "link": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+      "summary": "Australia’s royal commission has recommended sweeping measures to combat antisemitism, including reforms to gun licensing, hate-crime reporting and education, while finding no intelligence failure that could have prevented the December 2025 Bondi Beach massac...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-18 04:16",
+      "published_iso": "2026-12-18T04:16:03+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+      "link": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+      "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experienc...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-18 04:02",
+      "published_iso": "2026-12-18T04:02:24+00:00",
+      "score": 100,
+      "keywords": [
+        "cyber",
+        "us"
+      ]
+    },
+    {
+      "title": "Israelis block roads in violent anti-government protests",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+      "summary": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-18 03:53",
+      "published_iso": "2026-12-18T03:53:14+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Cuba strengthens defences as US military pressure mounts",
+      "link": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+      "summary": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-18 03:46",
+      "published_iso": "2026-12-18T03:46:28+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+      "link": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+      "summary": "The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-18 03:39",
+      "published_iso": "2026-12-18T03:39:16+00:00",
+      "score": 100,
+      "keywords": [
+        "energy",
+        "russia"
+      ]
+    },
+    {
+      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+      "link": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+      "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irr...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-18 03:33",
+      "published_iso": "2026-12-18T03:33:59+00:00",
+      "score": 100,
+      "keywords": [
+        "china",
+        "us"
+      ]
+    },
+    {
+      "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+      "link": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
+      "summary": "Unpaid wages and job losses expose the human cost of Zimbabwe's diamond crisis.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-18 03:11",
+      "published_iso": "2026-12-18T03:11:46+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
+      "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email , free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-18 03:04",
+      "published_iso": "2026-12-18T03:04:53+00:00",
+      "score": 100,
+      "keywords": [
+        "cyber"
+      ]
+    },
+    {
+      "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+      "summary": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm Elizabeth Holmes, the disgraced Theranos founder, is seeking to vacate her fraud conviction, alleging that prosecutors concealed evidence favorab...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-18 03:04",
+      "published_iso": "2026-12-18T03:04:26+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "summary": "This live blog is now closed. Full report: US House and Senate override Trump’s veto of Epstein bill to make it law without his approval Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-18 02:51",
+      "published_iso": "2026-12-18T02:51:37+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-18 02:38",
+      "published_iso": "2026-12-18T02:38:57+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-18 02:02",
+      "published_iso": "2026-12-18T02:02:10+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+      "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+      "summary": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-18 01:20",
+      "published_iso": "2026-12-18T01:20:38+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
+      "link": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
+      "summary": "Ukrainian President Volodymyr Zelensky said Thursday he hoped to end Russia's war next year, as European leaders rallied behind Kyiv following a public clash with Donald Trump. The US president questioned Zelensky's commitment to a deal, prompting the Ukraini...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-18 01:12",
+      "published_iso": "2026-12-18T01:12:50+00:00",
+      "score": 100,
+      "keywords": [
+        "europe",
+        "russia",
+        "us",
+        "war"
+      ]
+    },
+    {
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-18 00:34",
+      "published_iso": "2026-12-18T00:34:48+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-18 00:32",
+      "published_iso": "2026-12-18T00:32:48+00:00",
+      "score": 100,
+      "keywords": [
+        "ai",
+        "cyber",
+        "security"
+      ]
+    },
+    {
+      "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+      "link": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+      "summary": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-18 00:21",
+      "published_iso": "2026-12-18T00:21:30+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-18 00:17",
+      "published_iso": "2026-12-18T00:17:57+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-18 00:02",
+      "published_iso": "2026-12-18T00:02:50+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+      "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-18 00:00",
+      "published_iso": "2026-12-18T00:00:00+00:00",
+      "score": 100,
+      "keywords": [
+        "us",
+        "war"
+      ]
+    },
+    {
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+      "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-17 23:59",
+      "published_iso": "2026-12-17T23:59:52+00:00",
+      "score": 100,
+      "keywords": [
+        "climate"
+      ]
+    },
+    {
+      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+      "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-17 23:28",
+      "published_iso": "2026-12-17T23:28:08+00:00",
+      "score": 100,
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-17 23:22",
+      "published_iso": "2026-12-17T23:22:33+00:00",
+      "score": 100,
+      "keywords": [
+        "china",
+        "us"
+      ]
+    },
+    {
+      "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+      "summary": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email , free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Frid...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-17 22:51",
+      "published_iso": "2026-12-17T22:51:33+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Trump backs hypothetical Vance-Rubio joint ticket for 2028 presidential election",
+      "link": "https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election",
+      "summary": "US President Donald Trump on Thursday floated Vice President JD Vance and Secretary of State Marco Rubio as a potential Republican ticket for 2028, praising the pair as a formidable combination while declining to say which man should lead the race to succeed...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-17 22:35",
+      "published_iso": "2026-12-17T22:35:22+00:00",
+      "score": 100,
+      "keywords": [
+        "election",
+        "us"
+      ]
+    },
+    {
+      "title": "Spanish police raid Vox headquarters in EU fraud investigation",
+      "link": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
+      "summary": "Spanish police searched the Madrid headquarters of far-right party Vox on Thursday as part of an EU investigation into suspected misuse of European funds, on the same day the party joined talks on the transfer of power following last month's election.",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-17 22:24",
+      "published_iso": "2026-12-17T22:24:15+00:00",
+      "score": 100,
+      "keywords": [
+        "election",
+        "europe"
+      ]
+    },
+    {
+      "title": "Lutnick grilled in US Senate over Nvidia scandal",
+      "link": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+      "summary": "US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-17 22:15",
+      "published_iso": "2026-12-17T22:15:35+00:00",
+      "score": 100,
+      "keywords": [
+        "ai",
+        "china",
+        "us"
+      ]
+    },
+    {
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-17 22:13",
+      "published_iso": "2026-12-17T22:13:02+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​f...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-17 21:58",
+      "published_iso": "2026-12-17T21:58:47+00:00",
+      "score": 100,
+      "keywords": [
+        "security",
+        "us"
+      ]
+    },
+    {
+      "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+      "link": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+      "summary": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-17 21:18",
+      "published_iso": "2026-12-17T21:18:33+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-17 20:51",
+      "published_iso": "2026-12-17T20:51:07+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+      "link": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+      "summary": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-17 20:44",
+      "published_iso": "2026-12-17T20:44:18+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+      "summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-17 20:39",
+      "published_iso": "2026-12-17T20:39:15+00:00",
+      "score": 100,
+      "keywords": [
+        "security"
+      ]
+    },
+    {
+      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+      "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+      "summary": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-17 20:27",
+      "published_iso": "2026-12-17T20:27:04+00:00",
+      "score": 100,
+      "keywords": [
+        "us",
+        "war"
+      ]
+    },
+    {
+      "title": "UK mosques warned to stay vigilant after emailed bomb threats",
+      "link": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
+      "summary": "Counter-terrorism police to step up ‘visible presence’ after threatening messages claimed links to mass shooting attempt in US Mosques around Britain have been warned to be vigilant as counter-terrorism police investigate threats of imminent bomb attacks that...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-17 20:01",
+      "published_iso": "2026-12-17T20:01:31+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+      "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against hum...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-17 19:21",
+      "published_iso": "2026-12-17T19:21:42+00:00",
+      "score": 100,
+      "keywords": [
+        "security",
+        "us"
+      ]
+    },
+    {
+      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+      "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+      "summary": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-17 17:52",
+      "published_iso": "2026-12-17T17:52:54+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+      "link": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+      "summary": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-17 17:33",
+      "published_iso": "2026-12-17T17:33:46+00:00",
+      "score": 100,
+      "keywords": [
+        "russia",
+        "ukraine",
+        "war"
+      ]
+    },
+    {
+      "title": "Witnessing a Russia-Ukraine Prisoner Swap",
+      "link": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+      "summary": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,7...",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-17 17:02",
+      "published_iso": "2026-12-17T17:02:13+00:00",
+      "score": 100,
+      "keywords": [
+        "russia",
+        "ukraine",
+        "war"
+      ]
+    },
+    {
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-17 16:38",
+      "published_iso": "2026-12-17T16:38:34+00:00",
+      "score": 100,
+      "keywords": [
+        "climate"
+      ]
+    },
+    {
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-17 14:55",
+      "published_iso": "2026-12-17T14:55:05+00:00",
+      "score": 100,
+      "keywords": [
+        "russia",
+        "ukraine"
+      ]
+    },
+    {
+      "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-17 10:12",
+      "published_iso": "2026-12-17T10:12:48+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-17 07:58",
+      "published_iso": "2026-12-17T07:58:48+00:00",
+      "score": 100,
+      "keywords": [
+        "china"
+      ]
+    },
+    {
+      "title": "Former fighter pilot extradited from Australia to face charges in US",
+      "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-17 06:05",
+      "published_iso": "2026-12-17T06:05:08+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+      "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+      "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+      "source": "NPR World",
+      "region": "World",
+      "published": "2026-12-17 22:09",
+      "published_iso": "2026-12-17T22:09:22+00:00",
+      "score": 99,
+      "keywords": [
+        "europe"
+      ]
     },
     {
       "title": "Iran War Pushed Global Coal Use to a Record High",
@@ -56,220 +740,181 @@
       "region": "World",
       "published": "2026-12-17 06:00",
       "published_iso": "2026-12-17T06:00:06+00:00",
-      "score": 100,
+      "score": 99,
       "keywords": [
         "energy",
         "war"
       ]
     },
     {
-      "title": "Treasury committee demands powers to veto appointment of FCA chair",
-      "link": "https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair",
-      "summary": "Exclusive: Meg Hillier, chair of the cross-party group of MPs, cited need for backstop against political appointments by ‘mad, bad or dangerous governments’ The influential Treasury committee is demanding veto powers over the appointment of the UK’s financial...",
+      "title": "Woman accused of shooting at Rihanna’s home sought advice from ChatGPT, court records show",
+      "link": "https://www.theguardian.com/music/2026/dec/17/rihanna-asap-rocky-home-shooting-chatgpt",
+      "summary": "Ivanna Ortiz, deemed mentally competent to stand trial, allegedly held a view that Rihanna was being led by Satan The woman accused of shooting at Rihanna’s Los Angeles home this March sought advice from ChatGPT beforehand on how to survive a gun battle, cour...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-17 06:00",
-      "published_iso": "2026-12-17T06:00:05+00:00",
-      "score": 100,
+      "published": "2026-12-18 02:19",
+      "published_iso": "2026-12-18T02:19:12+00:00",
+      "score": 98,
       "keywords": []
     },
     {
-      "title": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
-      "summary": "Thursday hearing will determine whether Venezuela's Maduro and his wife are immune from US prosecution.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-17 05:59",
-      "published_iso": "2026-12-17T05:59:54+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
-      "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "summary": "This blog is now closed Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Parliamentary inquiry weighing...",
+      "title": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
+      "link": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
+      "summary": "Pop singer and actor reveals alleged abuse in docu-series Timberlake, and also discusses much-scrutinised relationship with Britney Spears Justin Timberlake has alleged he was abused as a toddler by a pastor linked to a daycare centre he attended. Speaking in...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-17 05:51",
-      "published_iso": "2026-12-17T05:51:47+00:00",
-      "score": 100,
-      "keywords": [
-        "cyber",
-        "us"
-      ]
-    },
-    {
-      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-      "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-      "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies LIVE: Australia cyber-attack –latest news and updates Reader c...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-17 05:43",
-      "published_iso": "2026-12-17T05:43:29+00:00",
-      "score": 100,
-      "keywords": [
-        "cyber"
-      ]
-    },
-    {
-      "title": "The Resurgence of Hamas",
-      "link": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
-      "summary": "Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-17 05:41",
-      "published_iso": "2026-12-17T05:41:12+00:00",
-      "score": 100,
-      "keywords": [
-        "war"
-      ]
-    },
-    {
-      "title": "Why are the Houthis targeting Yemen’s coastguard?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
-      "summary": "Over a decade of embargoes, blockades and naval raids have not been enough to cut the armed group's weapons supplies.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-17 05:40",
-      "published_iso": "2026-12-17T05:40:54+00:00",
-      "score": 100,
+      "published": "2026-12-18 02:00",
+      "published_iso": "2026-12-18T02:00:54+00:00",
+      "score": 98,
       "keywords": []
     },
     {
-      "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
-      "link": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-      "summary": "Woolworths sheds more than $7bn after cyber security breaches as government warns ‘supply lines are stretched’ LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the...",
+      "title": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
+      "summary": "California governor to move ahead with plans even as state supreme court pushes back on hundreds of other commutations Gavin Newsom said Thursday he is moving forward with commutations for 166 people with death sentences while urging the state supreme court t...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-17 05:32",
-      "published_iso": "2026-12-17T05:32:49+00:00",
-      "score": 100,
-      "keywords": [
-        "cyber",
-        "security",
-        "us"
-      ]
-    },
-    {
-      "title": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
-      "link": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
-      "summary": "Sworn in this year, 41-year-old PM is viewed by many as ambitious and capable, but political divisions cast a shadow.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-17 05:31",
-      "published_iso": "2026-12-17T05:31:23+00:00",
-      "score": 100,
+      "published": "2026-12-18 02:00",
+      "published_iso": "2026-12-18T02:00:36+00:00",
+      "score": 98,
       "keywords": []
     },
     {
-      "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
-      "link": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
-      "summary": "NDAA that has passed every year since 1961 could fall foul of opposition to Iran war spending from Democrats and some Republicans US lawmakers are scrambling to find a way to pass a $1.15tn defense policy bill after opposition by Democrats and conservative Re...",
+      "title": "Two Iranian men jailed for spying on UK-based journalists",
+      "link": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+      "summary": "Mostafa Sepahvand and Farhad Javadi Manesh were sentenced to nine years and four years, respectively Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards. Mostafa Sepahvand, 41, ⁠and Farhad Man...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-17 05:24",
-      "published_iso": "2026-12-17T05:24:42+00:00",
-      "score": 100,
+      "published": "2026-12-18 01:34",
+      "published_iso": "2026-12-18T01:34:24+00:00",
+      "score": 98,
+      "keywords": []
+    },
+    {
+      "title": "Higher benefits for people who have paid into system under Burnham’s plan",
+      "link": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
+      "summary": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-up People who lose their jobs will get higher benefits compared with those who have never been in work, Andy Burnham has said as he used his 10-year...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-17 22:52",
+      "published_iso": "2026-12-17T22:52:16+00:00",
+      "score": 98,
+      "keywords": []
+    },
+    {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "source": "TechCrunch AI",
+      "region": "Technology",
+      "published": "2026-12-17 20:58",
+      "published_iso": "2026-12-17T20:58:38+00:00",
+      "score": 98,
       "keywords": [
-        "us",
-        "war"
+        "china",
+        "security"
       ]
     },
     {
-      "title": "Venezuela’s Maduro and wife seek dismissal of US charges on immunity grounds",
-      "link": "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds",
-      "summary": "Ousted Venezuelan leader Nicolas Maduro and his wife, Cilia Flores, will ask a US judge on Thursday to dismiss drug trafficking, firearms and torture charges against them, arguing they are entitled to sovereign immunity. Their lawyers contend Washington ackno...",
+      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+      "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She ha...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-17 20:13",
+      "published_iso": "2026-12-17T20:13:32+00:00",
+      "score": 98,
+      "keywords": []
+    },
+    {
+      "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+      "link": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
+      "summary": "PM’s sweeping vision for UK also includes national care service, reduced-price public transport and more council housing Andy Burnham has promised to “build a more hopeful” Britain as he set out his sweeping plan for the country, which drew immediate concern...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-17 20:11",
+      "published_iso": "2026-12-17T20:11:32+00:00",
+      "score": 98,
+      "keywords": []
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "source": "TechCrunch AI",
+      "region": "Technology",
+      "published": "2026-12-17 18:29",
+      "published_iso": "2026-12-17T18:29:37+00:00",
+      "score": 98,
+      "keywords": [
+        "ai",
+        "china"
+      ]
+    },
+    {
+      "title": "Members of Cuba’s government seek US help to leave country, official says",
+      "link": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
+      "summary": "Members of Cuba's government have approached Washington for help securing safe passage out of the country, a US official said Thursday, as President Donald Trump's administration reportedly weighs efforts to force the island's communist leadership into exile...",
       "source": "France 24",
       "region": "Europe",
-      "published": "2026-12-17 05:21",
-      "published_iso": "2026-12-17T05:21:21+00:00",
-      "score": 100,
+      "published": "2026-12-17 22:46",
+      "published_iso": "2026-12-17T22:46:56+00:00",
+      "score": 97,
       "keywords": [
         "us"
       ]
     },
     {
-      "title": "Australian net migration figures fall to lowest point in four years",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
-      "summary": "Net overseas migration could fall ‘even lower’ than Labor’s target of 245,000 this financial year, economists say Get our daily political email , free app or daily news podcast Net migration to Australia has fallen to its lowest level in four years, putting t...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-17 05:18",
-      "published_iso": "2026-12-17T05:18:05+00:00",
-      "score": 100,
-      "keywords": []
+      "title": "US Congress override veto of Epstein bill",
+      "link": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
+      "summary": "It's a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate voted to override President Trump's veto of a bill requiring the release of the remaining Epstein files...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-17 21:59",
+      "published_iso": "2026-12-17T21:59:01+00:00",
+      "score": 97,
+      "keywords": [
+        "us"
+      ]
     },
     {
-      "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
-      "link": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
-      "summary": "The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-17 05:09",
-      "published_iso": "2026-12-17T05:09:15+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
-      "link": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
-      "summary": "Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-17 05:01",
-      "published_iso": "2026-12-17T05:01:57+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
-      "link": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
-      "summary": "Police say they are investigating if cases of Nvidia chips going missing in California are related.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-17 05:01",
-      "published_iso": "2026-12-17T05:01:19+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
-      "link": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
-      "summary": "As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-17 05:01",
-      "published_iso": "2026-12-17T05:01:04+00:00",
-      "score": 100,
+      "title": "The publishing industry's next chapter: How AI is transforming the sector",
+      "link": "https://www.france24.com/en/tv-shows/people-profit/20261217-the-publishing-industry-s-next-chapter-how-ai-is-transforming-the-sector",
+      "summary": "The literary world was rocked in 2026 by accusations that artificial intelligence was being used to write books. The technology is being adopted in the publishing industry, largely for operational and administrative tasks, but there are still huge concerns ab...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-17 20:19",
+      "published_iso": "2026-12-17T20:19:30+00:00",
+      "score": 97,
       "keywords": [
         "ai"
       ]
     },
     {
-      "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
-      "link": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
-      "summary": "After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-17 05:01",
-      "published_iso": "2026-12-17T05:01:04+00:00",
-      "score": 100,
+      "title": "Comics to the rescue: The antidote for a post-literate world?",
+      "link": "https://www.france24.com/en/tv-shows/the-debate/20261217-comics-to-the-rescue-the-antidote-for-a-post-literate-world",
+      "summary": "Last show of 2026. One of the recurrent themes of this year... how our long-simmering screen addictions came to a head with AI, blowing up our politics, our relationship with fellow human beings, even the way we tell stories.",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-17 19:45",
+      "published_iso": "2026-12-17T19:45:28+00:00",
+      "score": 97,
       "keywords": [
-        "us"
+        "ai"
       ]
     },
     {
-      "title": "UK mosques warned to stay vigilant after emailed bomb threats",
-      "link": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
-      "summary": "Dozens of threatening messages claim links to recent attempted mass shooting in Milwaukee Mosques around Britain have been warned to be vigilant after dozens received threats of imminent bomb attacks in emails that cited the recent attempt to carry out a mass...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-17 05:00",
-      "published_iso": "2026-12-17T05:00:06+00:00",
-      "score": 100,
-      "keywords": []
+      "title": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
+      "link": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
+      "summary": "",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-17 18:49",
+      "published_iso": "2026-12-17T18:49:19+00:00",
+      "score": 97,
+      "keywords": [
+        "us"
+      ]
     },
     {
       "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
@@ -279,7 +924,7 @@
       "region": "World",
       "published": "2026-12-17 05:00",
       "published_iso": "2026-12-17T05:00:05+00:00",
-      "score": 100,
+      "score": 97,
       "keywords": [
         "climate",
         "energy",
@@ -287,750 +932,80 @@
       ]
     },
     {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "source": "TechCrunch AI",
-      "region": "Technology",
-      "published": "2026-12-17 04:53",
-      "published_iso": "2026-12-17T04:53:24+00:00",
-      "score": 100,
-      "keywords": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Former marine extradited to US over China pilot training allegations",
-      "link": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
-      "summary": "Daniel Duggan has been held in custody in Australia for four years while fighting his extradition.",
+      "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
+      "link": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
+      "summary": "Here is what to know about New York's juvenile justice laws and how they shape the cases of the three suspects.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-12-17 04:47",
-      "published_iso": "2026-12-17T04:47:38+00:00",
-      "score": 100,
-      "keywords": [
-        "china",
-        "us"
-      ]
-    },
-    {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-17 04:43",
-      "published_iso": "2026-12-17T04:43:02+00:00",
-      "score": 100,
+      "published": "2026-12-18 02:37",
+      "published_iso": "2026-12-18T02:37:58+00:00",
+      "score": 96,
       "keywords": []
     },
     {
-      "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
-      "link": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
-      "summary": "Comments come after China claimed the US ‘does not support the views and actions of the leader of the Taiwan region’ Taiwan has accused Beijing of “deliberately distorting the facts” regarding US policy on the self-governing island, saying that China had misr...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-17 04:40",
-      "published_iso": "2026-12-17T04:40:14+00:00",
-      "score": 100,
-      "keywords": [
-        "china",
-        "us"
-      ]
-    },
-    {
-      "title": "Queensland health service apologises after wrong body buried due to hospital mix-up",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/17/queensland-health-service-apologises-after-wrong-body-buried-due-to-hospital-mix-up",
-      "summary": "Urgent review into how Logan hospital incorrectly identified deceased patient ordered by health minister Get our breaking news email , free app or daily news podcast A Queensland health service has apologised and the state government has ordered an urgent inv...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-17 04:35",
-      "published_iso": "2026-12-17T04:35:14+00:00",
-      "score": 100,
+      "title": "Rescue teams search for survivors after deadly landslide in Peru",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
+      "summary": "Emergency crews and volunteers are digging through the rubble after a landslide of mud and rocks.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-18 02:33",
+      "published_iso": "2026-12-18T02:33:21+00:00",
+      "score": 96,
       "keywords": []
     },
     {
-      "title": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
-      "summary": "South Korea is offering its entire population free AI agents that can make calls, book train tickets and more.",
+      "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
+      "link": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
+      "summary": "The ruling removes her ankle monitor and lifts visitor restrictions but keeps her six-year corruption sentence intact.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-12-17 04:29",
-      "published_iso": "2026-12-17T04:29:46+00:00",
-      "score": 100,
-      "keywords": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Arabs bear the brunt of anti-govt protests in Israel",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
-      "summary": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-17 04:17",
-      "published_iso": "2026-12-17T04:17:18+00:00",
-      "score": 100,
+      "published": "2026-12-18 02:01",
+      "published_iso": "2026-12-18T02:01:52+00:00",
+      "score": 96,
       "keywords": []
     },
     {
-      "title": "PSG beat Sundowns to retain Intercontinental Cup title",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
-      "summary": "Paris Saint Germain have defended their Fifa Intercontinental Cup title after beating Sundowns in Doha.",
+      "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+      "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+      "summary": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-12-17 03:48",
-      "published_iso": "2026-12-17T03:48:46+00:00",
-      "score": 100,
+      "published": "2026-12-18 01:28",
+      "published_iso": "2026-12-18T01:28:51+00:00",
+      "score": 96,
       "keywords": []
     },
     {
-      "title": "India and EU sign trade deal covering 2 billion people",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
-      "summary": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
+      "title": "Republicans defy Trump and override veto to release Epstein files",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+      "summary": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-12-17 03:35",
-      "published_iso": "2026-12-17T03:35:09+00:00",
-      "score": 100,
-      "keywords": [
-        "europe",
-        "market"
-      ]
-    },
-    {
-      "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-      "summary": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-17 03:24",
-      "published_iso": "2026-12-17T03:24:27+00:00",
-      "score": 100,
+      "published": "2026-12-18 01:01",
+      "published_iso": "2026-12-18T01:01:40+00:00",
+      "score": 96,
       "keywords": []
     },
     {
-      "title": "Witnessing a Russia-Ukraine Prisoner Swap",
-      "link": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-      "summary": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,7...",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-17 03:04",
-      "published_iso": "2026-12-17T03:04:41+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "ukraine",
-        "war"
-      ]
-    },
-    {
-      "title": "Russia and Ukraine Swap Record Number of POWs",
-      "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-      "summary": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-17 02:52",
-      "published_iso": "2026-12-17T02:52:25+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "ukraine",
-        "us"
-      ]
-    },
-    {
-      "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
-      "link": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
-      "summary": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
+      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+      "summary": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-12-17 02:50",
-      "published_iso": "2026-12-17T02:50:50+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-      "summary": "This live blog is now closed. Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-17 02:49",
-      "published_iso": "2026-12-17T02:49:36+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-17 02:00",
-      "published_iso": "2026-12-17T02:00:49+00:00",
-      "score": 100,
+      "published": "2026-12-18 00:07",
+      "published_iso": "2026-12-18T00:07:56+00:00",
+      "score": 96,
       "keywords": []
     },
     {
-      "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-17 01:51",
-      "published_iso": "2026-12-17T01:51:07+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Security Council fails to break deadlock over next UN secretary-general",
-      "link": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
-      "summary": "Wednesday's straw poll reflects divisions among the Security Council's five permanent members.",
+      "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+      "summary": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-12-17 01:48",
-      "published_iso": "2026-12-17T01:48:50+00:00",
-      "score": 100,
-      "keywords": [
-        "security"
-      ]
-    },
-    {
-      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-      "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
-      "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-17 01:42",
-      "published_iso": "2026-12-17T01:42:43+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Young Africans hired to play video games for Chinese players",
-      "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-17 01:28",
-      "published_iso": "2026-12-17T01:28:36+00:00",
-      "score": 100,
-      "keywords": [
-        "china"
-      ]
-    },
-    {
-      "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
-      "link": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
-      "summary": "Critics say the suspension could help Milei by shielding him from early backlash ahead of the October general election.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-17 01:24",
-      "published_iso": "2026-12-17T01:24:52+00:00",
-      "score": 100,
-      "keywords": [
-        "election"
-      ]
-    },
-    {
-      "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-      "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-      "summary": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-17 01:02",
-      "published_iso": "2026-12-17T01:02:48+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-17 00:59",
-      "published_iso": "2026-12-17T00:59:09+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-17 00:30",
-      "published_iso": "2026-12-17T00:30:57+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "ukraine"
-      ]
-    },
-    {
-      "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
-      "link": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
-      "summary": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-17 00:24",
-      "published_iso": "2026-12-17T00:24:05+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
-      "link": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
-      "summary": "In reviewing the past year, Prime Minister Mark Carney of Canada said that he was working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-17 00:08",
-      "published_iso": "2026-12-17T00:08:28+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
-      "link": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
-      "summary": "Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing Tony Blair wished to “create a firm basis for doing business” with Vladimir Putin despite international concerns over civilian casualties in...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-17 00:01",
-      "published_iso": "2026-12-17T00:01:58+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "war"
-      ]
-    },
-    {
-      "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
-      "summary": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”. In...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-17 00:01",
-      "published_iso": "2026-12-17T00:01:58+00:00",
-      "score": 100,
-      "keywords": [
-        "climate"
-      ]
-    },
-    {
-      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-      "summary": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-17 00:00",
-      "published_iso": "2026-12-17T00:00:00+00:00",
-      "score": 100,
-      "keywords": [
-        "war"
-      ]
-    },
-    {
-      "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
-      "link": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
-      "summary": "Killing of San Francisco paraeducator by off-duty federal officer has sparked widespread scrutiny and vigils The family of the San Francisco educator killed by an off-duty US Customs and Border Protection (CBP) agent has released a statement saying she strugg...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-16 23:44",
-      "published_iso": "2026-12-16T23:44:59+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "National Park Service announces visitors can now carry firearms in public federal buildings",
-      "link": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
-      "summary": "Rule change is a further expansion of gun rights across national park system and in general under Trump administration Visitors to US national parks are now allowed to carry firearms inside publicly accessible areas of federal buildings such as visitor center...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-16 23:20",
-      "published_iso": "2026-12-16T23:20:51+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-      "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-      "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-16 23:18",
-      "published_iso": "2026-12-16T23:18:04+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "ukraine"
-      ]
-    },
-    {
-      "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
-      "link": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
-      "summary": "Case presents the court with another chance to address scope of gun rights, which it has broadened in other rulings The US supreme court agreed on Wednesday to weigh the legality of ⁠a New Jersey law ⁠limiting how much ammunition a ​gun’s magazine can hold, g...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-16 23:07",
-      "published_iso": "2026-12-16T23:07:00+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
-      "link": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
-      "summary": "Canada's intelligence chief on Wednesday accused Iran of involvement in attacks targeting the US consulate in Toronto, Jewish businesses and synagogues. Dan Rogers, head of the Canadian Security Intelligence Service, said authorities were investigating the in...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-16 23:03",
-      "published_iso": "2026-12-16T23:03:40+00:00",
-      "score": 100,
-      "keywords": [
-        "security",
-        "us"
-      ]
-    },
-    {
-      "title": "World Leaders Push Back on Trump Policies at G20 Summit",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
-      "summary": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-16 22:41",
-      "published_iso": "2026-12-16T22:41:31+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Google agrees to $1 billion children's privacy settlement over AI search",
-      "link": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
-      "summary": "Google agreed to pay $1 billion and allow schools to disable artificial intelligence features in its search engine to settle allegations of children's privacy violations, the US Federal Trade Commission said on Wednesday. Google said schools and parents world...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-16 22:37",
-      "published_iso": "2026-12-16T22:37:13+00:00",
-      "score": 100,
-      "keywords": [
-        "ai",
-        "us"
-      ]
-    },
-    {
-      "title": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
-      "link": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
-      "summary": "Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-16 22:23",
-      "published_iso": "2026-12-16T22:23:28+00:00",
-      "score": 100,
-      "keywords": [
-        "security",
-        "us"
-      ]
-    },
-    {
-      "title": "Latvian security guard jailed for spying for Russia",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-16 22:15",
-      "published_iso": "2026-12-16T22:15:30+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "security",
-        "ukraine"
-      ]
-    },
-    {
-      "title": "EU, India sign 'mother of all trade deals'",
-      "link": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
-      "summary": "The EU and India have signed what they've dubbed 'the mother of all trade deals.' The pact has been two decades in the making, but took on new urgency as both sides try to reduce their dependence on the US and China. The trade deal opens new opportunities for...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-16 21:56",
-      "published_iso": "2026-12-16T21:56:57+00:00",
-      "score": 100,
-      "keywords": [
-        "china",
-        "us"
-      ]
-    },
-    {
-      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-16 21:50",
-      "published_iso": "2026-12-16T21:50:42+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-      "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-16 21:30",
-      "published_iso": "2026-12-16T21:30:21+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-      "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-      "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-16 21:19",
-      "published_iso": "2026-12-16T21:19:43+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
-      "link": "https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says",
-      "summary": "Speaking with FRANCE 24's Monte Francis, Sean Wiswesser, Former CIA Chief of Station and Author of “Tradecraft, Tactics, and Dirty Tricks: Russian Intelligence and Putin’s Secret War”, says that Russia \"is capable of absorbing incredible losses\" while NATO ha...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-16 20:52",
-      "published_iso": "2026-12-16T20:52:44+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "war"
-      ]
-    },
-    {
-      "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
-      "link": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-      "summary": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-16 20:51",
-      "published_iso": "2026-12-16T20:51:12+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-      "link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
-      "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is pr...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-16 20:48",
-      "published_iso": "2026-12-16T20:48:09+00:00",
-      "score": 100,
-      "keywords": [
-        "china",
-        "russia",
-        "us"
-      ]
-    },
-    {
-      "title": "How to fight a hybrid war? What's the answer to Russian disinformation and sabotage?",
-      "link": "https://www.france24.com/en/tv-shows/the-debate/20261216-how-to-fight-a-hybrid-war-what-s-the-answer-to-russian-disinformation-and-sabotage",
-      "summary": "Hybrid warfare's all over our news cycle and we could fill hours with the latest illustrations. But how do you counter it? Since 2022, Europeans have given up on the hope that if they buy enough natural gas, Vladimir Putin will stop trying to reconquer former...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-16 19:28",
-      "published_iso": "2026-12-16T19:28:22+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "war"
-      ]
-    },
-    {
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-16 19:26",
-      "published_iso": "2026-12-16T19:26:16+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-      "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-16 18:10",
-      "published_iso": "2026-12-16T18:10:29+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-      "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-16 15:46",
-      "published_iso": "2026-12-16T15:46:04+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-16 14:22",
-      "published_iso": "2026-12-16T14:22:58+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "ukraine",
-        "us",
-        "war"
-      ]
-    },
-    {
-      "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-      "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-      "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power p...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-16 11:01",
-      "published_iso": "2026-12-16T11:01:36+00:00",
-      "score": 100,
-      "keywords": [
-        "ai",
-        "energy",
-        "us"
-      ]
-    },
-    {
-      "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
-      "link": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
-      "summary": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations Three Democratic senators have urged a federal judge to let Palestinians pursue a lawsuit challenging US mili...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-16 11:00",
-      "published_iso": "2026-12-16T11:00:37+00:00",
-      "score": 100,
-      "keywords": [
-        "security",
-        "us"
-      ]
-    },
-    {
-      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-      "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-      "source": "NPR World",
-      "region": "World",
-      "published": "2026-12-16 06:48",
-      "published_iso": "2026-12-16T06:48:18+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "ukraine",
-        "war"
-      ]
-    },
-    {
-      "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-      "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
-      "source": "NPR World",
-      "region": "World",
-      "published": "2026-12-16 23:35",
-      "published_iso": "2026-12-16T23:35:16+00:00",
-      "score": 99,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
-      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-      "summary": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-16 14:54",
-      "published_iso": "2026-12-16T14:54:07+00:00",
-      "score": 99,
-      "keywords": [
-        "energy",
-        "war"
-      ]
-    },
-    {
-      "title": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
-      "link": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
-      "summary": "Proposed changes set out ‘principled and humane response’ to miscarriages of justice including removal of caps on payments People who have been wrongfully convicted should no longer have to prove their innocence to get compensation, the Law Commission is urgi...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-17 00:01",
-      "published_iso": "2026-12-17T00:01:58+00:00",
-      "score": 98,
-      "keywords": []
-    },
-    {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "source": "TechCrunch AI",
-      "region": "Technology",
-      "published": "2026-12-16 20:38",
-      "published_iso": "2026-12-16T20:38:07+00:00",
-      "score": 98,
-      "keywords": [
-        "ai",
-        "us"
-      ]
-    },
-    {
-      "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
-      "link": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-      "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria....",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-16 20:19",
-      "published_iso": "2026-12-16T20:19:39+00:00",
-      "score": 98,
+      "published": "2026-12-17 22:40",
+      "published_iso": "2026-12-17T22:40:03+00:00",
+      "score": 96,
       "keywords": []
     }
   ]
