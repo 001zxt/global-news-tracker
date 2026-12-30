@@ -1,30 +1,90 @@
 {
-  "generated_at": "2026-12-29T07:34:15+00:00",
+  "generated_at": "2026-12-30T07:02:16+00:00",
   "article_count": 80,
   "source_count": 8,
   "errors": [],
   "articles": [
     {
-      "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
-      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "summary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
+      "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+      "link": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
+      "summary": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 06:28",
+      "published_iso": "2026-12-30T06:28:42+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Ripple Effects From the Cuba Strikes",
+      "link": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+      "summary": "President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.",
       "source": "NYTimes World",
       "region": "World",
-      "published": "2026-12-29 07:32",
-      "published_iso": "2026-12-29T07:32:10+00:00",
+      "published": "2026-12-30 06:26",
+      "published_iso": "2026-12-30T06:26:08+00:00",
+      "score": 100,
+      "keywords": [
+        "china",
+        "us"
+      ]
+    },
+    {
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-30 06:20",
+      "published_iso": "2026-12-30T06:20:15+00:00",
       "score": 100,
       "keywords": [
         "us"
       ]
     },
     {
-      "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
-      "summary": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
-      "source": "NYTimes World",
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+      "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+      "source": "BBC World",
       "region": "World",
-      "published": "2026-12-29 07:32",
-      "published_iso": "2026-12-29T07:32:08+00:00",
+      "published": "2026-12-30 06:10",
+      "published_iso": "2026-12-30T06:10:02+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
+      "link": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
+      "summary": "BJP-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to the islands.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 06:05",
+      "published_iso": "2026-12-30T06:05:55+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "'The space mission that's kept me awake at night'",
+      "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-30 06:05",
+      "published_iso": "2026-12-30T06:05:25+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of internatio...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-30 06:05",
+      "published_iso": "2026-12-30T06:05:02+00:00",
       "score": 100,
       "keywords": [
         "security",
@@ -32,214 +92,526 @@
       ]
     },
     {
-      "title": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
-      "summary": "The buildings appear to be warehouses, offices or possibly maintenance facilities.",
-      "source": "NYTimes World",
+      "title": "Google says hackers stole code from Gemini AI models",
+      "link": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+      "summary": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 06:03",
+      "published_iso": "2026-12-30T06:03:52+00:00",
+      "score": 100,
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+      "link": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+      "summary": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 05:46",
+      "published_iso": "2026-12-30T05:46:39+00:00",
+      "score": 100,
+      "keywords": [
+        "war"
+      ]
+    },
+    {
+      "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+      "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+      "summary": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, des...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-29 07:31",
-      "published_iso": "2026-12-29T07:31:09+00:00",
+      "published": "2026-12-30 05:40",
+      "published_iso": "2026-12-30T05:40:44+00:00",
+      "score": 100,
+      "keywords": [
+        "china"
+      ]
+    },
+    {
+      "title": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
+      "link": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
+      "summary": "Wizards star Davis, 33, is a five-time All-NBA selection and one of the most ⁠dominant big men in the game.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 05:31",
+      "published_iso": "2026-12-30T05:31:31+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "Trump claims ‘we’re not finished’ after Cuba strikes; UN security council to hold emergency talks – live",
-      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-      "summary": "Some world leaders frame strikes a violation of international law as attacks trigger celebrations in Miami and protests in other cities Full report: Cuba’s leader says country will not surrender Explainer: what next for Cuba’s government? Analysis: Trump doub...",
-      "source": "The Guardian World",
+      "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+      "summary": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 05:30",
+      "published_iso": "2026-12-30T05:30:00+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
+      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
+      "source": "NYTimes World",
       "region": "World",
-      "published": "2026-12-29 07:20",
-      "published_iso": "2026-12-29T07:20:58+00:00",
+      "published": "2026-12-30 05:12",
+      "published_iso": "2026-12-30T05:12:18+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+      "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-30 05:09",
+      "published_iso": "2026-12-30T05:09:28+00:00",
+      "score": 100,
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-30 05:07",
+      "published_iso": "2026-12-30T05:07:00+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
+      "summary": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and was hospitalized for a day.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-30 05:05",
+      "published_iso": "2026-12-30T05:05:34+00:00",
       "score": 100,
       "keywords": [
         "security"
       ]
     },
     {
-      "title": "Out-of-control bushfires rage in Victoria and SA as Melbourne bakes through hottest Boxing Day Test",
-      "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-      "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures clim...",
-      "source": "The Guardian World",
+      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+      "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+      "source": "BBC World",
       "region": "World",
-      "published": "2026-12-29 07:13",
-      "published_iso": "2026-12-29T07:13:04+00:00",
+      "published": "2026-12-30 05:02",
+      "published_iso": "2026-12-30T05:02:01+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-      "link": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
-      "summary": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-29 07:05",
-      "published_iso": "2026-12-29T07:05:12+00:00",
+      "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+      "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+      "summary": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-30 05:01",
+      "published_iso": "2026-12-30T05:01:05+00:00",
       "score": 100,
       "keywords": [
         "us"
       ]
     },
     {
-      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-      "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
-      "source": "NPR World",
+      "title": "Lebanon’s video game developers on a quest to remake their country",
+      "link": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+      "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-29 06:57",
-      "published_iso": "2026-12-29T06:57:28+00:00",
+      "published": "2026-12-30 05:00",
+      "published_iso": "2026-12-30T05:00:11+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+      "link": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+      "summary": "The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 04:59",
+      "published_iso": "2026-12-30T04:59:25+00:00",
       "score": 100,
       "keywords": [
-        "ceasefire",
+        "ai"
+      ]
+    },
+    {
+      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+      "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast are bracing for severe storms, driven by hot an...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-30 04:36",
+      "published_iso": "2026-12-30T04:36:50+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "At least 41 killed in truck crash in central Nigeria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+      "summary": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 04:05",
+      "published_iso": "2026-12-30T04:05:12+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+      "link": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
+      "summary": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 04:01",
+      "published_iso": "2026-12-30T04:01:48+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "China nearing completion of new military runway in disputed South China Sea",
+      "link": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "summary": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts say China is on track to complete a runway in 2027 on a large island military base in the disputed South China Sea near Vietnam, as Beijing cements c...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-30 04:00",
+      "published_iso": "2026-12-30T04:00:10+00:00",
+      "score": 100,
+      "keywords": [
+        "china"
+      ]
+    },
+    {
+      "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+      "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+      "summary": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-30 03:59",
+      "published_iso": "2026-12-30T03:59:05+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Long Before Castro, Dictators Ruled Cuba",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html",
+      "summary": "The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-30 03:58",
+      "published_iso": "2026-12-30T03:58:54+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
+      "summary": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-30 03:55",
+      "published_iso": "2026-12-30T03:55:36+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-30 03:43",
+      "published_iso": "2026-12-30T03:43:45+00:00",
+      "score": 100,
+      "keywords": [
+        "ai",
+        "cyber"
+      ]
+    },
+    {
+      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-30 03:31",
+      "published_iso": "2026-12-30T03:31:51+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+      "summary": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 02:59",
+      "published_iso": "2026-12-30T02:59:33+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+      "summary": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-30 02:59",
+      "published_iso": "2026-12-30T02:59:05+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+      "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 02:30",
+      "published_iso": "2026-12-30T02:30:36+00:00",
+      "score": 100,
+      "keywords": [
+        "energy"
+      ]
+    },
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-30 02:28",
+      "published_iso": "2026-12-30T02:28:36+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "link": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+      "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 02:19",
+      "published_iso": "2026-12-30T02:19:40+00:00",
+      "score": 100,
+      "keywords": [
+        "election",
+        "security"
+      ]
+    },
+    {
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-30 02:07",
+      "published_iso": "2026-12-30T02:07:07+00:00",
+      "score": 100,
+      "keywords": []
+    },
+    {
+      "title": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
+      "summary": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-30 01:58",
+      "published_iso": "2026-12-30T01:58:29+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+      "summary": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-30 01:42",
+      "published_iso": "2026-12-30T01:42:01+00:00",
+      "score": 100,
+      "keywords": [
         "war"
       ]
     },
     {
-      "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
-      "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
-      "summary": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack Good morning. Across the world, thousands of people have been out on...",
-      "source": "The Guardian World",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "source": "BBC World",
       "region": "World",
-      "published": "2026-12-29 06:40",
-      "published_iso": "2026-12-29T06:40:41+00:00",
+      "published": "2026-12-30 01:33",
+      "published_iso": "2026-12-30T01:33:11+00:00",
+      "score": 100,
+      "keywords": [
+        "europe",
+        "us"
+      ]
+    },
+    {
+      "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-30 01:33",
+      "published_iso": "2026-12-30T01:33:11+00:00",
+      "score": 100,
+      "keywords": [
+        "europe",
+        "us"
+      ]
+    },
+    {
+      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "link": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+      "summary": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 01:13",
+      "published_iso": "2026-12-30T01:13:25+00:00",
       "score": 100,
       "keywords": [
         "us"
       ]
     },
     {
-      "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-      "link": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-      "summary": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-29 06:37",
-      "published_iso": "2026-12-29T06:37:58+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-      "link": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-      "summary": "Foreign minister's yearend speech on US-China relations includes criticism of 'arbitrary' US attack on Cuba.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-29 06:31",
-      "published_iso": "2026-12-29T06:31:25+00:00",
+      "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+      "summary": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-30 01:13",
+      "published_iso": "2026-12-30T01:13:03+00:00",
       "score": 100,
       "keywords": [
         "china",
+        "russia",
         "us"
       ]
     },
     {
-      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-      "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-      "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
-      "source": "NPR World",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "source": "BBC World",
       "region": "World",
-      "published": "2026-12-29 06:29",
-      "published_iso": "2026-12-29T06:29:50+00:00",
-      "score": 100,
-      "keywords": [
-        "russia"
-      ]
-    },
-    {
-      "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-      "link": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
-      "summary": "Heatwaves, fires and floods hit six continents, with El Nino only part of the story, according to a new climate report.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-29 06:25",
-      "published_iso": "2026-12-29T06:25:22+00:00",
-      "score": 100,
-      "keywords": [
-        "climate",
-        "flood"
-      ]
-    },
-    {
-      "title": "Ukraine on track to connect most renewable energy in almost five years",
-      "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-      "summary": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-29 06:00",
-      "published_iso": "2026-12-29T06:00:42+00:00",
-      "score": 100,
-      "keywords": [
-        "energy",
-        "russia",
-        "ukraine"
-      ]
-    },
-    {
-      "title": "Britons urged to look out for heart attack and cardiac arrest symptoms amid seasonal surge",
-      "link": "https://www.theguardian.com/society/2026/dec/29/nhs-heart-attack-cardiac-arrest-symptoms-seasonal-surge",
-      "summary": "NHS data from previous years shows rises in hospital admissions for heart issues on 30 and 31 December Millions of Britons have been urged to look out for symptoms of heart attacks and cardiac arrests, as figures show a surge in cases in the last 48 hours of...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-29 06:00",
-      "published_iso": "2026-12-29T06:00:42+00:00",
+      "published": "2026-12-30 01:03",
+      "published_iso": "2026-12-30T01:03:49+00:00",
       "score": 100,
       "keywords": []
     },
     {
-      "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
-      "link": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid",
-      "summary": "Bangladesh on Tuesday said it had \"grave concerns\" over the alleged involvement of Indian authorities in a bid by ousted leader Sheikh Hasina to return via the India-Bangladesh land border. Hasina, who faces a death sentence in Bangladesh for crimes against h...",
+      "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+      "link": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+      "summary": "Russian missiles struck Kyiv early Wednesday, hours before a US-brokered 48-hour New Year ceasefire was due to begin, after Ukrainian President Volodymyr Zelensky warned Moscow was preparing a major assault. The attacks came as Russian strikes continued to cr...",
       "source": "France 24",
       "region": "Europe",
-      "published": "2026-12-29 06:00",
-      "published_iso": "2026-12-29T06:00:03+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-      "summary": "Tributes flow for 31-year-old All-Australian defender Warning: This article contains references to an Indigenous Australian believed to have died AFL player Jarman Impey has been remembered as a “deeply loved husband and father” and one of the the footy world...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-29 05:53",
-      "published_iso": "2026-12-29T05:53:47+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "What Trump Wants in Cuba",
-      "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
-      "summary": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-29 05:51",
-      "published_iso": "2026-12-29T05:51:53+00:00",
+      "published": "2026-12-30 00:59",
+      "published_iso": "2026-12-30T00:59:52+00:00",
       "score": 100,
       "keywords": [
+        "ceasefire",
+        "russia",
         "us"
       ]
     },
     {
-      "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-      "summary": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-29 05:47",
-      "published_iso": "2026-12-29T05:47:02+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-      "summary": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace.",
+      "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+      "link": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+      "summary": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
       "source": "Al Jazeera",
       "region": "Middle East",
-      "published": "2026-12-29 05:45",
-      "published_iso": "2026-12-29T05:45:00+00:00",
+      "published": "2026-12-30 00:45",
+      "published_iso": "2026-12-30T00:45:12+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
+      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "summary": "This blog is now closed. See our full reports: US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next a...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-30 00:19",
+      "published_iso": "2026-12-30T00:19:55+00:00",
+      "score": 100,
+      "keywords": [
+        "security",
+        "us"
+      ]
+    },
+    {
+      "title": "Behind Trump’s Western Hemisphere Power Play",
+      "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+      "summary": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba a...",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-30 00:05",
+      "published_iso": "2026-12-30T00:05:49+00:00",
+      "score": 100,
+      "keywords": [
+        "europe",
+        "security",
+        "us"
+      ]
+    },
+    {
+      "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+      "summary": "Border residents weigh security concerns against family ties and livelihoods.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 00:01",
+      "published_iso": "2026-12-30T00:01:08+00:00",
+      "score": 100,
+      "keywords": [
+        "security"
+      ]
+    },
+    {
+      "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+      "summary": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-30 00:00",
+      "published_iso": "2026-12-30T00:00:00+00:00",
       "score": 100,
       "keywords": [
         "us",
@@ -247,30 +619,191 @@
       ]
     },
     {
-      "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
-      "link": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
-      "summary": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “g...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-29 05:34",
-      "published_iso": "2026-12-29T05:34:15+00:00",
+      "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+      "summary": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-29 23:44",
+      "published_iso": "2026-12-29T23:44:52+00:00",
       "score": 100,
       "keywords": [
-        "china",
         "us"
       ]
     },
     {
-      "title": "Thousands march in Havana to condemn US military strikes",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
-      "summary": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-29 05:22",
-      "published_iso": "2026-12-29T05:22:18+00:00",
+      "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+      "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding States along both coasts of the US are dealing with more severe weather as a nor’easter hit the east and powerful storms target the west, bringing in...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-29 23:41",
+      "published_iso": "2026-12-29T23:41:23+00:00",
       "score": 100,
       "keywords": [
         "us"
+      ]
+    },
+    {
+      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+      "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-29 23:24",
+      "published_iso": "2026-12-29T23:24:49+00:00",
+      "score": 100,
+      "keywords": [
+        "russia",
+        "ukraine"
+      ]
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "source": "TechCrunch AI",
+      "region": "Technology",
+      "published": "2026-12-29 23:23",
+      "published_iso": "2026-12-29T23:23:56+00:00",
+      "score": 100,
+      "keywords": [
+        "ai",
+        "climate",
+        "cyber"
+      ]
+    },
+    {
+      "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+      "summary": "The U.S. strike on Cuba was sharply criticized Tuesday at an emergency meeting of the U.N. Security Council.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-29 22:45",
+      "published_iso": "2026-12-29T22:45:09+00:00",
+      "score": 100,
+      "keywords": [
+        "security",
+        "us"
+      ]
+    },
+    {
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-29 22:09",
+      "published_iso": "2026-12-29T22:09:49+00:00",
+      "score": 100,
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social p...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-29 21:59",
+      "published_iso": "2026-12-29T21:59:52+00:00",
+      "score": 100,
+      "keywords": [
+        "market"
+      ]
+    },
+    {
+      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+      "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "published": "2026-12-29 21:44",
+      "published_iso": "2026-12-29T21:44:57+00:00",
+      "score": 100,
+      "keywords": [
+        "us",
+        "war"
+      ]
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "source": "BBC World",
+      "region": "World",
+      "published": "2026-12-29 21:34",
+      "published_iso": "2026-12-29T21:34:32+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+      "summary": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-29 21:17",
+      "published_iso": "2026-12-29T21:17:54+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+      "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+      "summary": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-29 20:01",
+      "published_iso": "2026-12-29T20:01:57+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Several Cuban Activists Arrested After U.S. Strike",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
+      "summary": "Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-29 19:54",
+      "published_iso": "2026-12-29T19:54:01+00:00",
+      "score": 100,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Dirtier Air, Dirtier Water",
+      "link": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
+      "summary": "The final Climate Forward newsletter of 2026 highlights our yearlong series on pollution, plus some positive news.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-29 19:53",
+      "published_iso": "2026-12-29T19:53:48+00:00",
+      "score": 100,
+      "keywords": [
+        "climate"
+      ]
+    },
+    {
+      "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+      "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+      "summary": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-29 19:39",
+      "published_iso": "2026-12-29T19:39:46+00:00",
+      "score": 100,
+      "keywords": [
+        "europe",
+        "russia"
       ]
     },
     {
@@ -279,220 +812,21 @@
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "source": "BBC World",
       "region": "World",
-      "published": "2026-12-29 05:18",
-      "published_iso": "2026-12-29T05:18:53+00:00",
+      "published": "2026-12-29 19:26",
+      "published_iso": "2026-12-29T19:26:38+00:00",
       "score": 100,
       "keywords": [
         "us"
       ]
     },
     {
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-29 05:11",
-      "published_iso": "2026-12-29T05:11:42+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "After U.S. Strikes, Cubans Worry What Comes Next",
-      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
-      "summary": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-29 05:01",
-      "published_iso": "2026-12-29T05:01:31+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "2026 Was a Year of Gold-Fueled Chaos",
-      "link": "https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html",
-      "summary": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-29 05:01",
-      "published_iso": "2026-12-29T05:01:22+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-      "summary": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-29 05:01",
-      "published_iso": "2026-12-29T05:01:12+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
-      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
-      "summary": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-29 05:01",
-      "published_iso": "2026-12-29T05:01:05+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
-      "link": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space",
-      "summary": "People in England hit by ‘double whammy’ of ‘shrinking social worlds’, particularly in deprived areas, say experts Andy Burnham’s pledge to reverse the “social vandalism” of austerity should ensure that 99% of people live within a mile of a library, youth clu...",
+      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "link": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "summary": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, rai...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-29 05:00",
-      "published_iso": "2026-12-29T05:00:42+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
-      "link": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
-      "summary": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected are those used to watch...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-29 05:00",
-      "published_iso": "2026-12-29T05:00:40+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
-      "summary": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMA Get our breaking news email , free app or daily news podcast A highly dangerous synthetic drug cocktail popular in south-east Asia has been...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-29 04:57",
-      "published_iso": "2026-12-29T04:57:00+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-      "link": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-      "summary": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-29 04:38",
-      "published_iso": "2026-12-29T04:38:17+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
-      "link": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
-      "summary": "Russia and Ukraine will swap 700 prisoners of war each this week, a Moscow lawmaker said on Monday, following on from previous US-brokered exchanges earlier in December that saw hundreds of prisoners returned home.",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-29 04:30",
-      "published_iso": "2026-12-29T04:30:06+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "ukraine",
-        "us",
-        "war"
-      ]
-    },
-    {
-      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
-      "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-      "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-29 03:57",
-      "published_iso": "2026-12-29T03:57:13+00:00",
-      "score": 100,
-      "keywords": [
-        "ai"
-      ]
-    },
-    {
-      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-      "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers,...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-29 03:55",
-      "published_iso": "2026-12-29T03:55:55+00:00",
-      "score": 100,
-      "keywords": [
-        "war"
-      ]
-    },
-    {
-      "title": "At least three killed as powerful storm batters US east coast",
-      "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
-      "summary": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses At least three people were killed on Monday in a powerful storm that hit the eastern seaboard, knocking down t...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-29 03:38",
-      "published_iso": "2026-12-29T03:38:53+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
-      "summary": "Two planes were especially close to the Cuban capital, according to the data.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-29 03:03",
-      "published_iso": "2026-12-29T03:03:12+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-29 02:49",
-      "published_iso": "2026-12-29T02:49:28+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba",
-      "link": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
-      "summary": "An emergency UN Security Council meeting over the US strikes on Cuba ordered by President Donald Trump will take place on Tuesday morning, the Russian Mission to the United Nations said. World leaders have urged Trump to avoid future strikes on the island nat...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-29 02:48",
-      "published_iso": "2026-12-29T02:48:54+00:00",
-      "score": 100,
-      "keywords": [
-        "russia",
-        "security",
-        "us"
-      ]
-    },
-    {
-      "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-      "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-      "summary": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-29 02:30",
-      "published_iso": "2026-12-29T02:30:44+00:00",
+      "published": "2026-12-29 17:22",
+      "published_iso": "2026-12-29T17:22:00+00:00",
       "score": 100,
       "keywords": [
         "market",
@@ -500,458 +834,41 @@
       ]
     },
     {
-      "title": "What does the US stand to gain from attacking Cuba?",
-      "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
-      "summary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-29 01:54",
-      "published_iso": "2026-12-29T01:54:56+00:00",
-      "score": 100,
-      "keywords": [
-        "security",
-        "us"
-      ]
-    },
-    {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
       "source": "BBC World",
       "region": "World",
-      "published": "2026-12-29 01:41",
-      "published_iso": "2026-12-29T01:41:10+00:00",
-      "score": 100,
-      "keywords": [
-        "war"
-      ]
-    },
-    {
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-29 01:01",
-      "published_iso": "2026-12-29T01:01:47+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-      "link": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-      "summary": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,...",
-      "source": "France 24",
-      "region": "Europe",
-      "published": "2026-12-29 00:47",
-      "published_iso": "2026-12-29T00:47:40+00:00",
-      "score": 100,
-      "keywords": [
-        "ceasefire",
-        "us"
-      ]
-    },
-    {
-      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba , signallin...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-29 00:42",
-      "published_iso": "2026-12-29T00:42:34+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Trump blames Cuba for funding Black Lives Matter protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
-      "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-29 00:18",
-      "published_iso": "2026-12-29T00:18:06+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Morocco’s Israel ties face public opposition over Gaza war",
-      "link": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-      "summary": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-29 00:11",
-      "published_iso": "2026-12-29T00:11:14+00:00",
-      "score": 100,
-      "keywords": [
-        "war"
-      ]
-    },
-    {
-      "title": "Why did the US attack Cuba?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
-      "summary": "Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-29 00:09",
-      "published_iso": "2026-12-29T00:09:28+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "How Canada is turning its cultural hits into a soft power play",
-      "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-29 00:08",
-      "published_iso": "2026-12-29T00:08:40+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-29 00:02",
-      "published_iso": "2026-12-29T00:02:30+00:00",
-      "score": 100,
-      "keywords": []
-    },
-    {
-      "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
-      "summary": "Cuba cuts ties with US as President Miguel Diaz-Canel says his government will not make concessions despite pressure.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-29 00:00",
-      "published_iso": "2026-12-29T00:00:00+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
-      "summary": "After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-28 23:45",
-      "published_iso": "2026-12-28T23:45:18+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "What to Know About the U.S. Military Strikes on Cuba",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-      "summary": "The attack drastically escalated the Trump administration’s campaign to topple Cuba’s Communist government.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-28 23:45",
-      "published_iso": "2026-12-28T23:45:02+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-      "link": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-      "summary": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-28 23:01",
-      "published_iso": "2026-12-28T23:01:08+00:00",
-      "score": 100,
-      "keywords": [
-        "election"
-      ]
-    },
-    {
-      "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
-      "summary": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-28 23:00",
-      "published_iso": "2026-12-28T23:00:02+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-      "summary": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-28 22:50",
-      "published_iso": "2026-12-28T22:50:08+00:00",
-      "score": 100,
-      "keywords": [
-        "china",
-        "us"
-      ]
-    },
-    {
-      "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-      "summary": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-28 22:48",
-      "published_iso": "2026-12-28T22:48:03+00:00",
-      "score": 100,
-      "keywords": [
-        "war"
-      ]
-    },
-    {
-      "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
-      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
-      "summary": "",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-28 22:44",
-      "published_iso": "2026-12-28T22:44:30+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-      "summary": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-28 22:42",
-      "published_iso": "2026-12-28T22:42:56+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Why did Trump strike Cuba now?",
-      "link": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-      "summary": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-28 22:34",
-      "published_iso": "2026-12-28T22:34:25+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "source": "TechCrunch AI",
-      "region": "Technology",
-      "published": "2026-12-28 22:30",
-      "published_iso": "2026-12-28T22:30:28+00:00",
-      "score": 100,
-      "keywords": [
-        "ai",
-        "cyber",
-        "security"
-      ]
-    },
-    {
-      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
-      "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email , free app or daily news podcast Australia has opposed Donald Trump’s...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-28 22:24",
-      "published_iso": "2026-12-28T22:24:45+00:00",
-      "score": 100,
-      "keywords": [
-        "us",
-        "war"
-      ]
-    },
-    {
-      "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
-      "summary": "On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-28 22:24",
-      "published_iso": "2026-12-28T22:24:22+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-      "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-      "summary": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-28 22:15",
-      "published_iso": "2026-12-28T22:15:01+00:00",
-      "score": 100,
-      "keywords": [
-        "climate"
-      ]
-    },
-    {
-      "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
-      "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
-      "summary": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-28 22:09",
-      "published_iso": "2026-12-28T22:09:52+00:00",
-      "score": 100,
-      "keywords": [
-        "china"
-      ]
-    },
-    {
-      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-      "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-28 21:59",
-      "published_iso": "2026-12-28T21:59:32+00:00",
-      "score": 100,
-      "keywords": [
-        "war"
-      ]
-    },
-    {
-      "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
-      "summary": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-28 21:57",
-      "published_iso": "2026-12-28T21:57:04+00:00",
-      "score": 100,
-      "keywords": [
-        "security",
-        "us"
-      ]
-    },
-    {
-      "title": "World reacts to US strikes on Cuba",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
-      "summary": "Protests have erupted around the world following US strikes on Cuba.",
-      "source": "Al Jazeera",
-      "region": "Middle East",
-      "published": "2026-12-28 21:54",
-      "published_iso": "2026-12-28T21:54:37+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "US family killed in crash while driving wrongfully accused son home from jail",
-      "link": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
-      "summary": "New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case A community in Brooklyn, New York , is mourning after a car crash killed a man who had been wrongfully accused of rape and arrested, bef...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-28 21:47",
-      "published_iso": "2026-12-28T21:47:30+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Unclear What Comes Next For Cuba’s Leaders",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
-      "summary": "After Nicolás Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba’s Communist leaders would soon follow. They are hanging on.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-28 21:02",
-      "published_iso": "2026-12-28T21:02:41+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Russia Frees Beach Soccer Star to Return to Brazil",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
-      "summary": "In exchange, Moscow secured a Russian intelligence agent who had operated undercover in Brazil, according to a Brazilian official.",
-      "source": "NYTimes World",
-      "region": "World",
-      "published": "2026-12-28 20:37",
-      "published_iso": "2026-12-28T20:37:07+00:00",
+      "published": "2026-12-29 16:44",
+      "published_iso": "2026-12-29T16:44:33+00:00",
       "score": 100,
       "keywords": [
         "russia"
       ]
     },
     {
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-28 20:03",
-      "published_iso": "2026-12-28T20:03:17+00:00",
-      "score": 100,
-      "keywords": [
-        "russia"
-      ]
-    },
-    {
-      "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Protest rallies are p...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-28 20:02",
-      "published_iso": "2026-12-28T20:02:43+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-      "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-      "summary": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , sa...",
-      "source": "The Guardian World",
-      "region": "World",
-      "published": "2026-12-28 19:41",
-      "published_iso": "2026-12-28T19:41:14+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-      "link": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
-      "summary": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Mo...",
+      "title": "From wildfires to floods: The growing cost of the climate crisis",
+      "link": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
+      "summary": "From wildfires and floods to droughts, 2026 has been marked by extreme weather events around the world. Beyond their devastating environmental impact, these disasters have also caused enormous economic losses. A new report by British NGO Christian Aid ranks t...",
       "source": "France 24",
       "region": "Europe",
-      "published": "2026-12-28 17:07",
-      "published_iso": "2026-12-28T17:07:01+00:00",
+      "published": "2026-12-29 14:49",
+      "published_iso": "2026-12-29T14:49:26+00:00",
+      "score": 100,
+      "keywords": [
+        "climate",
+        "flood",
+        "wildfire"
+      ]
+    },
+    {
+      "title": "Russian strikes kill three in battered southern Ukrainian city",
+      "link": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+      "summary": "Russian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed three people and left at least eight wounded, Ukraine's police said. A 48-hour Christmas truce between Russia and Ukraine ended last week, ahead of two other ceasefire periods Moscow and...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-29 14:47",
+      "published_iso": "2026-12-29T14:47:37+00:00",
       "score": 100,
       "keywords": [
         "ceasefire",
@@ -960,90 +877,164 @@
       ]
     },
     {
-      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-      "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+      "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+      "link": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+      "summary": "Russian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed at least five people, ‌regional Governor Mykhailo Semikin said Tuesday, ahead of the second of three planned holiday truces. The city, which straddles the Dnipro river near the fron...",
+      "source": "France 24",
+      "region": "Europe",
+      "published": "2026-12-29 14:43",
+      "published_iso": "2026-12-29T14:43:12+00:00",
+      "score": 100,
+      "keywords": [
+        "ceasefire",
+        "russia",
+        "ukraine"
+      ]
+    },
+    {
+      "title": "US strike on Havana in maps and images",
+      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
       "source": "BBC World",
       "region": "World",
-      "published": "2026-12-28 14:47",
-      "published_iso": "2026-12-28T14:47:15+00:00",
+      "published": "2026-12-29 13:34",
+      "published_iso": "2026-12-29T13:34:52+00:00",
       "score": 100,
       "keywords": [
         "us"
       ]
     },
     {
-      "title": "Why has the US launched an attack on Cuba?",
-      "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-      "source": "BBC World",
+      "title": "UN Condemns U.S. Strikes while Miami cheers",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+      "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+      "source": "NPR World",
       "region": "World",
-      "published": "2026-12-28 14:19",
-      "published_iso": "2026-12-28T14:19:07+00:00",
-      "score": 100,
+      "published": "2026-12-29 22:11",
+      "published_iso": "2026-12-29T22:11:00+00:00",
+      "score": 99,
+      "keywords": [
+        "us"
+      ]
+    },
+    {
+      "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+      "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+      "summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-29 17:31",
+      "published_iso": "2026-12-29T17:31:00+00:00",
+      "score": 99,
+      "keywords": [
+        "energy",
+        "us"
+      ]
+    },
+    {
+      "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+      "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+      "summary": "As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-29 10:01",
+      "published_iso": "2026-12-29T10:01:46+00:00",
+      "score": 99,
+      "keywords": [
+        "russia",
+        "ukraine"
+      ]
+    },
+    {
+      "title": "Cuban Drones Photos Posted by Trump Don’t Indicate Immediate Security Risk, Weapons Experts Say",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+      "summary": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
+      "source": "NYTimes World",
+      "region": "World",
+      "published": "2026-12-29 07:32",
+      "published_iso": "2026-12-29T07:32:08+00:00",
+      "score": 99,
       "keywords": [
         "security",
         "us"
       ]
     },
     {
-      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-      "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-      "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-      "source": "BBC World",
-      "region": "World",
-      "published": "2026-12-28 12:07",
-      "published_iso": "2026-12-28T12:07:00+00:00",
-      "score": 100,
-      "keywords": [
-        "us"
-      ]
-    },
-    {
-      "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-      "link": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-      "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high...",
+      "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+      "link": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+      "summary": "Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena’s Law Philomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said. Lee was forced to give up her three-y...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-28 09:56",
-      "published_iso": "2026-12-28T09:56:40+00:00",
-      "score": 100,
-      "keywords": [
-        "climate",
-        "flood"
-      ]
+      "published": "2026-12-30 00:05",
+      "published_iso": "2026-12-30T00:05:50+00:00",
+      "score": 98,
+      "keywords": []
     },
     {
-      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-      "link": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-      "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds co...",
+      "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
+      "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+      "summary": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensioners Britain could have more pensioners than children next year, with people aged 65 and over set to outnumber the under-18s fo...",
       "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-27 12:44",
-      "published_iso": "2026-12-27T12:44:01+00:00",
-      "score": 100,
-      "keywords": [
-        "europe",
-        "russia",
-        "ukraine",
-        "war"
-      ]
+      "published": "2026-12-30 00:00",
+      "published_iso": "2026-12-30T00:00:10+00:00",
+      "score": 98,
+      "keywords": []
     },
     {
-      "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
-      "link": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
-      "summary": "The city’s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia’s war machine can change hands.",
-      "source": "NYTimes World",
+      "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+      "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New S...",
+      "source": "The Guardian World",
       "region": "World",
-      "published": "2026-12-27 05:01",
-      "published_iso": "2026-12-27T05:01:11+00:00",
-      "score": 100,
-      "keywords": [
-        "market",
-        "russia",
-        "us",
-        "war"
-      ]
+      "published": "2026-12-29 23:05",
+      "published_iso": "2026-12-29T23:05:41+00:00",
+      "score": 98,
+      "keywords": []
+    },
+    {
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-29 21:16",
+      "published_iso": "2026-12-29T21:16:47+00:00",
+      "score": 98,
+      "keywords": []
+    },
+    {
+      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "link": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station , completing work to rest...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-29 21:03",
+      "published_iso": "2026-12-29T21:03:34+00:00",
+      "score": 98,
+      "keywords": []
+    },
+    {
+      "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+      "summary": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic lawmakers, ahead of th...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-29 20:16",
+      "published_iso": "2026-12-29T20:16:21+00:00",
+      "score": 98,
+      "keywords": []
+    },
+    {
+      "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
+      "summary": "High pressure building in Canada and Greenland expected to push polar air mass south across the UK by Thursday Heavy snow and ice are expected to trigger travel disruption across much of Scotland on Wednesday as chillier and windier conditions return to the U...",
+      "source": "The Guardian World",
+      "region": "World",
+      "published": "2026-12-29 20:07",
+      "published_iso": "2026-12-29T20:07:37+00:00",
+      "score": 98,
+      "keywords": []
     }
   ]
 }
